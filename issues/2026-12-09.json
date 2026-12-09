@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-09",
+  "status": "partial",
+  "coverageNote": "篇数为截至本期更新时已核实的原创论文数。已核查期刊在线目录及文献索引，三大主刊暂未检得符合条件的其它生物学论文。迟收录条目将补录。",
+  "articles": [
+    {
+      "doi": "10.1002/alz.72066",
+      "title": "Donanemab exposure–response including TRAILBLAZER-ALZ 6 and long-term off-treatment data from TRAILBLAZER-ALZ 2",
+      "zh": "多奈单抗的暴露–反应关系及停药后的淀粉样斑块变化",
+      "journal": "Alzheimer’s & Dementia",
+      "jif": 12.8,
+      "year": 2025,
+      "date": "2026-12-08",
+      "groups": [
+        "neuro"
+      ],
+      "question": "达到治疗完成标准后，淀粉样斑块会以多快的速度重新累积？",
+      "method": "合并五项多奈单抗试验的数据，建立药代动力学与药效动力学模型。",
+      "finding": "模型估计停药后斑块每年回升的中位数为 2.4 Centiloids。",
+      "source": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.72066",
+      "jifSource": "https://alz-journals.onlinelibrary.wiley.com/journal/15525279"
+    },
+    {
+      "doi": "10.1002/alz.72053",
+      "title": "Uncovering onset-associated early plasma proteomic changes in Alzheimer's disease through onset-anchored changepoint mixed-effects model",
+      "zh": "以认知下降起点为参照，识别阿尔茨海默病早期血浆蛋白变化",
+      "journal": "Alzheimer’s & Dementia",
+      "jif": 12.8,
+      "year": 2025,
+      "date": "2026-12-08",
+      "groups": [
+        "neuro"
+      ],
+      "question": "哪些血浆蛋白的变化与首次出现经临床判定的认知下降有关？",
+      "method": "将不同队列的纵向血浆蛋白数据对齐到认知下降时间，分别建立变点模型，再合并分析。",
+      "finding": "研究识别出 29 种显著变化的蛋白，生存分析中有 4 种与首次认知下降相关。",
+      "source": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.72053",
+      "jifSource": "https://alz-journals.onlinelibrary.wiley.com/journal/15525279"
+    },
+    {
+      "doi": "10.1038/s41467-026-79423-7",
+      "title": "Encoding local error signals by breaking the balance of excitation and inhibition",
+      "zh": "神经网络如何借助兴奋与抑制的失衡编码局部误差信号",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-08",
+      "groups": [
+        "neuro"
+      ],
+      "question": "各个神经元如何获得调整自身突触连接所需的误差信号？",
+      "method": "研究者建立计算模型，检验指向抑制性神经元的反馈对局部兴奋与抑制平衡的影响。",
+      "finding": "模拟显示，小幅局部失衡可以携带学习信号，帮助多层网络调整突触。",
+      "source": "https://www.nature.com/articles/s41467-026-79423-7",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41593-026-02524-5",
+      "title": "Repeat-containing intron expression links R-loops to disease progression in amyotrophic lateral sclerosis",
+      "zh": "含重复序列的内含子表达将 R 环与肌萎缩侧索硬化进展联系起来",
+      "journal": "Nature Neuroscience",
+      "jif": 20.3,
+      "year": 2025,
+      "date": "2026-12-08",
+      "groups": [
+        "neuro"
+      ],
+      "question": "内含子中的重复序列与肌萎缩侧索硬化的起病和进展有何联系？",
+      "method": "整合人源 iPSC 运动神经元和死后脑、脊髓转录组，并用患者血样验证。",
+      "finding": "相关内含子的累积负担与较早起病相关，相对表达量与较快进展相关。",
+      "source": "https://www.nature.com/articles/s41593-026-02524-5",
+      "jifSource": "https://www.nature.com/neuro/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79815-9",
+      "title": "Structure-function dissection of huntingtin exon 1 identifies a PRD-driven modifier of neuronal toxicity in Huntington’s disease",
+      "zh": "解析亨廷顿蛋白第一外显子，揭示富脯氨酸结构域如何影响神经毒性",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-08",
+      "groups": [
+        "neuro"
+      ],
+      "question": "扩增的 CAG 重复序列邻近结构域，会怎样改变亨廷顿病的神经元表型？",
+      "method": "在基因编辑的微型类器官及神经元中互换人、鼠富脯氨酸结构域，并分析蛋白质组。",
+      "finding": "小鼠结构域缓解了模型中的神经元缺陷，恢复转录共激活因子 MKL2 也能挽救部分异常。",
+      "source": "https://www.nature.com/articles/s41467-026-79815-9",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1002/alz.72060",
+      "title": "The potential for dementia prevention in Africa: Population attributable fraction of 14 modifiable risk factors for dementia in 16 sub-Saharan African countries and the estimated effect of risk reduction",
+      "zh": "撒哈拉以南非洲 16 国痴呆的 14 个可改变风险因素及预防潜力",
+      "journal": "Alzheimer’s & Dementia",
+      "jif": 12.8,
+      "year": 2025,
+      "date": "2026-12-08",
+      "groups": [
+        "neuro"
+      ],
+      "question": "各国痴呆负担中，有多大比例与可改变的风险因素有关？",
+      "method": "结合 16 国世界卫生组织调查数据和荟萃分析的风险估计，计算加权人群归因分数。",
+      "finding": "合并估计为 67.5%，其中教育水平较低和听力损失的贡献最大。该数值为模型估计。",
+      "source": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.72060",
+      "jifSource": "https://alz-journals.onlinelibrary.wiley.com/journal/15525279"
+    },
+    {
+      "doi": "10.1016/j.stem.2026.11.009",
+      "title": "DNMT3A-R882 clonal hematopoiesis alters neutrophil production and function from human hematopoietic stem cells",
+      "zh": "年龄相关的 DNMT3A-R882 克隆性造血改变中性粒细胞的生成与功能",
+      "journal": "Cell Stem Cell",
+      "jif": 23.3,
+      "year": 2025,
+      "date": "2026-12-08",
+      "groups": [
+        "aging"
+      ],
+      "question": "衰老过程中扩增的突变造血干细胞，会怎样改变其产生的免疫细胞？",
+      "method": "研究团队结合人类样本和基因编辑的人造血干细胞模型，追踪中性粒细胞分化与功能。",
+      "finding": "携带 DNMT3A-R882 突变的细胞更快生成中性粒细胞，后者表现出更强的促炎活性。",
+      "source": "https://doi.org/10.1016/j.stem.2026.11.009",
+      "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=5328"
+    },
+    {
+      "doi": "10.1038/s41514-026-00579-z",
+      "title": "Increased age-associated morbidity in ataxia-telangiectasia heterozygotes in a genotype-defined cohort",
+      "zh": "携带一个 ATM 失活等位基因与年龄相关患病风险升高有关",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-08",
+      "groups": [
+        "aging"
+      ],
+      "question": "共济失调毛细血管扩张症家系中的 ATM 杂合携带者，随年龄增长会面临怎样的疾病风险？",
+      "method": "研究者长期随访两个大家系，比较基因分型确定的携带者与非携带亲属。",
+      "finding": "在这一家系队列中，50 岁以后携带者的癌症发生风险较高。",
+      "source": "https://www.nature.com/articles/s41514-026-00579-z",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
+    },
+    {
+      "doi": "10.1093/brain/awag318",
+      "title": "Icerguastat in bulbar-onset amyotrophic lateral sclerosis: an exploratory phase 2 study of safety and biomarkers",
+      "zh": "评估 icerguastat 用于延髓起病型肌萎缩侧索硬化的安全性",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-08",
+      "groups": [
+        "neuro"
+      ],
+      "question": "在接受利鲁唑治疗的患者中，加入 icerguastat 的耐受性和探索性疗效如何？",
+      "method": "这项国际双盲、安慰剂对照二期试验将患者随机分组，观察六个月的用药安全性及其他终点。",
+      "finding": "试验提供了初步耐受性数据，但未证实药物可以减缓临床病程。",
+      "source": "https://doi.org/10.1093/brain/awag318",
+      "jifSource": "https://academic.oup.com/brain/pages/about"
+    },
+    {
+      "doi": "10.1038/s41380-026-03979-5",
+      "title": "CCL2/CCR2-mediated monocyte-macrophage recruitment drives methamphetamine-induced depressive-like behaviors in male mice under elevated ambient temperature",
+      "zh": "高温环境中，CCL2/CCR2 介导的免疫细胞募集与雄鼠抑郁样行为有关",
+      "journal": "Molecular Psychiatry",
+      "jif": 10.4,
+      "year": 2025,
+      "date": "2026-12-08",
+      "groups": [
+        "neuro"
+      ],
+      "question": "环境温度如何影响甲基苯丙胺暴露后出现的抑郁样行为？",
+      "method": "研究者在雄鼠模型中分析行为变化、单核细胞和巨噬细胞募集，以及 CCL2/CCR2 信号的作用。",
+      "finding": "结果指向 CCL2/CCR2 介导的细胞募集参与高温条件下药物引起的抑郁样行为。",
+      "source": "https://www.nature.com/articles/s41380-026-03979-5",
+      "jifSource": "https://www.nature.com/mp/journal-information"
+    }
+  ],
+  "updatedAt": "2026-12-09T07:24:35.362Z"
+}
