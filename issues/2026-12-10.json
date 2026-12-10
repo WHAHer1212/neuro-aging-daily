@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "status": "partial",
-  "coverageNote": "篇数为已核实数。已对照 Crossref 在线首发日期、PubMed 电子发表记录和期刊页面；部分期刊索引尚未齐全，Science 与 Cell 主刊当天在可用索引中暂未检得合格论文。跨栏论文各计一次。",
+  "coverageNote": "已按 DOI 去重。09:00 复核补录《中老年人的衰弱轨迹与睡眠、认知和抑郁症状的关联》。数字为目前已核实篇数，跨栏研究分别计数。部分期刊的在线首发索引仍不完整，Science 和 Cell 主刊的其它生物学研究仍待补全核查。",
   "articles": [
     {
       "doi": "10.1038/s41586-026-11362-1",
@@ -60,7 +60,7 @@
       "title": "Decline of chaperone-mediated autophagy with aging contributes to the pathogenesis of osteoarthritis",
       "zh": "伴侣介导的自噬随年龄衰退，促进骨关节炎进展",
       "journal": "Nature Aging",
-      "jif": 25.0,
+      "jif": 25,
       "year": 2025,
       "date": "2026-12-09",
       "groups": [
@@ -94,7 +94,7 @@
       "title": "DNA methylation-based age prediction for epidermal and dermal skin tissues",
       "zh": "分别利用表皮和真皮 DNA 甲基化预测年龄",
       "journal": "npj Aging",
-      "jif": 13.0,
+      "jif": 13,
       "year": 2025,
       "date": "2026-12-09",
       "groups": [
@@ -582,7 +582,25 @@
       "finding": "纳米簇在体外破坏纤维结构，降低神经元内病理性蛋白积累。模型小鼠接受处理后，多巴胺能系统和运动表现均有改善。",
       "source": "https://doi.org/10.1002/smll.77118",
       "jifSource": "https://www.onlinelibrary.wiley.com/journal/16136829"
+    },
+    {
+      "doi": "10.1038/s41514-026-00576-2",
+      "title": "Frailty trajectories in middle-aged and older adults: associations with sleep, cognition, and depressive symptoms",
+      "zh": "中老年人的衰弱轨迹与睡眠、认知和抑郁症状的关联",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "aging"
+      ],
+      "question": "年龄构成不同的中国人群是否呈现相似的衰弱轨迹？哪些因素与衰弱加快有关？",
+      "method": "研究使用 CHARLS 和 CLHLS 两个中国队列，共纳入 9608 人，随访 7 年。分别识别衰弱轨迹，再分析睡眠时长、认知功能和抑郁症状与轨迹的关联。",
+      "finding": "两个队列都出现稳定、缓慢恶化和快速恶化三类轨迹。短睡眠总体上与较差轨迹有关，认知及抑郁症状的关联则因人群而异。",
+      "source": "https://www.nature.com/articles/s41514-026-00576-2",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact",
+      "supplemental": true
     }
   ],
-  "updatedAt": "2026-12-10T00:10:37.890442+00:00"
+  "updatedAt": "2026-12-10T01:06:33Z"
 }
