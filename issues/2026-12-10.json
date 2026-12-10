@@ -1,0 +1,588 @@
+{
+  "date": "2026-12-10",
+  "status": "partial",
+  "coverageNote": "篇数为已核实数。已对照 Crossref 在线首发日期、PubMed 电子发表记录和期刊页面；部分期刊索引尚未齐全，Science 与 Cell 主刊当天在可用索引中暂未检得合格论文。跨栏论文各计一次。",
+  "articles": [
+    {
+      "doi": "10.1038/s41586-026-11362-1",
+      "title": "Age-dependent cGAS–STING activation impairs microglial amyloid clearance",
+      "zh": "衰老相关的 cGAS–STING 激活削弱小胶质细胞清除 Aβ 的能力",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "为何老龄脑的小胶质细胞难以清除淀粉样斑块？",
+      "method": "比较衰老和淀粉样病理进程中海马的基因表达与染色质可及性，在老龄小鼠中抑制 STING，并检验人源小胶质细胞的吞噬功能。",
+      "finding": "老龄小鼠接受干预后，小胶质细胞从干扰素应答转向吞噬程序，斑块负荷下降、空间记忆改善。吞噬功能的恢复依赖 MEF2C。",
+      "source": "https://www.nature.com/articles/s41586-026-11362-1",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11415-5",
+      "title": "FGF induces reversible oligodendrocyte disease states and myelin damage",
+      "zh": "FGF 信号可诱导少突胶质细胞进入可逆的疾病状态并损伤髓鞘",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "成熟少突胶质细胞如何参与髓鞘损伤？",
+      "method": "在纯化细胞中筛选疾病相关分泌因子，再用小鼠模型和多发性硬化患者脑组织检验 FGF 信号。",
+      "finding": "FGF1 和 FGF2 诱导转录改变及髓鞘膜脱落；抑制 FGF 信号可减少模型小鼠的疾病相关少突胶质细胞。",
+      "source": "https://www.nature.com/articles/s41586-026-11415-5",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41593-026-02525-4",
+      "title": "The input–output connectivity of the cortico–thalamic–basal ganglia network and its molecular underpinnings",
+      "zh": "小鼠皮层–丘脑–基底节网络的输入输出连接及细胞类型图谱",
+      "journal": "Nature Neuroscience",
+      "jif": 20.3,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "皮层、丘脑和基底节之间如何分工及交换信息？",
+      "method": "整合 851 项逆向示踪实验、既有顺向示踪数据及空间转录组，并验证部分投射神经元的身份。",
+      "finding": "辨认出五组相互对应的模块以及跨模块整合节点，并发现视觉皮层和上丘中具有特定投射的细胞类型。",
+      "source": "https://www.nature.com/articles/s41593-026-02525-4",
+      "jifSource": "https://www.nature.com/neuro/journal-impact"
+    },
+    {
+      "doi": "10.1038/s43587-026-01279-9",
+      "title": "Decline of chaperone-mediated autophagy with aging contributes to the pathogenesis of osteoarthritis",
+      "zh": "伴侣介导的自噬随年龄衰退，促进骨关节炎进展",
+      "journal": "Nature Aging",
+      "jif": 25.0,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "aging"
+      ],
+      "question": "老年软骨细胞的蛋白质清除功能下降是否会加重软骨损伤？",
+      "method": "比较不同年龄人类供体的软骨细胞，并在小鼠中改变 LAMP2A 水平或药理激活伴侣介导的自噬。",
+      "finding": "无骨关节炎的老年供体也出现自噬活性下降；降低小鼠 Lamp2a 加快软骨退化，恢复该途径可减轻模型中的关节损伤。",
+      "source": "https://www.nature.com/articles/s43587-026-01279-9",
+      "jifSource": "https://www.nature.com/nataging/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11131-0",
+      "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+      "zh": "年轻供体来源的细胞外囊泡增强老龄小鼠的 mRNA 疫苗应答",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "aging"
+      ],
+      "question": "老龄树突状细胞的抗原呈递能力能否短暂恢复？",
+      "method": "比较不同年龄供体来源囊泡对老龄小鼠疫苗应答及老年人来源树突状细胞的影响。",
+      "finding": "年轻供体囊泡改善抗原呈递和细胞迁移，并增强老龄小鼠的抗体和细胞免疫应答；人源细胞实验也观察到供体年龄效应。",
+      "source": "https://www.nature.com/articles/s41586-026-11131-0",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41514-026-00573-5",
+      "title": "DNA methylation-based age prediction for epidermal and dermal skin tissues",
+      "zh": "分别利用表皮和真皮 DNA 甲基化预测年龄",
+      "journal": "npj Aging",
+      "jif": 13.0,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "aging"
+      ],
+      "question": "皮肤不同层次是否需要各自的表观遗传年龄模型？",
+      "method": "在表皮与真皮中测量靶位点甲基化，比较六种回归算法，并测试胶带取样的表皮组织。",
+      "finding": "支持向量回归表现最佳，表皮和真皮模型的平均绝对误差分别为 4.1 岁和 3.7 岁。",
+      "source": "https://www.nature.com/articles/s41514-026-00573-5",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11397-4",
+      "title": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism",
+      "zh": "基因治疗改善 SHANK3 相关自闭症狨猴模型的部分表型",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "恢复部分 SHANK3 功能能否改善突触和行为异常？",
+      "method": "在 SHANK3 突变小鼠及狨猴中评估缩短版 SHANK3，比较行为、突触传递或影像学读数。",
+      "finding": "治疗后小鼠皮质纹状体突触传递改善，狨猴的社交行为、部分认知任务表现及功能连接更接近对照动物。",
+      "source": "https://www.nature.com/articles/s41586-026-11397-4",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41588-026-02817-2",
+      "title": "MeCP2-dependent genome–lamina reorganization precedes long gene activation during mouse corticogenesis",
+      "zh": "小鼠皮层发育中，依赖 MeCP2 的基因组与核纤层重排先于长基因激活",
+      "journal": "Nature Genetics",
+      "jif": 25.5,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "神经元长基因在何时脱离核纤层，其位置变化是否影响转录？",
+      "method": "在小鼠胚胎皮层单细胞中同时测量基因组与核纤层接触及转录组，并扰动 MeCP2。",
+      "finding": "长神经元基因通常先脱离核纤层再激活；扰动 MeCP2 会干扰重新定位、长基因表达及神经发生。",
+      "source": "https://www.nature.com/articles/s41588-026-02817-2",
+      "jifSource": "https://www.nature.com/ng/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79909-4",
+      "title": "Pedunculopontine input to the basal ganglia controls locomotion and relieves motor symptoms in a mouse model of Parkinson’s disease",
+      "zh": "脚桥核至基底节的投射调节步态，抑制该输入可缓解帕金森病模型小鼠的运动迟缓",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "脚桥核通过哪条下游通路调节行走？",
+      "method": "在小鼠中追踪和调节脚桥核至黑质网状部的投射，比较步态及帕金森病模型中的运动表现。",
+      "finding": "增强该输入使运动减慢或停止，抑制该输入则减轻模型小鼠的运动迟缓。",
+      "source": "https://www.nature.com/articles/s41467-026-79909-4",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79911-w",
+      "title": "DSCAM preserves neuronal order during radial migration by antagonizing N-cadherin adhesion and UNC5c repulsion",
+      "zh": "DSCAM 通过调节黏附与排斥维持神经元径向迁移的先后顺序",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "发育皮层中相邻迁移神经元如何保持间距？",
+      "method": "活细胞成像记录小鼠锥体神经元迁移，并用镶嵌缺失和功能恢复实验检验 DSCAM。",
+      "finding": "后方神经元靠近前方细胞时通常减速；缺失 DSCAM 后，间距缩短、超越增多，细胞在皮层板边缘聚集。",
+      "source": "https://www.nature.com/articles/s41467-026-79911-w",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1001/jamaneurol.2026.4622",
+      "title": "OnabotulinumtoxinA Injections Targeting the Sphenopalatine Ganglion for Chronic Migraine: A Randomized Clinical Trial",
+      "zh": "靶向蝶腭神经节注射 A 型肉毒毒素治疗慢性偏头痛的随机试验",
+      "journal": "JAMA Neurology",
+      "jif": 23.6,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "这种注射能否减少难治性慢性偏头痛患者的中重度头痛天数？",
+      "method": "挪威多中心随机安慰剂对照试验中，170 人接受治疗并记录头痛日记，主要比较第 5 至 8 周的变化。",
+      "finding": "药物组比安慰剂组平均多减少 0.7 天，95% 置信区间为 −1.7 至 0.3 天，组间差异不显著；部分局部不良反应更常见。",
+      "source": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2857746",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/jama-neurology-262"
+    },
+    {
+      "doi": "10.1038/s41586-026-11407-5",
+      "title": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5",
+      "zh": "不同类型的 DNA 损伤可汇聚为 SBS5 突变特征",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "为何不同组织中都能观察到 SBS5？",
+      "method": "建立突变生成模型，并用癌细胞和非癌细胞的突变谱及基因组修复率检验预测。",
+      "finding": "多种损伤触发的 DNA 合成错误可产生相似突变谱；跨损伤合成和 DNA 修复均可能贡献 SBS5。",
+      "source": "https://www.nature.com/articles/s41586-026-11407-5",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11384-9",
+      "title": "Trans-branching controls polyubiquitin chain signalling in DNA replication",
+      "zh": "分支泛素链调控 DNA 复制中的 PCNA 信号",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "复制受阻后，细胞如何移除复制滑动夹并启动修复？",
+      "method": "分析复制压力下 PCNA 上泛素链的结构，结合抑制剂实验追踪染色质上的 PCNA。",
+      "finding": "PCNA 上积累的分支泛素链促进其由 VCP 移除，使后随链上的缺口可进入依赖 BRCA1 的修复途径。",
+      "source": "https://www.nature.com/articles/s41586-026-11384-9",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11408-4",
+      "title": "Ordered Pyrin inflammasome assembly is licensed by regulated condensation",
+      "zh": "受调控的蛋白凝聚启动 Pyrin 炎症小体有序组装",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "Pyrin 从分散状态进入炎症小体的先后步骤是什么？",
+      "method": "结合冷冻电镜、蛋白组装分析与巨噬细胞实验，比较 Pyrin 凝聚、纤维形成及伙伴招募。",
+      "finding": "Pyrin 凝聚体可作为中间态，促进纤维形成，并选择性招募 ASC 和 caspase-1 前体。",
+      "source": "https://www.nature.com/articles/s41586-026-11408-4",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11130-1",
+      "title": "Lipid kinase PI5P4Kγ suppresses dendritic cell-driven anti-tumour immunity",
+      "zh": "脂质激酶 PI5P4Kγ 抑制树突状细胞驱动的抗肿瘤免疫",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "树突状细胞内的脂质信号如何影响肿瘤免疫？",
+      "method": "在肿瘤模型中结合树突状细胞特异性基因缺失及选择性蛋白降解，检测肿瘤负荷和免疫细胞。",
+      "finding": "树突状细胞缺失该激酶后，肿瘤内效应 T 细胞增加，肿瘤负荷降低。",
+      "source": "https://www.nature.com/articles/s41586-026-11130-1",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11404-8",
+      "title": "Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity",
+      "zh": "成对基因筛选发现 RNF19A 与 RNF19B 冗余抑制抗肿瘤免疫",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "哪些功能重叠的基因使单基因筛选遗漏免疫调控因素？",
+      "method": "在接受免疫检查点阻断的同系肿瘤模型中，成对筛选 2,147 对旁系同源基因。",
+      "finding": "同时缺失两种连接酶可提高多种模型的免疫治疗敏感性；它们共同促进若干细胞因子受体的降解。",
+      "source": "https://www.nature.com/articles/s41586-026-11404-8",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11400-y",
+      "title": "Phosphatidylethanolamine lipids secreted by CD8+ T cells mediate cytotoxic immunity",
+      "zh": "CD8⁺ T 细胞分泌的磷脂酰乙醇胺参与细胞毒性免疫",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "除穿孔素和颗粒酶外，脂质是否也是 T 细胞杀伤效应分子？",
+      "method": "追踪活化 CD8⁺ T 细胞内磷脂酰乙醇胺的合成、囊泡运输、分泌及靶细胞摄取。",
+      "finding": "特定磷脂酰乙醇胺随囊泡释放到免疫突触，对肿瘤细胞和受感染细胞具有细胞毒作用。",
+      "source": "https://www.nature.com/articles/s41586-026-11400-y",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11412-8",
+      "title": "Polo-like kinase 3 restricts HIV-1 translation in resting CD4+ T cells",
+      "zh": "PLK3 限制静息 CD4⁺ T 细胞中的 HIV-1 蛋白翻译",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "宿主细胞本身如何影响潜伏病毒的蛋白表达？",
+      "method": "研究静息 CD4⁺ T 细胞中的宿主激酶活性与病毒蛋白表达之间的关系。",
+      "finding": "PLK3 在这种细胞状态下具有限制病毒蛋白翻译的作用，为理解潜伏储存库提供了线索。",
+      "source": "https://www.nature.com/articles/s41586-026-11412-8",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11377-8",
+      "title": "Multiscale wrinkling and folding dynamics in epithelial shells",
+      "zh": "上皮壳层跨尺度的皱缩与折叠动力学",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "受压时，活上皮组织为何形成不同形状的褶皱？",
+      "method": "在可控形变的上皮壳层实验中改变几何及力学条件，并用三维模型连接细胞骨架与组织变形。",
+      "finding": "细胞收缩和重塑共同决定组织如何缓冲压缩；组织大小、形状及外部约束影响最终褶皱的对称性。",
+      "source": "https://www.nature.com/articles/s41586-026-11377-8",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11383-w",
+      "title": "Lineages leading to European dog breeds diverged by the high Middle Ages",
+      "zh": "通向部分现代欧洲犬种的谱系在中世纪盛期已分化",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "现代育种兴起之前，欧洲犬群是否已出现可辨识的谱系？",
+      "method": "分析 51 个新测序的欧洲古犬基因组，重建祖源混合和谱系分化历史。",
+      "finding": "部分谱系约一千年前已出现遗传分化，并成为当代若干犬种或犬种群的祖先。",
+      "source": "https://www.nature.com/articles/s41586-026-11383-w",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11389-4",
+      "title": "The contribution of animal pollinators to world crops",
+      "zh": "动物传粉者对全球农作物的贡献",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "动物传粉对全球及区域作物的产量和品质贡献有多大？",
+      "method": "综合 80 个国家的 893 项研究，分析 436 种作物的产量和品质。",
+      "finding": "近九成所研究作物受益于动物传粉；作者估算动物传粉贡献了全球作物年产量的 13.4%。",
+      "source": "https://www.nature.com/articles/s41586-026-11389-4",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11386-7",
+      "title": "The oldest known elephant butchery event",
+      "zh": "埃塞俄比亚遗址保存约 260 万年前古人类分割象尸的证据",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "早期石器使用者何时开始获取大型动物组织？",
+      "method": "结合遗址定年、象骨表面痕迹、石器分布及石器拼合，重建同一地点的活动。",
+      "finding": "一具象的遗骸与数百件石器共同保存，形成迄今已知最早的象尸分割记录。",
+      "source": "https://www.nature.com/articles/s41586-026-11386-7",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11419-1",
+      "title": "Rapid global growth and intensification of dengue since 1990",
+      "zh": "1990 年以来全球登革热报告病例快速增长，流行周期趋于同步",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "不同地区报告病例的增长和流行周期有何变化？",
+      "method": "整合 143 国监测资料，通过贝叶斯插补和时间分解重建 1990 至 2024 年的月度报告病例数。",
+      "finding": "研究估计全球报告病例增加至约 33.9 倍；新近受影响地区增长较快，多国流行周期也更趋同步。",
+      "source": "https://www.nature.com/articles/s41586-026-11419-1",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80353-7",
+      "title": "Structural basis of subtype-selective modulation of HCN1 channels",
+      "zh": "HCN1 通道亚型选择性调节的结构基础",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "高度相似的 HCN 通道中，调节剂如何选择 HCN1？",
+      "method": "比较配体结合前后的通道结构，并记录野生型与癫痫相关变体的电流。",
+      "finding": "RO-832 结合时诱导形成不对称口袋；在持续开放的癫痫相关变体中，调节后电流更接近野生型。",
+      "source": "https://www.nature.com/articles/s41467-026-80353-7",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79777-y",
+      "title": "Structural mechanisms of monoamine reuptake inhibition by three classes of antidepressants",
+      "zh": "三类抗抑郁药抑制单胺再摄取的结构机制",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "作用于单胺转运体的药物如何形成不同的靶点偏好？",
+      "method": "用冷冻电镜比较人源单胺转运体与去甲文拉法辛、安舒法辛及卢美哌隆结合后的构象。",
+      "finding": "去甲文拉法辛占据向外开放的 SERT 中央位点；另外两种药物稳定向内开放构象，并揭示邻近的 S4 亚口袋。",
+      "source": "https://www.nature.com/articles/s41467-026-79777-y",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1126/sciadv.aeg0525",
+      "title": "Context-dependent motor choice feedback underlying decision-related signals in sensory cortices",
+      "zh": "运动选择对感觉皮层决策信号的影响取决于任务情境",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "视觉皮层的选择信号有多少反映了眼动计划？",
+      "method": "让猕猴判断视觉运动方向，改变眼跳目标出现的时间，并记录视觉皮层与顶叶神经元活动。",
+      "finding": "预先知道眼跳目标时，运动选择信号占主导；目标尚未出现时，仍可检测到与知觉判断相关的信号。",
+      "source": "https://doi.org/10.1126/sciadv.aeg0525",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances"
+    },
+    {
+      "doi": "10.1126/sciadv.aef4346",
+      "title": "A microcircuit model for initiation and reward-dependent termination of hippocampal replay",
+      "zh": "海马回放如何启动，又为何在奖励地点终止？一项微回路模型研究",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "海马在短暂重现经历时，什么决定回放的起止？",
+      "method": "建立含三类抑制性神经元的 CA3 网络模型，再用实验数据检验模型预测。",
+      "finding": "模型将回放时长与特定抑制性突触的短时程抑制联系起来；实验数据也显示，在奖励地点结束的回放较短。",
+      "source": "https://doi.org/10.1126/sciadv.aef4346",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances"
+    },
+    {
+      "doi": "10.1126/sciadv.aed9754",
+      "title": "Adaptive peritumoral inhibitory GABAergic circuitry restrains glioblastoma progression through tumor-cell GABABR signaling",
+      "zh": "瘤周抑制性神经回路通过肿瘤细胞的 GABA-B 受体限制胶质母细胞瘤生长",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "瘤周抑制性神经元能否限制肿瘤进展？",
+      "method": "结合转录组、电镜和电生理分析神经元与肿瘤细胞的联系，并在移植瘤等模型中调节该通路。",
+      "finding": "激活瘤周抑制性神经元可减慢肿瘤生长；阻断肿瘤细胞的 GABA-B 受体会削弱这一作用。",
+      "source": "https://doi.org/10.1126/sciadv.aed9754",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances"
+    },
+    {
+      "doi": "10.1126/sciadv.aei1951",
+      "title": "Structural basis and spectral engineering of the nonvisual mosquito opsin OPN3 for optogenetic control",
+      "zh": "蚊非视觉视蛋白 OPN3 的结构基础及光遗传控制的光谱改造",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否更精确地用光切换 OPN3 的信号状态？",
+      "method": "结合冷冻电镜、光谱学、突变分析与电生理测量，检验发色团结合口袋对光响应的影响。",
+      "finding": "研究得到光谱分离更好的 OPN3 变体，可逆切换光响应，同时保留 Gi/o 信号传导。",
+      "source": "https://doi.org/10.1126/sciadv.aei1951",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances"
+    },
+    {
+      "doi": "10.1126/scitranslmed.adx3674",
+      "title": "Targeting potassium chloride cotransporter KCC2 to restore motor neuron function in models of amyotrophic lateral sclerosis",
+      "zh": "增强氯离子转运蛋白 KCC2 改善肌萎缩侧索硬化模型的运动神经元功能",
+      "journal": "Science Translational Medicine",
+      "jif": 15.6,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "ALS 早期运动神经元过度兴奋是否与氯离子转运异常有关？",
+      "method": "比较患者组织、患者来源神经元和两种 ALS 小鼠模型，测量 KCC2 膜表达、氯离子转运及运动表现。",
+      "finding": "模型小鼠出现症状前，运动神经元膜上的 KCC2 已减少。增强 KCC2 可改善氯离子转运、延迟运动障碍，并延长突变小鼠寿命。",
+      "source": "https://doi.org/10.1126/scitranslmed.adx3674",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-translational-medicine-14113"
+    },
+    {
+      "doi": "10.1212/WNL.0000000000218841",
+      "title": "Peripheral Nerve Function and Mortality Risk in Older Adults: Findings From the Health, Aging, and Body Composition Study",
+      "zh": "老年人周围神经功能与死亡风险的关系",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "老年人感觉和运动神经功能下降与长期死亡风险有何关联？",
+      "method": "对 2197 名老年人测量足部感觉与腓神经传导，随访最长 14 年，并校正人口学、生活方式和合并症等因素。",
+      "finding": "多项神经功能受损与较高死亡风险相关。有至少三项损害者的校正风险比为 1.89（95% 置信区间 1.51–2.37）。",
+      "source": "https://doi.org/10.1212/WNL.0000000000218841",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288"
+    },
+    {
+      "doi": "10.1161/CIRCRESAHA.126.328909",
+      "title": "Loss of Macrophage Piezo1 Promotes Progressive Cardiac Dysfunction With Age",
+      "zh": "巨噬细胞 Piezo1 缺失促进随年龄进展的心功能下降",
+      "journal": "Circulation Research",
+      "jif": 18,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "aging"
+      ],
+      "question": "心脏巨噬细胞对机械刺激的感知如何影响心脏衰老？",
+      "method": "比较不同年龄小鼠的心脏单细胞及单核转录组，在髓系细胞中敲除 Piezo1，并以人心脏数据交叉验证。",
+      "finding": "巨噬细胞 Piezo1 表达随年龄降低。髓系细胞缺失 Piezo1 后，清除心肌细胞来源物质的能力下降，小鼠逐渐出现心功能障碍。",
+      "source": "https://doi.org/10.1161/CIRCRESAHA.126.328909",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/454"
+    },
+    {
+      "doi": "10.1002/smll.77095",
+      "title": "Self-Adaptive Zn/Co-MOF-LA Nanomotors Reverse MSCs Senescence and Remodel Metabolic Homeostasis for Infectious Bone Regeneration in Persistent Apical Periodontitis",
+      "zh": "自适应锌钴纳米马达缓解间充质干细胞衰老，促进感染性骨缺损修复",
+      "journal": "Small",
+      "jif": 11.9,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "aging"
+      ],
+      "question": "持续性根尖周炎环境下，能否通过缓解干细胞衰老促进修复？",
+      "method": "构建响应病灶微环境的纳米马达，分析间充质干细胞的衰老、代谢及骨再生指标，并以虚拟敲除探查候选代谢节点。",
+      "finding": "该材料在模型中减轻了细胞衰老表型，并随微环境变化先后发挥抗感染和促修复作用。",
+      "source": "https://doi.org/10.1002/smll.77095",
+      "jifSource": "https://www.onlinelibrary.wiley.com/journal/16136829"
+    },
+    {
+      "doi": "10.1002/smll.77118",
+      "title": "Multifunctional Gold Nanoclusters Ameliorate Parkinson's Disease Pathology through α-Synuclein Fibril Remodeling and Antioxidant Protection",
+      "zh": "多功能金纳米簇通过重塑 α-突触核蛋白纤维和抗氧化作用缓解帕金森病模型病理",
+      "journal": "Small",
+      "jif": 11.9,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否同时减少既有 α-突触核蛋白聚集和氧化损伤？",
+      "method": "在无细胞体系、原代神经元及帕金森病小鼠模型中，检测金纳米簇对纤维、蛋白稳态及运动表现的影响。",
+      "finding": "纳米簇在体外破坏纤维结构，降低神经元内病理性蛋白积累。模型小鼠接受处理后，多巴胺能系统和运动表现均有改善。",
+      "source": "https://doi.org/10.1002/smll.77118",
+      "jifSource": "https://www.onlinelibrary.wiley.com/journal/16136829"
+    }
+  ],
+  "updatedAt": "2026-12-10T00:10:37.890442+00:00"
+}
