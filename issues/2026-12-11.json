@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-11",
+  "status": "partial",
+  "coverageNote": "数字为已核实的 12 月 10 日在线首发原创研究；同一 DOI 仅保留一条，跨栏研究分别计数。已对照 PubMed、Crossref 和期刊页面，部分期刊仍有索引延迟。其它生物学栏目前收录的研究均来自 Science。",
+  "articles": [
+    {
+      "doi": "10.1109/TMI.2026.3762346",
+      "title": "RGAC-LMM: Rough Graph Approximate Classification Large Multimodal Model for Alzheimer's Disease Diagnosis",
+      "zh": "用粗糙图近似分类多模态模型辅助阿尔茨海默病诊断",
+      "journal": "IEEE Transactions on Medical Imaging",
+      "jif": 12.4,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "模型能否从多种检查中找出决定分类的关键证据？",
+      "method": "研究为各模态建立编码器，将证据组织为图，在 ADNI 数据上比较分类表现，并评估报告生成。",
+      "finding": "在 ADNI 正常对照与 AD 二分类中，准确率为 94.78%，AUC 为 0.9551；这些指标来自研究数据集。",
+      "source": "https://doi.org/10.1109/TMI.2026.3762346",
+      "jifSource": "https://open.ieee.org/wp-content/uploads/IEEE-Title-List-September-2026-CAPES.pdf"
+    },
+    {
+      "doi": "10.1038/s41467-026-79927-2",
+      "title": "Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease",
+      "zh": "海马锥体神经元突触蛋白图谱揭示阿尔茨海默病模型中的输入重塑",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "同一神经元的远端与近端输入有何差异，在 AD 模型中又如何变化？",
+      "method": "研究用细胞内抗体引导邻近标记，在小鼠 CA1 锥体神经元中分别绘制不同突触支架附近的蛋白图谱。",
+      "finding": "近端和远端输入具有不同的蛋白组成。AD 模型早期出现信号与代偿变化，随后出现与翻译相关的改变及谷氨酸能组分下降。",
+      "source": "https://www.nature.com/articles/s41467-026-79927-2",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1093/brain/awag432",
+      "title": "In vivo discordant change in microglial activation and mitochondrial activity in ageing and Alzheimer's disease",
+      "zh": "衰老与阿尔茨海默病活体脑中，小胶质细胞活化与线粒体活动呈不同变化",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "两种变化是否发生在相同脑区，并遵循同一空间顺序？",
+      "method": "研究比较年轻及老年对照与早期 AD 患者的 PET 信号，66 名患者中有 30 名同时完成两种关键示踪剂扫描。",
+      "finding": "AD 患者的小胶质细胞活化标志升高，线粒体复合体 I 可用性下降。两者在外侧颞叶等区域负相关，但跨脑区的变化模式不同。",
+      "source": "https://doi.org/10.1093/brain/awag432",
+      "jifSource": "https://academic.oup.com/Brain/pages/About"
+    },
+    {
+      "doi": "10.1038/s41413-026-00586-6",
+      "title": "Protein kinase G activation prevents osteoblast senescence and age-dependent osteoporosis",
+      "zh": "激活蛋白激酶 G 减轻成骨细胞衰老和老龄小鼠骨质疏松",
+      "journal": "Bone Research",
+      "jif": 20.1,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "aging"
+      ],
+      "question": "老龄骨组织的氧化损伤和成骨功能能否同时改善？",
+      "method": "在老龄小鼠成骨细胞中增强 PKG2 活性，或给予一氧化氮供体，并检测骨强度、细胞衰老和 DNA 损伤。",
+      "finding": "两种干预均减轻年龄相关骨丢失，改善骨强度，并降低骨组织的氧化应激、DNA 损伤和衰老标志。",
+      "source": "https://www.nature.com/articles/s41413-026-00586-6",
+      "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=4127"
+    },
+    {
+      "doi": "10.1038/s41514-026-00585-1",
+      "title": "Oyster dodecapeptide targets Keap1 to alleviate sarcopenia through Nrf2 activation and mitochondrial protection",
+      "zh": "牡蛎来源十二肽通过 Keap1–Nrf2 通路减轻年龄相关肌肉萎缩",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "aging"
+      ],
+      "question": "该肽能否改善衰老肌细胞的线粒体功能和肌肉表现？",
+      "method": "在线虫、老龄小鼠、人和小鼠肌细胞中评估运动、细胞分化、氧化应激及线粒体功能。",
+      "finding": "该肽与 Keap1 结合并促进 Nrf2 应答，减少肌细胞衰老；老龄小鼠肌萎缩减轻，运动表现改善。",
+      "source": "https://www.nature.com/articles/s41514-026-00585-1",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
+    },
+    {
+      "doi": "10.1186/s40035-026-00603-y",
+      "title": "Molecular and neuropathological signatures of neuronal dysfunction in Alzheimer's disease",
+      "zh": "阿尔茨海默病神经元功能失衡的分子与病理特征",
+      "journal": "Translational Neurodegeneration",
+      "jif": 19.1,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "哪些分子变化对应活体脑网络的兴奋与抑制失衡？",
+      "method": "将同一批参与者生前的功能影像与死后组学、病理整合，以生物物理模型估计区域兴奋与抑制比，并在独立队列验证。",
+      "finding": "研究识别出与区域比值相关的 89 个基因、101 种蛋白；多个脑区的比值与神经原纤维缠结严重度呈倒 U 形关系。",
+      "source": "https://doi.org/10.1186/s40035-026-00603-y",
+      "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=22873"
+    },
+    {
+      "doi": "10.1038/s43587-026-01287-9",
+      "title": "Single-cell profiling of limbic excitatory neurons reveals dysregulation of metabolic pathways in Parkinson’s disease",
+      "zh": "单核图谱揭示帕金森病杏仁核兴奋性神经元的代谢异常",
+      "journal": "Nature Aging",
+      "jif": 25,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "杏仁核内哪些细胞在帕金森病中出现选择性改变？",
+      "method": "对患者及年龄匹配对照的杏仁核进行单核 RNA 测序，分析约 16.8 万个转录组，并在诱导多能干细胞来源神经元中检验候选通路。",
+      "finding": "兴奋性神经元出现包括 TFEB 上调在内的代谢转录变化，小胶质细胞向活化状态偏移。",
+      "source": "https://www.nature.com/articles/s43587-026-01287-9",
+      "jifSource": "https://www.nature.com/nataging/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79653-9",
+      "title": "Bidirectional human-AI collaboration in brain tumour assessment improves both expert human and AI agent performance",
+      "zh": "医生与 AI 双向协作改善脑肿瘤影像评估",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "仅凭增强前 MRI 推断病灶是否强化时，医生与 AI 能否互相帮助？",
+      "method": "11 名放射科医师在随机交叉阅片研究中评估来自四国的 564 个病例，比较彼此提供辅助前后的表现。",
+      "finding": "AI 辅助下医生的平衡准确率由 0.698 升至 0.743；加入医生意见后 AI 的平衡准确率由 0.824 升至 0.842。",
+      "source": "https://www.nature.com/articles/s41467-026-79653-9",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80628-z",
+      "title": "Scalp EEG predicts intracranial brain activity in humans",
+      "zh": "头皮脑电可部分预测人脑颅内电活动",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "无创脑电能解释多少深部脑活动？",
+      "method": "同步采集 20 名癫痫患者头皮和颅内脑电，用正则化回归及留一患者交叉验证预测不同脑区信号。",
+      "finding": "低于 12 Hz 的活动最易预测，模型在全部触点上解释约 6%–9% 的低频信号方差，预测效果随位置与深度变化。",
+      "source": "https://www.nature.com/articles/s41467-026-80628-z",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79835-5",
+      "title": "Dynamic resource allocation orchestrates physical simulation in the human brain",
+      "zh": "人脑通过动态分配认知资源模拟物体运动",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "大脑如何权衡模拟运动的准确度和计算成本？",
+      "method": "研究用遮挡下的小球碰撞任务，结合功能 MRI、脑磁图、瞳孔反应与计算模型。",
+      "finding": "脑信号同时反映实时运动追踪与碰撞前约 700 毫秒的预测。动态分配资源的模型能解释这两种时间尺度及行为表现。",
+      "source": "https://www.nature.com/articles/s41467-026-79835-5",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41593-026-02522-7",
+      "title": "Overnight circuit remodeling enables the onset of caregiving in juveniles",
+      "zh": "一夜之间的神经回路重塑使幼鼠开始照护幼崽",
+      "journal": "Nature Neuroscience",
+      "jif": 20.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "没有照护经验的幼鼠何时获得照护能力？",
+      "method": "在不同日龄的小鼠中记录视前区神经元活动，检测突触输入并扰动神经元或小胶质细胞。",
+      "finding": "照护行为在出生后第 14 至 15 天出现。移除小胶质细胞会阻断相关突触重排和照护行为的出现。",
+      "source": "https://www.nature.com/articles/s41593-026-02522-7",
+      "jifSource": "https://www.nature.com/neuro/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41746-026-03518-0",
+      "title": "Integrating digital and traditional cognitive assessments for clinical cognitive care: a large-scale comparative study",
+      "zh": "数字与传统认知测验在不同年龄和教育人群中的表现",
+      "journal": "npj Digital Medicine",
+      "jif": 18.0,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "aging",
+        "neuro"
+      ],
+      "question": "哪类测验更易捕捉年龄相关认知差异和轻度认知障碍？",
+      "method": "研究比较 77621 名参与者的四种认知测验，并在临床诊断子样本和外部样本中验证。",
+      "finding": "不同工具对年龄与教育差异的敏感度不同。数字化 BCAT 在临床子样本识别轻度认知障碍的表现与 MoCA 和中文版 MMSE 相近。",
+      "source": "https://www.nature.com/articles/s41746-026-03518-0",
+      "jifSource": "https://www.nature.com/npjdigitalmed/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80773-5",
+      "title": "MYC-induced hypertranscription drives pathological vascular remodeling in sporadic arteriovenous malformations",
+      "zh": "MYC 驱动的转录增强促进散发性脑动静脉畸形的血管重塑",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "异常 KRAS 信号如何改变脑血管内皮？",
+      "method": "比较人脑动静脉畸形组织与细胞模型，并在斑马鱼中检验抑制 MYC 的效果。",
+      "finding": "患者内皮细胞出现转录增强特征。在模型中抑制 MYC 可减轻内皮细胞异常生长、血管扩张和动静脉分流。",
+      "source": "https://www.nature.com/articles/s41467-026-80773-5",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1212/WNL.0000000000218907",
+      "title": "Age-Dependent Penetrance of Creutzfeldt-Jakob Disease in PRNP E200K Carriers",
+      "zh": "PRNP E200K 携带者克雅病的年龄别外显风险",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "携带者发病风险是否会持续随年龄升高？",
+      "method": "用以色列登记队列的 870 名携带者估计分年龄段发病率，并考虑其他原因死亡的竞争风险。",
+      "finding": "发病率在 75–79 岁最高，随后下降；至约 85 岁死于克雅病的累计发生率估计为 78.5%。",
+      "source": "https://doi.org/10.1212/WNL.0000000000218907",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288"
+    },
+    {
+      "doi": "10.1212/WNL.0000000000218857",
+      "title": "Prognostic Significance of Covert Diffusion-Weighted Imaging-Positive Lesions in Cerebral Autosomal Dominant Arteriopathy With Subcortical Infarcts and Leukoencephalopathy",
+      "zh": "遗传性脑小血管病中无症状弥散加权高信号病灶的预后意义",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "无症状病灶能否预测卒中、认知下降或新发腔隙？",
+      "method": "在法国 CADASIL 队列随访 536 人，用纵向模型比较影像病灶与结局。",
+      "finding": "病灶与新发腔隙较多有关，与卒中或残疾无独立关联；纳入随时间变化的 MRI 指标后，认知下降的关联减弱。",
+      "source": "https://doi.org/10.1212/WNL.0000000000218857",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288"
+    },
+    {
+      "doi": "10.1212/WNL.0000000000218882",
+      "title": "Peripheral Plasma Calcitonin Gene-Related Peptide as a Biomarker of Erenumab Response in Migraine: A Registry for Migraine Study",
+      "zh": "外周血 CGRP 能否预测偏头痛患者对依瑞奈尤单抗的反应？",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "治疗前或治疗中的血浆 CGRP 是否能区分应答者？",
+      "method": "前瞻随访 620 名偏头痛患者，结合头痛日记与血浆测量评估用药后的变化。",
+      "finding": "基线 CGRP 未预测偏头痛日数下降，随访中的血浆变化也未区分应答者。",
+      "source": "https://doi.org/10.1212/WNL.0000000000218882",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288"
+    },
+    {
+      "doi": "10.1172/JCI211068",
+      "title": "Striatal dopamine receptor binding imbalance in opioid use disorder",
+      "zh": "阿片类物质使用障碍患者纹状体多巴胺受体结合失衡",
+      "journal": "Journal of Clinical Investigation",
+      "jif": 14.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "动物模型提示的 D1 与 D2 受体失衡是否也见于人脑？",
+      "method": "用两种 PET 示踪剂比较 76 名患者和 39 名对照的受体可用性。",
+      "finding": "患者纹状体 D1/D2 可用性比值升高，与渴求及负性情绪相关，在长期戒断者中也可见。",
+      "source": "https://doi.org/10.1172/JCI211068",
+      "jifSource": "https://www.jci.org/kiosks/about"
+    },
+    {
+      "doi": "10.1172/JCI204474",
+      "title": "Translational readthrough of cryptic nonsense variants drives late-onset rare disease phenotypes and age-related genetic burden",
+      "zh": "无义变异的翻译通读与迟发罕见病表型有关",
+      "journal": "Journal of Clinical Investigation",
+      "jif": 14.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "aging",
+        "neuro"
+      ],
+      "question": "通常被视为完全失活的变异为何可能在中晚年才引起症状？",
+      "method": "分析迟发肌病与神经症状患者的基因型、组织转录本和蛋白，并在小鼠中检验通读机制。",
+      "finding": "部分 SELENON 和 ERCC6 无义变异仍可产生少量全长蛋白，为患者表型较轻或迟发提供机制解释。",
+      "source": "https://doi.org/10.1172/JCI204474",
+      "jifSource": "https://www.jci.org/kiosks/about"
+    },
+    {
+      "doi": "10.1161/STROKEAHA.126.057165",
+      "title": "Intracortical Lobar Cerebral Microbleeds Predict Higher Risk of Recurrence in Intracerebral Hemorrhage Survivors",
+      "zh": "脑叶皮层内微出血提示脑出血幸存者复发风险较高",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "微出血所在的皮层层次能否帮助判断复发风险？",
+      "method": "对 542 名自发性脑出血患者按 MRI 微出血分布分组，中位随访 25.5 个月。",
+      "finding": "与无脑叶微出血者相比，皮层内型患者的复发风险比为 3.93，95% 置信区间为 1.27–12.18。",
+      "source": "https://doi.org/10.1161/STROKEAHA.126.057165",
+      "jifSource": "https://www.bioxbio.com/journal/STROKE"
+    },
+    {
+      "doi": "10.1161/STROKEAHA.126.057043",
+      "title": "Care Bundle Delivery and In-Hospital Outcomes in Intracerebral Hemorrhage: An International Registry-Based Analysis",
+      "zh": "多国登记研究分析脑出血急性期组合照护与院内结局",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "落实多项急性照护措施是否与生存及出院功能有关？",
+      "method": "分析 65 国 26357 名自发性脑出血患者的登记数据，校正严重程度等因素。",
+      "finding": "接受组合照护与较低院内死亡率相关，但与出院时获得良好功能结局的关联不明显。",
+      "source": "https://doi.org/10.1161/STROKEAHA.126.057043",
+      "jifSource": "https://www.bioxbio.com/journal/STROKE"
+    },
+    {
+      "doi": "10.1126/science.aeh5125",
+      "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+      "zh": "背外侧前额叶神经元编码组合推理中的最优结果上限",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "猕猴如何在受约束的选项中评估最佳可能结果？",
+      "method": "训练猕猴完成组合优化任务，同时记录背外侧前额叶单神经元活动并比较算法预测。",
+      "finding": "神经活动反映当前选项可达到的结果上限，即使首次遇到问题也能观察到这种信号。",
+      "source": "https://doi.org/10.1126/science.aeh5125",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aeg1460",
+      "title": "Meta-decision-making in hierarchical planning",
+      "zh": "人类在分层规划中如何决定采用哪种决策策略",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "何时值得把问题拆成子目标，即便可能牺牲最优解？",
+      "method": "改变导航任务的环境规模、时间跨度、资源和目标确定性，并以计算模型拟合行为。",
+      "finding": "环境更大、目标更不确定或资源更有限时，参与者更倾向采用分层规划，规划投入的时间分布也随之改变。",
+      "source": "https://doi.org/10.1126/science.aeg1460",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aed1271",
+      "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
+      "zh": "BAP1 缺失肿瘤通过脑干回路增强交感输出并推动髓系造血",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "局部肿瘤如何引起全身自主神经与造血变化？",
+      "method": "研究结合跨突触示踪和全脑、全身成像，追踪外周肿瘤与蓝斑核的联系。",
+      "finding": "肿瘤经传入通路激活蓝斑核，随后交感活动增强，骨髓造血偏向髓系；中断该回路可限制模型中的肿瘤生长。",
+      "source": "https://doi.org/10.1126/science.aed1271",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aej0828",
+      "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
+      "zh": "mTORC1 相关疾病中癫痫发作与认知障碍源于不同下游机制",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "neuro"
+      ],
+      "question": "控制发作是否也能修复记忆障碍？",
+      "method": "在缺失 Depdc5 的小鼠和人神经元中比较对 mTORC1、整合应激反应及 Raptor 的干预。",
+      "finding": "不同干预可分别改善发作或记忆；靶向 Raptor 则在小鼠中同时改善两种表型。",
+      "source": "https://doi.org/10.1126/science.aej0828",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aei8587",
+      "title": "Androgen deprivation induces prostate epithelial ferroptosis",
+      "zh": "雄激素剥夺诱导前列腺上皮铁死亡",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "other"
+      ],
+      "question": "雄激素如何维持正常和肿瘤性前列腺上皮的生存？",
+      "method": "研究结合基因修饰小鼠和人源器官型培养，分析上皮与间质的信号作用。",
+      "finding": "雄激素受体通过上皮内通路及间质来源信号维持抗铁死亡能力；剥夺雄激素可引起腔面上皮细胞铁死亡。",
+      "source": "https://doi.org/10.1126/science.aei8587",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aed6509",
+      "title": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
+      "zh": "野生红松鼠通过调整繁殖时机补偿早期逆境",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "other"
+      ],
+      "question": "幼年逆境如何影响终生繁殖投入？",
+      "method": "利用 405 只雌性野生红松鼠数十年的追踪记录，分析逾千次繁殖尝试。",
+      "finding": "早年外源死亡风险较高与首次繁殖投入增加相关，而母体投入不足与较晚繁殖投入相关；两种调整均有助维持终生适合度。",
+      "source": "https://doi.org/10.1126/science.aed6509",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aed2894",
+      "title": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
+      "zh": "细胞质硝酸盐传感器 NLP7 通过钙信号调节植物地上部生长",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "other"
+      ],
+      "question": "根部硝酸盐如何快速改变地上部的生长程序？",
+      "method": "结合实时单细胞成像、磷酸化分析和转录及翻译层面的测量。",
+      "finding": "NLP7 触发钙信号，经 CPK 与 TOR 通路促进蛋白翻译、叶绿体发生和地上部生长。",
+      "source": "https://doi.org/10.1126/science.aed2894",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aei0873",
+      "title": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
+      "zh": "两个电子分流模块的耦合为芳香环还原供能",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "other"
+      ],
+      "question": "微生物如何为难以还原的芳香环提供足够的还原力？",
+      "method": "研究以冷冻电镜、细胞内冷冻断层成像和酶学分析研究苯甲酰辅酶 A 还原酶复合体。",
+      "finding": "两个黄素依赖的电子分流模块依次耦合，将电子输送至催化中心，并把另一支电子流接入呼吸链。",
+      "source": "https://doi.org/10.1126/science.aei0873",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aei5158",
+      "title": "Evolution and maintenance of a transspecies color polymorphism in Midas cichlid fishes",
+      "zh": "米达斯慈鲷跨物种体色多态性的演化与维持",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "other"
+      ],
+      "question": "鱼按颜色择偶，为何灰褐色与金色类群仍交流基因？",
+      "method": "结合泛基因组、生态观测和择偶实验，比较体色相关结构变异与成体表型。",
+      "finding": "部分遗传上为金色的成熟鱼仍保留深色体表，并按可见颜色择偶。基因型与表型暂时不一致可维持基因流。",
+      "source": "https://doi.org/10.1126/science.aei5158",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.ads2079",
+      "title": "Distinct tricarboxylic acid cycle dependencies in normal lung tissue and lung adenocarcinoma",
+      "zh": "正常肺组织与肺腺癌依赖不同的三羧酸循环环节",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "other"
+      ],
+      "question": "同一谱系的正常肺上皮和肿瘤是否依赖相同的代谢酶？",
+      "method": "在小鼠肺上皮与 KRAS 驱动的肺腺癌模型中删除代谢酶，分析发育和肿瘤生长。",
+      "finding": "缺失 MDH2 未明显损害肺发育或成年肺功能，却抑制肿瘤起始和进展；替代的草酰乙酸来源可部分绕过该限制。",
+      "source": "https://doi.org/10.1126/science.ads2079",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aei9115",
+      "title": "Trehalose 6-phosphate-sensing proteins couple sucrose availability to plant growth",
+      "zh": "感知海藻糖-6-磷酸的蛋白将蔗糖供应与植物生长相连",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "other"
+      ],
+      "question": "植物如何把糖供应信号转化为生长反应？",
+      "method": "比较拟南芥突变体，结合激酶实验、交联质谱和结构建模分析信号传递。",
+      "finding": "第二类海藻糖磷酸合酶蛋白感知信号并抑制 SnRK1；相关蛋白缺失时根系生长尤其受影响。",
+      "source": "https://doi.org/10.1126/science.aei9115",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aei5238",
+      "title": "Structural basis of CO2/HCO3- perception by plant protein kinase heterodimer",
+      "zh": "植物蛋白激酶异二聚体感知二氧化碳和碳酸氢根的结构基础",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "other"
+      ],
+      "question": "气孔如何通过激酶复合体感知二氧化碳升高？",
+      "method": "解析 MPK4–HT1 复合体的冷冻电镜结构，并用计算分析及突变实验验证界面。",
+      "finding": "界面结构支持碳酸氢根稳定复合体；改变该界面会削弱二氧化碳诱导的二聚化和气孔关闭。",
+      "source": "https://doi.org/10.1126/science.aei5238",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    }
+  ],
+  "updatedAt": "2026-12-11T00:05:00.724275+00:00"
+}
