@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "status": "partial",
-  "coverageNote": "数字为已核实的 12 月 10 日在线首发原创研究；同一 DOI 仅保留一条，跨栏研究分别计数。已对照 PubMed、Crossref 和期刊页面，部分期刊仍有索引延迟。其它生物学栏目前收录的研究均来自 Science。",
+  "coverageNote": "09:00 复核补录《六个老龄队列中，身体功能与认知变化如何区分五年死亡风险》。篇数为已核实的 12 月 10 日首发原创研究，同一 DOI 去重，跨栏研究分别计数。部分期刊索引覆盖仍不完整。",
   "articles": [
     {
       "doi": "10.1109/TMI.2026.3762346",
@@ -196,7 +196,7 @@
       "title": "Integrating digital and traditional cognitive assessments for clinical cognitive care: a large-scale comparative study",
       "zh": "数字与传统认知测验在不同年龄和教育人群中的表现",
       "journal": "npj Digital Medicine",
-      "jif": 18.0,
+      "jif": 18,
       "year": 2025,
       "date": "2026-12-10",
       "groups": [
@@ -550,7 +550,25 @@
       "finding": "界面结构支持碳酸氢根稳定复合体；改变该界面会削弱二氧化碳诱导的二聚化和气孔关闭。",
       "source": "https://doi.org/10.1126/science.aei5238",
       "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1038/s41514-026-00607-y",
+      "title": "Cross-cohort evaluation of 5-year mortality prediction with functional-cognitive phenotyping across multinational ageing cohorts",
+      "zh": "六个老龄队列中，身体功能与认知变化如何区分五年死亡风险",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "aging"
+      ],
+      "question": "身体功能和认知能力的共同变化能否区分老年人的五年死亡风险？预测模型换到另一人群后表现如何？",
+      "method": "研究统一六个老龄队列的指标，纳入 107805 名五年结局明确的参与者。每次留出一个队列，用其余队列训练 LightGBM，再在留出队列检验预测。",
+      "finding": "身体功能和认知均稳定者的五年死亡率为 8.3%，两者均恶化者为 36.6%。18 项变量模型在留出队列的平均 AUROC 为 0.827，但对绝对风险的估计仍需在当地人群中校准。",
+      "source": "https://www.nature.com/articles/s41514-026-00607-y",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact",
+      "supplemental": true
     }
   ],
-  "updatedAt": "2026-12-11T00:05:00.724275+00:00"
+  "updatedAt": "2026-12-11T01:01:52Z"
 }
