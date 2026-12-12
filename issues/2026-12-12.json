@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-12",
+  "status": "partial",
+  "coverageNote": "已核对 PubMed 电子发表日期、Crossref 记录及期刊页面。数字为当前核实的原创研究，跨栏文章分别计数。三本主刊的其它生物学研究尚无已核实条目，部分索引存在限流或收录延迟。",
+  "articles": [
+    {
+      "doi": "10.1038/s41467-026-80651-0",
+      "title": "Human iPSC models reveal APOE4-induced microglial remodeling and extracellular vesicle dysregulation in AD pathogenesis",
+      "zh": "APOE4 改变人源小胶质细胞释放的囊泡，并加重神经元 tau 病理",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "APOE4 是否通过小胶质细胞与神经元之间的通信影响 AD 病理？",
+      "method": "比较等基因背景的人 iPSC 来源小胶质细胞，分析其吞噬、囊泡蛋白组成，以及与神经元共培养时的病理变化。",
+      "finding": "APOE4 小胶质细胞吞噬减弱，其囊泡扰乱神经元蛋白稳态和放电。抑制小胶质细胞的 NF-κB 信号可减轻囊泡相关神经元损伤和 tau 病理。",
+      "source": "https://www.nature.com/articles/s41467-026-80651-0",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41514-026-00593-1",
+      "title": "Sex-specific plasma proteomic signatures of incident Alzheimer’s disease: 15-year trajectories and risk prediction",
+      "zh": "阿尔茨海默病确诊前 15 年的血浆蛋白变化存在性别差异",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "确诊前哪些蛋白变化为两性共有，哪些可能改善分性别风险预测？",
+      "method": "研究分析英国生物样本库 52431 名基线无痴呆者的血浆蛋白，按性别估计发病关联，并重建诊断前轨迹。",
+      "finding": "GFAP 和 NEFL 在两性中均与后续发病相关，女性的升高趋势更陡。蛋白评分与传统风险因素联合预测的总体 AUC 为 0.908。",
+      "source": "https://www.nature.com/articles/s41514-026-00593-1",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh3739",
+      "title": "Wearable-informed generative digital avatars predict task-conditioned post-stroke locomotion",
+      "zh": "用可穿戴传感器和生成式人体模型预测卒中后的坡道与楼梯步态",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "平地步行数据能否预测患者在新环境中的动作？",
+      "method": "用五个惯性传感器记录一次 20 米步行，以物理模型和模仿学习生成个体化动作，在 11 名患者中验证预测，另做 21 人随机可行性研究。",
+      "finding": "模型能预测患者爬坡和上楼时的姿势。小规模试验中，使用模型辅助康复者的下肢运动评分平均提高 6.0 分，对照组为 3.7 分。",
+      "source": "https://doi.org/10.1126/sciadv.aeh3739",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1126/sciadv.aei2799",
+      "title": "Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline",
+      "zh": "单核图谱揭示衰老如何改变海马对学习的转录应答",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "aging",
+        "neuro"
+      ],
+      "question": "记忆受损的老龄小鼠在哪些细胞中失去了正常的学习应答？",
+      "method": "对年轻和不同记忆受损程度的老龄小鼠分析约 63 万个海马细胞核，比较基线及学习后 1 小时、5 小时的转录状态。",
+      "finding": "兴奋性神经元、少突胶质谱系和小胶质细胞的变化与记忆损害程度相关。部分基因在学习前已异常，之后对学习的应答也减弱。",
+      "source": "https://doi.org/10.1126/sciadv.aei2799",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1038/s43587-026-01281-1",
+      "title": "Bone marrow spatiotemporal metabolome identifies disrupted lipid homeostasis as contributory to hematopoietic stem cell aging",
+      "zh": "骨髓空间代谢图谱揭示局部脂质失衡与造血干细胞衰老的联系",
+      "journal": "Nature Aging",
+      "jif": 25,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "aging"
+      ],
+      "question": "同一块骨髓中的造血干细胞为何对衰老的易感性不同？",
+      "method": "用质谱成像绘制未脱钙小鼠股骨的代谢分区，再结合移植和代谢补充实验检验干细胞功能。",
+      "finding": "一个生态位出现油酸减少、脂质活性氧升高和干细胞耗竭。补充油酸主要改善该区老龄干细胞的植入能力，这一效应依赖过氧化物酶体。",
+      "source": "https://www.nature.com/articles/s43587-026-01281-1",
+      "jifSource": "https://www.nature.com/nataging/journal-impact"
+    },
+    {
+      "doi": "10.1038/s43587-026-01268-y",
+      "title": "A temporal hierarchy determines epigenetic aging",
+      "zh": "从毫秒到数十年：DNA 甲基化衰老的时间层次",
+      "journal": "Nature Aging",
+      "jif": 25,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "aging"
+      ],
+      "question": "快速的分子事件如何累积为缓慢的表观遗传衰老？",
+      "method": "整合覆盖不同时间尺度的 DNA 甲基化测序数据，用统计动力学模型比较能够解释观测结果的过程。",
+      "finding": "模型将变化归为三层：毫秒级的随机分子相互作用、历时数日至数周的稳态建立，以及历时数年至数十年的稳态间转换。",
+      "source": "https://www.nature.com/articles/s43587-026-01268-y",
+      "jifSource": "https://www.nature.com/nataging/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80028-3",
+      "title": "Enhancing posterior parietal cortex activity improves exploratory learning in aged mice",
+      "zh": "增强后顶叶皮层活动改善老龄小鼠的探索性学习",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "老龄小鼠为何较少放弃已获奖励的选择，尝试另一策略？",
+      "method": "在状态与动作关联任务中，用双光子成像记录选择间期的神经活动，并用光遗传学改变该时段的皮层活动。",
+      "finding": "老龄小鼠尝试新策略前的后顶叶信号减弱。增强该信号使其更愿意探索、学习更快；抑制年轻小鼠的信号则产生相反效果。",
+      "source": "https://www.nature.com/articles/s41467-026-80028-3",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s43587-026-01272-2",
+      "title": "TSPAN13 spatially organizes epidermal growth factor signaling to support divergent functional outcomes in senescence and cancer",
+      "zh": "TSPAN13 组织内体 EGFR 信号，在细胞衰老和肿瘤中产生不同效应",
+      "journal": "Nature Aging",
+      "jif": 25,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "aging"
+      ],
+      "question": "EGFR 信号为何能在衰老和癌细胞中持续存在？",
+      "method": "研究比较衰老细胞与 EGFR 突变癌细胞中的内体凝聚体，并在小鼠模型中检验干预效果。",
+      "finding": "TSPAN13 促使 EGFR 与 GRB2 形成凝聚体，减缓受体降解。持续信号在衰老细胞中支持分泌表型，在癌细胞中促进增殖。",
+      "source": "https://www.nature.com/articles/s43587-026-01272-2",
+      "jifSource": "https://www.nature.com/nataging/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80063-0",
+      "title": "The non-inflammatory SASP component PLOD3 drives vascular ageing via collagen stabilization",
+      "zh": "衰老细胞分泌的 PLOD3 通过稳定胶原促进动脉硬化",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "aging"
+      ],
+      "question": "衰老细胞的非炎症性分泌成分是否改变血管力学？",
+      "method": "研究从线虫筛选候选分子，在老龄小鼠中检验血管平滑肌细胞 PLOD3 的作用，并分析人群血液指标。",
+      "finding": "老龄小鼠主动脉壁中的 PLOD3 促使胶原稳定、动脉变僵硬；降低其表达改善动脉弹性及运动表现。人群中循环 PLOD3 与动脉僵硬度相关。",
+      "source": "https://www.nature.com/articles/s41467-026-80063-0",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-78663-x",
+      "title": "Phosphoproteome modifications and cortical circuit dysfunction are linked to the early-stage progression of alpha-synuclein aggregation",
+      "zh": "α-突触核蛋白早期聚集伴随皮层磷酸化与回路功能异常",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "皮层出现功能异常时，哪一层分子变化最早可检测到？",
+      "method": "在 α-突触核蛋白聚集的大鼠和小鼠模型中比较感觉运动皮层的蛋白质、磷酸化与脂质组，并记录神经元活动。",
+      "finding": "大鼠皮层已出现突触与细胞骨架相关蛋白的磷酸化变化，而整体蛋白和脂质组未见显著改变；神经元放电率与同步性也升高。",
+      "source": "https://www.nature.com/articles/s41467-026-78663-x",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80142-2",
+      "title": "ER fusogens maintain membrane reservoir to ensure brain function",
+      "zh": "内质网膜融合蛋白维持小脑发育和突触传递所需的膜储备",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "内质网形态如何影响神经细胞的膜供应？",
+      "method": "在缺失不同 atlastin 蛋白的小鼠中检测小脑发育、脂质合成、突触囊泡及听觉功能。",
+      "finding": "ATL2 缺失打乱伯格曼胶质细胞排列和颗粒细胞迁移。突触模型中，膜储备减少伴随囊泡减少、传递障碍与听力受损。",
+      "source": "https://www.nature.com/articles/s41467-026-80142-2",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s43587-026-01274-0",
+      "title": "Genome-wide association study identifies risk loci for intracerebral hemorrhage in 2,024,474 individuals primarily of European and East Asian ancestry",
+      "zh": "逾 200 万人跨祖源研究识别脑出血风险位点",
+      "journal": "Nature Aging",
+      "jif": 25,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "哪些遗传位点与脑出血风险相关，候选基因在病灶中是否变化？",
+      "method": "整合九个队列的全基因组数据，其中含 19703 例脑出血，并结合脑组织、血液及单细胞表达分析。",
+      "finding": "研究识别出十个独立风险位点。在后续分析得到的 140 个候选编码基因中，80 个在疾病相关样本中差异表达。",
+      "source": "https://www.nature.com/articles/s43587-026-01274-0",
+      "jifSource": "https://www.nature.com/nataging/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80500-0",
+      "title": "Rptor/mTORC1 controls cortical size and promotes postnatal cell-type-specific neuronal survival",
+      "zh": "Rptor/mTORC1 调控皮层大小，并影响特定投射神经元出生后的存活",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "皮层变小是单个神经元产生不足，还是整个组织发育环境改变的结果？",
+      "method": "利用双标记嵌合分析，比较稀疏单细胞敲除与组织范围敲除 Rptor 的影响。",
+      "finding": "组织层面的效应主导小头表型；出生后，部分投射神经元的存活则直接依赖自身的 Rptor。",
+      "source": "https://www.nature.com/articles/s41467-026-80500-0",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80265-6",
+      "title": "Investigating genetic overlap between multidimensional pain and suicidal behaviors in over 2 million individuals",
+      "zh": "超过 200 万人的遗传数据揭示慢性疼痛与自杀行为的共同风险",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "两类表型是否共享遗传易感性，涉及哪些神经通路？",
+      "method": "整合跨性状全基因组关联及多组学数据，分别分析多维疼痛与自杀未遂、死亡的共同位点。",
+      "finding": "疼痛与自杀未遂、死亡分别共享 76 和 10 个位点。前一组位点映射的基因富集于神经元和突触通路。",
+      "source": "https://www.nature.com/articles/s41467-026-80265-6",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1126/sciadv.aeg4680",
+      "title": "Physical context shapes morphogen patterning in human neuroepithelial organoids",
+      "zh": "物理环境通过改变类器官大小塑造人神经上皮的发育分区",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "基质硬度为何改变形态发生因子诱导的底板细胞分布？",
+      "method": "在人 iPSC 来源的神经上皮类器官中改变基质硬度，用微孔独立控制尺寸，并建立扩散反馈模型。",
+      "finding": "较硬基质增加类器官融合，形成较大且同时具有 FOXA2 阳性和阴性区域的结构；单独改变尺寸可重现这一差异。",
+      "source": "https://doi.org/10.1126/sciadv.aeg4680",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1126/sciadv.aef3170",
+      "title": "ER-targeted Bcl2 reactivates developmental programs to promote survival and axon regeneration of adult retinal ganglion cells",
+      "zh": "定位于内质网的 Bcl2 重新激活发育程序，促进成年视网膜神经节细胞再生",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "Bcl2 的亚细胞位置能否决定损伤后神经元的存活与再生？",
+      "method": "比较不同定位的 Bcl2 对成年视网膜神经节细胞的作用，并结合转录组与功能筛选。",
+      "finding": "定位于内质网的 Bcl2 改善存活与轴突再生；筛选得到的 Ikzf1、Ikzf3 更偏向促进存活，Stk17b 则促进轴突再生。",
+      "source": "https://doi.org/10.1126/sciadv.aef3170",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh7110",
+      "title": "Wireless pericellular electrostimulation promotes spinal cord regeneration via a cell-adaptable magnetoelectric hydrogel biointerface",
+      "zh": "无线磁电水凝胶在动物脊髓损伤模型中促进神经修复",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "无需导线的局部电刺激能否支持移植神经干细胞与宿主组织修复？",
+      "method": "研究构建磁电水凝胶，在大鼠和犬脊髓损伤模型中检测分化、轴突生长与运动恢复。",
+      "finding": "磁场激发的局部电流促进神经元分化、轴突延伸与突触重连，并改善模型动物的运动表现。",
+      "source": "https://doi.org/10.1126/sciadv.aeh7110",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1126/sciadv.aef4511",
+      "title": "TRPM8 afferents are essential for steady-state, not transient, innocuous thermal sensing",
+      "zh": "持续冷感和短暂降温由不同的感觉神经元编码",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "检测持续凉感和检测温度快速变化是否依赖同一类感受器？",
+      "method": "研究结合活体钙成像、药理阻断、基因敲除和行为测验分析温和降温刺激。",
+      "finding": "表达 TRPM8 的神经元对持续凉感必不可少；另一类短暂应答神经元对降温速率敏感，可参与检测动态变化。",
+      "source": "https://doi.org/10.1126/sciadv.aef4511",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1126/sciadv.aek1102",
+      "title": "Parallel basal ganglia and frontal cortical outputs dissociate scene-defined ordinal rank and categorical commitment during choice",
+      "zh": "基底节和额叶皮层分别编码选项排名与选择承诺",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "比较选项的价值如何转化为接受或拒绝的决定？",
+      "method": "在三只猴完成连续选择任务时记录黑质网状部和额叶眼区神经元，比较两处活动对任务变量的解释力。",
+      "finding": "黑质网状部更强地反映当前场景中的选项排名，额叶眼区则更强地反映接受或拒绝以及目标方向。",
+      "source": "https://doi.org/10.1126/sciadv.aek1102",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1126/sciimmunol.aei0178",
+      "title": "Genetic determinants of Epstein-Barr virus persistence and multiple sclerosis converge in infected memory B cells",
+      "zh": "宿主对 EB 病毒的遗传易感性与多发性硬化风险在记忆 B 细胞中交汇",
+      "journal": "Science Immunology",
+      "jif": 16.4,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "两种遗传风险是否指向同一类免疫细胞？",
+      "method": "结合跨祖源人群遗传分析和供体 B 细胞的单细胞数据，对照病毒相关指标与多发性硬化风险基因。",
+      "finding": "两组候选基因显著重叠，相应表达特征均富集于感染的记忆 B 细胞，为研究多发性硬化的免疫机制提供了细胞线索。",
+      "source": "https://doi.org/10.1126/sciimmunol.aei0178",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-immunology-14114"
+    },
+    {
+      "doi": "10.1001/jama.2026.23982",
+      "title": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial",
+      "zh": "急性缺血性卒中取栓时动脉内冷盐水与常温盐水的随机比较",
+      "journal": "JAMA",
+      "jif": 65.4,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "取栓时局部降温能否提高 90 天功能独立率？",
+      "method": "262 名患者随机接受冷盐水或常温盐水辅助取栓，主要比较改良 Rankin 量表 0–2 分的比例。",
+      "finding": "冷盐水组 90 天功能独立率为 54.7%，常温组为 39.8%，校正风险比为 1.36（95% 置信区间 1.05–1.76）。",
+      "source": "https://doi.org/10.1001/jama.2026.23982",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/jama-journal-of-the-american-medical-association-645"
+    },
+    {
+      "doi": "10.1001/jama.2026.23967",
+      "title": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial",
+      "zh": "FOCUS 随机试验评估取栓联合选择性动脉降温对卒中结局的影响",
+      "journal": "JAMA",
+      "jif": 65.4,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "与单独取栓相比，联合局部降温能否改善整体残疾程度？",
+      "method": "258 名患者随机分组，主要终点为 90 天改良 Rankin 量表各等级的分布。",
+      "finding": "两组主要终点差异未达统计学显著，校正共同优势比为 1.16（95% 置信区间 0.75–1.79）。",
+      "source": "https://doi.org/10.1001/jama.2026.23967",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/jama-journal-of-the-american-medical-association-645"
+    },
+    {
+      "doi": "10.1093/neuonc/noag310",
+      "title": "Anti-VEGF vascular remodeling drives B cell-rich tertiary lymphoid structures during antibody-toxin and anti-CD40 therapy in glioblastoma",
+      "zh": "抗 VEGF 治疗重塑胶质瘤血管，促进富含 B 细胞的三级淋巴结构形成",
+      "journal": "Neuro-Oncology",
+      "jif": 13.1,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "胶质瘤血管改变是否会增强肿瘤内免疫反应？",
+      "method": "分析复发性胶质母细胞瘤患者配对样本，并在原位胶质瘤模型中比较联合治疗后的免疫细胞与生存。",
+      "finding": "在小鼠中，联合治疗促进血管正常化和三级淋巴结构形成，延长生存并产生持久的抗肿瘤记忆。",
+      "source": "https://doi.org/10.1093/neuonc/noag310",
+      "jifSource": "https://academic.oup.com/neuro-oncology/pages/about"
+    },
+    {
+      "doi": "10.1093/neuonc/noag317",
+      "title": "Quantitative Cerebrospinal Fluid Circulating Tumor Cell Burden Predicts Survival and Tracks Disease in Non-Small Cell Lung Cancer Leptomeningeal Disease",
+      "zh": "脑脊液循环肿瘤细胞计数追踪肺癌软脑膜转移的病情",
+      "journal": "Neuro-Oncology",
+      "jif": 13.1,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "neuro"
+      ],
+      "question": "定量细胞计数能否提供常规脑脊液细胞学之外的预后信息？",
+      "method": "回顾性分析 148 名肺癌软脑膜转移患者的脑脊液细胞计数、治疗反应与生存。",
+      "finding": "较高的初始计数独立关联较短生存期，随访中计数变化也与风险相关；放疗后计数下降者的中枢神经系统病情控制时间较长。",
+      "source": "https://doi.org/10.1093/neuonc/noag317",
+      "jifSource": "https://academic.oup.com/neuro-oncology/pages/about"
+    }
+  ],
+  "updatedAt": "2026-12-12T00:00:14.290621+00:00"
+}
