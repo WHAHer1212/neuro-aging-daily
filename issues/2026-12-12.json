@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "status": "partial",
-  "coverageNote": "已核对 PubMed 电子发表日期、Crossref 记录及期刊页面。数字为当前核实的原创研究，跨栏文章分别计数。三本主刊的其它生物学研究尚无已核实条目，部分索引存在限流或收录延迟。",
+  "coverageNote": "09:00 复核补录 PromeTheus 试验的老年人日常步行研究。篇数为已核实的 12 月 11 日首发原创研究，跨栏论文分别计数。复查 Nature、Science、Cell 主刊后，尚未核实到当日首发的其它生物学研究。部分期刊索引覆盖仍不完整。",
   "articles": [
     {
       "doi": "10.1038/s41467-026-80651-0",
@@ -412,7 +412,25 @@
       "finding": "较高的初始计数独立关联较短生存期，随访中计数变化也与风险相关；放疗后计数下降者的中枢神经系统病情控制时间较长。",
       "source": "https://doi.org/10.1093/neuonc/noag317",
       "jifSource": "https://academic.oup.com/neuro-oncology/pages/about"
+    },
+    {
+      "doi": "10.1038/s41514-026-00577-1",
+      "title": "Real-world digital mobility outcomes in (pre-)frail older adults after a multifactorial interdisciplinary intervention: secondary outcome analysis of the PromeTheus trial",
+      "zh": "PromeTheus 试验：以居家运动为核心的综合干预能否增加衰弱老年人的日常步行？",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-11",
+      "groups": [
+        "aging"
+      ],
+      "supplemental": true,
+      "question": "社区中处于衰弱前期或衰弱期的老年人接受综合干预一年后，日常步数、步行模式及步速有何变化？",
+      "method": "研究分析了 159 名参与者（平均 81 岁）的试验次要结局。在第 12 个月随访时，用佩戴式传感器连续记录七天的步行活动，比较干预组与常规照护组。",
+      "finding": "干预组平均每天多走 1207 步（95% 置信区间 83–2332 步）。两组在步行时长、步行模式及步速上的差异均未达到统计学显著。",
+      "source": "https://www.nature.com/articles/s41514-026-00577-1",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
     }
   ],
-  "updatedAt": "2026-12-12T00:00:14.290621+00:00"
+  "updatedAt": "2026-12-12T01:02:50Z"
 }
