@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-13",
+  "status": "partial",
+  "coverageNote": "已核实 12 月 12 日首次在线发表的原创研究。绝经潮热机制研究采用雌鼠性激素撤退模型，计入神经生物学和生殖衰老两栏。Nature、Science、Cell 主刊目前未核实到当日首发的其它生物学原创研究。部分期刊的 Crossref 查询受到限流，PubMed 当日索引也可能滞后，篇数仅反映已核实条目。",
+  "articles": [
+    {
+      "doi": "10.1038/s41467-026-80277-2",
+      "title": "Synchronized KNDy neuron bursts drive biphasic vasomotor temperature oscillations after sex steroid withdrawal",
+      "zh": "性激素撤退后，KNDy 神经元同步爆发驱动双相体温振荡",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-12",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "模拟绝经后性激素下降时，下丘脑 KNDy 神经元的放电节律与潮热样温度波动有何关系？",
+      "method": "研究者在自由活动的雌鼠中同步记录弓状核 KNDy 神经元钙信号、皮温和核心体温，并在切除卵巢后操控这些神经元的活动。",
+      "finding": "低性激素阶段，皮温与核心体温常反向波动。卵巢切除后，神经元活动与温度波动的耦合增强；化学遗传抑制 KNDy 神经元可使皮温升高。这些结果为理解绝经潮热提供了动物模型证据。",
+      "source": "https://www.nature.com/articles/s41467-026-80277-2",
+      "jifSource": "https://www.nature.com/ncomms/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80279-0",
+      "title": "Transient and persistent ensemble encoding of eating behaviors by central amygdala PKC-δ neurons in female mice",
+      "zh": "雌鼠中央杏仁核 PKC-δ 神经元以短暂和持续活动分别编码进食行为",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-12",
+      "groups": [
+        "neuro"
+      ],
+      "question": "中央杏仁核中表达 PKC-δ 的神经元如何参与接近食物、摄食和饱足？",
+      "method": "用在体微型内窥镜记录雌鼠自然进食时的钙活动，区分短暂和持续响应的神经元群，并考察其活动与摄食的关系。",
+      "finding": "接近食物时的短暂激活是维持正常摄食量所必需的，持续激活则反映饱足。两种响应的细胞群重叠程度未超过随机预期，提示这一类神经元承担不同功能。",
+      "source": "https://www.nature.com/articles/s41467-026-80279-0",
+      "jifSource": "https://www.nature.com/ncomms/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1093/neuonc/noag313",
+      "title": "Five-year prospective study of cognitive function after radiation to the hippocampus and other brain regions in adults with primary brain tumours",
+      "zh": "成人原发性脑肿瘤放疗后，海马等脑区受照剂量与五年认知变化的前瞻性研究",
+      "journal": "Neuro-Oncology",
+      "jif": 13.2,
+      "year": 2025,
+      "date": "2026-12-12",
+      "groups": [
+        "neuro"
+      ],
+      "question": "脑肿瘤放疗时，哪些脑区的受照剂量与此后五年的认知变化相关？",
+      "method": "对丹麦 65 名接受放疗的非胶质母细胞瘤脑肿瘤患者，在基线和放疗后半年至五年间反复测评认知，分析各脑区平均剂量与个体认知变化的关系。",
+      "finding": "队列总体认知表现较稳定，但左海马和左颞叶平均受照剂量较高者，言语学习表现的变化较不利。该关联为进一步评估保护这些脑区的放疗方案提供依据。",
+      "source": "https://doi.org/10.1093/neuonc/noag313",
+      "jifSource": "https://academic.oup.com/neuro-oncology/pages/About"
+    },
+    {
+      "doi": "10.1038/s41528-026-00681-y",
+      "title": "A high-precision bulk-metal ECoG electrode array enabled by laser patterning and selective release for long-term bidirectional neural interfaces",
+      "zh": "用激光图形化和选择性释放制备可长期双向工作的高精度金属皮层脑电电极阵列",
+      "journal": "npj Flexible Electronics",
+      "jif": 15.4,
+      "year": 2025,
+      "date": "2026-12-12",
+      "groups": [
+        "neuro"
+      ],
+      "question": "精细金属电极阵列能否长期记录皮层活动，并通过刺激皮层诱发运动？",
+      "method": "研究者用激光加工和电化学选择性释放制备阵列，在大鼠皮层记录体感和视觉诱发电位，并通过运动皮层刺激检验其调控能力。",
+      "finding": "长达 18 周的记录中，各电极位点的体感诱发电位振幅分布总体稳定。急性运动皮层刺激可诱发对侧后肢运动和胡须抽动。",
+      "source": "https://www.nature.com/articles/s41528-026-00681-y",
+      "jifSource": "https://www.nature.com/npjflexelectron/journal-impact"
+    }
+  ],
+  "updatedAt": "2026-12-13T00:06:25Z"
+}
