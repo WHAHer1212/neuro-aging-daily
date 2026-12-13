@@ -1,8 +1,26 @@
 {
   "date": "2026-12-13",
   "status": "partial",
-  "coverageNote": "已核实 12 月 12 日首次在线发表的原创研究。绝经潮热机制研究采用雌鼠性激素撤退模型，计入神经生物学和生殖衰老两栏。Nature、Science、Cell 主刊目前未核实到当日首发的其它生物学原创研究。部分期刊的 Crossref 查询受到限流，PubMed 当日索引也可能滞后，篇数仅反映已核实条目。",
+  "coverageNote": "09:00 复核补录《阿尔茨海默病神经原纤维缠结的蛋白质组特征随脑区与蛋白溶解性而异》。本期共 5 篇；绝经潮热小鼠模型研究同时计入神经生物学和生殖衰老。三本主刊暂未核实到 12 月 12 日首发的其它生物学原创研究。部分期刊查询受限，索引可能滞后，篇数仅代表已核实条目。",
   "articles": [
+    {
+      "doi": "10.1007/s00401-026-03122-2",
+      "title": "Brain region- and solubility-dependent proteomic signatures of neurofibrillary tangle pathology in Alzheimer’s disease",
+      "zh": "阿尔茨海默病神经原纤维缠结的蛋白质组特征随脑区与蛋白溶解性而异",
+      "journal": "Acta Neuropathologica",
+      "jif": 10.3,
+      "year": 2025,
+      "date": "2026-12-12",
+      "groups": [
+        "neuro"
+      ],
+      "question": "在 tau 缠结累及程度不同的颞下皮层与额中皮层，哪些蛋白的丰度或溶解性随 Braak 分期变化？",
+      "method": "研究者按 Braak 分期将 27 例尸检样本分为低、中、高三组，对两个脑区的组织依次分级提取蛋白，以质谱定量，再用混合效应模型比较。",
+      "finding": "共鉴定 5,573 个蛋白组。452 个蛋白的丰度随缠结分期变化，693 个蛋白的溶解性发生变化。两个脑区的变化清单重叠有限，涉及突触传递、细胞骨架和蛋白稳态等过程。",
+      "source": "https://link.springer.com/article/10.1007/s00401-026-03122-2",
+      "jifSource": "https://link.springer.com/journal/401",
+      "supplemental": true
+    },
     {
       "doi": "10.1038/s41467-026-80277-2",
       "title": "Synchronized KNDy neuron bursts drive biphasic vasomotor temperature oscillations after sex steroid withdrawal",
@@ -73,5 +91,5 @@
       "jifSource": "https://www.nature.com/npjflexelectron/journal-impact"
     }
   ],
-  "updatedAt": "2026-12-13T00:06:25Z"
+  "updatedAt": "2026-12-13T01:03:39Z"
 }
