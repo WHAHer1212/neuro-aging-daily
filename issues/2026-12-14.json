@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "status": "partial",
-  "coverageNote": "本期已核实 12 月 13 日首发原创研究 8 篇。神经生物学 6 篇，衰老 3 篇，其中 DJ-1 研究涉及神经元和细胞衰老样表型，两栏各计一次。Nature、Science、Cell 主刊暂未核实到当日首发的其它生物学原创研究。部分期刊的 Crossref 查询受限，数据库收录也可能滞后。",
+  "coverageNote": "北京时间 09:00 后复核了 PubMed 的 139 条当日电子发表记录、Crossref 记录及期刊原文，暂未发现需要补录的合格论文。已核实 8 篇原创研究。DJ-1 研究同时涉及多巴胺能神经元与细胞衰老样表型，计入两栏。Nature、Science、Cell 主刊暂未核实到当日首发的其它生物学原创研究。部分期刊的 Crossref 查询仍受限，篇数仅反映已核实条目。",
   "articles": [
     {
       "doi": "10.1038/s41467-026-79715-y",
@@ -141,5 +141,5 @@
       "jifSource": "https://link.springer.com/journal/10456"
     }
   ],
-  "updatedAt": "2026-12-14T00:03:53Z"
+  "updatedAt": "2026-12-14T01:06:42Z"
 }
