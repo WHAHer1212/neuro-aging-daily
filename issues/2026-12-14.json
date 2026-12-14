@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-14",
+  "status": "partial",
+  "coverageNote": "本期已核实 12 月 13 日首发原创研究 8 篇。神经生物学 6 篇，衰老 3 篇，其中 DJ-1 研究涉及神经元和细胞衰老样表型，两栏各计一次。Nature、Science、Cell 主刊暂未核实到当日首发的其它生物学原创研究。部分期刊的 Crossref 查询受限，数据库收录也可能滞后。",
+  "articles": [
+    {
+      "doi": "10.1038/s41467-026-79715-y",
+      "title": "Adult restoration of Shank2 rescues sociability via synaptic phosphoproteomic remodeling and posterior parietal network recovery",
+      "zh": "成年期恢复 Shank2 表达改善小鼠社交行为，并重塑突触磷酸化和顶叶网络连接",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-13",
+      "groups": [
+        "neuro"
+      ],
+      "question": "发育期缺失 Shank2 之后，成年脑还保留多少恢复社交功能的能力？",
+      "method": "研究者在成年雄鼠中重新启动 Shank2 表达，结合行为测验、突触磷酸化蛋白质组、深度学习结构建模和清醒态功能磁共振，比较分子与脑网络的变化。",
+      "finding": "恢复表达后，小鼠社交行为与 NMDA 受体功能改善。突触后蛋白的多处磷酸化异常得到纠正，以后顶叶联合皮层为中心的低连接状态也大体恢复。",
+      "source": "https://www.nature.com/articles/s41467-026-79715-y",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79894-8",
+      "title": "DJ-1 and ATP synthase are required for local protein synthesis in midbrain dopaminergic neurons",
+      "zh": "中脑多巴胺能神经元的局部蛋白合成依赖 DJ-1 与 ATP 合酶",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-13",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "多巴胺能神经元如何把维持局部蛋白合成所需的能量供应延伸到远端突起？",
+      "method": "研究者在培养细胞、DJ-1 缺失小鼠的神经元和纹状体中检测 ATP 合酶 β 亚基的转录本、局部蛋白合成及线粒体功能，并检验补回 β 亚基的效果。",
+      "finding": "DJ-1 帮助 β 亚基 mRNA 定位到神经元突起。缺失 DJ-1 的细胞出现衰老样状态，小鼠神经元的 ATP 水平、轴突分支和可释放突触囊泡减少，增加 β 亚基表达可改善这些异常。",
+      "source": "https://www.nature.com/articles/s41467-026-79894-8",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80130-6",
+      "title": "Stereoselective methyl-swapping demonstrates target specificity of the cognitive enhancer ISRIB",
+      "zh": "通过立体选择性甲基置换验证认知增强分子 ISRIB 的作用靶点",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-13",
+      "groups": [
+        "neuro"
+      ],
+      "question": "ISRIB 对突触和记忆的作用能否归因于其分子靶点 eIF2B？",
+      "method": "设计只作用于配对突变型 eIF2B 的类似物 mISRIB，在携带该突变的小鼠中测量突触可塑性和长期记忆，并检验对野生型蛋白的选择性。",
+      "finding": "mISRIB 增强了纯合突变小鼠的突触可塑性和长期记忆，同时保留对野生型靶点的区分能力，支持通过 eIF2B 调控记忆的机制。",
+      "source": "https://www.nature.com/articles/s41467-026-80130-6",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79567-6",
+      "title": "Tumor-associated senescent non-classical monocytes promote immune suppression and progression of advanced prostate cancer",
+      "zh": "肿瘤相关衰老非经典单核细胞促进晚期前列腺癌免疫抑制",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-13",
+      "groups": [
+        "aging"
+      ],
+      "question": "前列腺肿瘤如何诱导单核细胞进入有利于肿瘤生长的衰老状态？",
+      "method": "在具有 MYC 扩增和 PTEN 缺失特征的前列腺癌模型中，追踪非经典单核细胞的状态，并用遗传与药理干预检验其对免疫和肿瘤生长的影响。",
+      "finding": "吞噬凋亡肿瘤细胞可使这群单核细胞进入衰老、免疫抑制状态。阻断相关信号减少了该细胞群的积累，改善抗肿瘤免疫并抑制肿瘤生长。",
+      "source": "https://www.nature.com/articles/s41467-026-79567-6",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79984-7",
+      "title": "Nutritional intervention alleviates impaired ovarian reserve and suppressed mTORC1 signaling caused by Wdr24 deficiency in mice",
+      "zh": "营养干预改善 Wdr24 缺陷小鼠的卵巢储备和 mTORC1 信号异常",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-13",
+      "groups": [
+        "aging"
+      ],
+      "question": "哪些营养感知通路缺陷会加速卵泡丢失，研究者能否在小鼠中改善这一过程？",
+      "method": "从早发性卵巢功能不全患者的罕见变异中筛选 WDR24，在细胞中评估变异功能，并在 Wdr24 缺陷小鼠中检测卵泡闭锁、卵母细胞代谢和生育力。",
+      "finding": "杂合缺失小鼠卵泡闭锁加速、生育力下降。在卵母细胞条件敲除模型中，补充支链氨基酸改善了代谢缺陷和生育力。研究针对遗传性卵巢功能提前衰退。",
+      "source": "https://www.nature.com/articles/s41467-026-79984-7",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80553-1",
+      "title": "A fine-grained cortical blueprint for three scene systems in newborns",
+      "zh": "新生儿皮层已具备三个场景处理系统的精细连接结构",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-13",
+      "groups": [
+        "neuro"
+      ],
+      "question": "区分场景类别、视觉引导导航和地图式导航的脑网络，在出生后多久可以辨认？",
+      "method": "分析 234 名新生儿的功能连接与表征相似性，检验平均出生约 19 天时的连接模式是否符合成人三个场景处理系统的分区。",
+      "finding": "新生儿的连接模式已经呈现预期的三个区域组合。场景网络内部及其与海马之间的连接随发育进一步增强。",
+      "source": "https://www.nature.com/articles/s41467-026-80553-1",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1182/blood.2026034061",
+      "title": "Depth of lymphodepletion, measured by IL-15, as a modifiable risk factor for neurotoxicity and nonrelapse mortality",
+      "zh": "以 IL-15 衡量的淋巴细胞清除程度与 CAR-T 神经毒性及非复发死亡风险相关",
+      "journal": "Blood",
+      "jif": 23.9,
+      "year": 2025,
+      "date": "2026-12-13",
+      "groups": [
+        "neuro"
+      ],
+      "question": "CAR-T 输注前能否找到与严重神经毒性风险相关的信号？",
+      "method": "分析 585 名接受 axi-cel 治疗的淋巴瘤患者的血清和脑脊液蛋白，并在另外两个分别含 54 人和 71 人的队列中验证主要发现。",
+      "finding": "清淋后、输注前血清 IL-15 越高，严重神经毒性和非复发死亡风险越高。脑脊液中的炎症信号也与输注前 IL-15 水平相关。",
+      "source": "https://doi.org/10.1182/blood.2026034061",
+      "jifSource": "https://www.hematology.org/Resources/Publications"
+    },
+    {
+      "doi": "10.1007/s10456-026-10105-0",
+      "title": "Neutrophil extracellular traps contribute to endothelial dysfunction and glycocalyx degradation in brain arteriovenous malformations",
+      "zh": "中性粒细胞胞外诱捕网参与脑动静脉畸形的内皮损伤与糖萼降解",
+      "journal": "Angiogenesis",
+      "jif": 11.2,
+      "year": 2025,
+      "date": "2026-12-13",
+      "groups": [
+        "neuro"
+      ],
+      "question": "脑动静脉畸形中的中性粒细胞活动如何影响血管屏障和出血进展？",
+      "method": "对人脑动静脉畸形标本进行单细胞转录组分析，结合两种小鼠模型的组织学和分子检测，观察抑制胞外诱捕网形成后的血管变化。",
+      "finding": "病灶内诱捕网积累与糖萼破坏和血管通透性升高并存。减少诱捕网形成可缓解小鼠病灶的血管损伤和渗漏，在弥漫性病变模型中还改善了神经功能。",
+      "source": "https://doi.org/10.1007/s10456-026-10105-0",
+      "jifSource": "https://link.springer.com/journal/10456"
+    }
+  ],
+  "updatedAt": "2026-12-14T00:03:53Z"
+}
