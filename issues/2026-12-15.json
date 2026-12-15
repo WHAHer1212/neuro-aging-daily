@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-15",
+  "status": "partial",
+  "coverageNote": "本期收录 12 月 14 日首次在线发表的原创研究。神经生物学与衰老按栏计数，肠道微生物代谢物影响脑老化的研究跨列两栏。三本主刊暂未核实到符合条件的其它生物学原创研究。会议摘要、综述和仅有题录而无法核实研究内容的候选未计入。部分 Crossref 查询受限，数据库索引也可能滞后。",
+  "articles": [
+    {
+      "doi": "10.1038/s41564-026-02532-y",
+      "title": "Ageing-related gut microbial metabolites alter RNA splicing and chromatin accessibility in the mouse brain",
+      "zh": "与年龄相关的肠道微生物代谢物改变小鼠脑内 RNA 剪接与染色质可及性",
+      "journal": "Nature Microbiology",
+      "jif": 27.5,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "哪些随年龄变化的循环代谢物能影响脑细胞功能？",
+      "method": "研究者在人群代谢组中筛出 30 种候选物，经细胞筛选后在雄鼠中测试其中 4 种，并分析脑组织的转录和染色质可及性。",
+      "finding": "氧化三甲胺影响 RNA 剪接和 GABA 信号等通路。甘氨脱氧胆酸改变了应激保护相关基因的调控，并在急性暴露后降低雄鼠活动量。",
+      "source": "https://www.nature.com/articles/s41564-026-02532-y",
+      "jifSource": "https://www.nature.com/nmicrobiol/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41592-026-03354-w",
+      "title": "HBMAP: Bayesian inference of neural circuits from barcoded projection mapping",
+      "zh": "HBMAP 用分层贝叶斯模型从条形码计数推断神经元投射模式",
+      "journal": "Nature Methods",
+      "jif": 28.2,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "如何从多个个体的条形码测序数据中识别共同的轴突投射模式，并估计推断的不确定性？",
+      "method": "研究者用分层贝叶斯混合模型直接拟合投射条形码计数，再用已发表的单神经元数据集检验模型。",
+      "finding": "模型能够跨个体识别共有的投射模式，同时估计个体差异带来的不确定性，为比较神经回路提供了统计依据。",
+      "source": "https://www.nature.com/articles/s41592-026-03354-w",
+      "jifSource": "https://www.nature.com/nmeth/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41588-026-02834-1",
+      "title": "A multi-regional single-cell transcriptomic atlas of Parkinson’s disease",
+      "zh": "帕金森病多脑区单细胞转录组图谱",
+      "journal": "Nature Genetics",
+      "jif": 25.5,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "随着路易体病理加重，不同脑区的哪些细胞最早呈现疾病相关表达变化？",
+      "method": "研究者对 97 名不同路易体病理程度供体的五个脑区进行单核测序，分析超过 200 万个细胞核，并在供体层面量化转录状态与疾病的相似度。",
+      "finding": "较低病理分期已可见血管细胞和髓系细胞变化。病理更重的供体中，差异扩展至更多胶质细胞和神经元。该次序由不同供体的横断面比较推断。",
+      "source": "https://www.nature.com/articles/s41588-026-02834-1",
+      "jifSource": "https://www.nature.com/ng/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79875-x",
+      "title": "Adaptive and regenerative myelination engage distinct clonal oligodendrocyte generation routes in the developing zebrafish central nervous system",
+      "zh": "斑马鱼发育期的适应性髓鞘形成与再髓鞘化通过不同路径募集少突胶质细胞",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "损伤后的再髓鞘化是否沿用健康中枢神经系统产生少突胶质细胞的路径？",
+      "method": "研究者在发育中的斑马鱼脊髓开展高分辨率活体成像，追踪前体细胞分裂、进入 Gpr17 阳性状态及分化的过程。",
+      "finding": "健康状态下，前体细胞进入这一分化准备状态与细胞分裂相连。脱髓鞘后，还可通过无需先分裂的路径募集新少突胶质细胞。",
+      "source": "https://www.nature.com/articles/s41467-026-79875-x",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80513-9",
+      "title": "Systematic characterization of the ovarian landscape across mouse menopause models",
+      "zh": "三种小鼠绝经模型的卵巢变化有何异同",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "aging"
+      ],
+      "question": "自然衰老、化学耗竭卵泡和遗传性卵巢功能减退，能否重现相同的绝经特征？",
+      "method": "比较自然老龄鼠、不同年龄接受卵泡耗竭处理的小鼠及 Foxl2 单倍剂量不足小鼠，联合组织学、血清激素、单细胞转录组和机器学习分析。",
+      "finding": "三种模型均可出现卵泡丢失，但组织结构、内分泌和细胞转录变化并不完全一致。研究给出了按具体绝经表型选择模型的比较数据。",
+      "source": "https://www.nature.com/articles/s41467-026-80513-9",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1080/19490976.2026.2777046",
+      "title": "Lamtor5 acts through a specific host-microbe interaction to regulate the regenerative potential of intestinal stem cells during homeostasis and aging",
+      "zh": "Lamtor5 通过宿主与菌群的相互作用调节稳态及衰老期间肠干细胞的再生能力",
+      "journal": "Gut Microbes",
+      "jif": 15.3,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "aging"
+      ],
+      "question": "肠上皮 Lamtor5 如何通过菌群代谢影响衰老肠道的修复能力？",
+      "method": "研究者结合肠类器官、Lamtor5 缺陷小鼠与自然衰老小鼠，比较肠干细胞自我更新、上皮氧化应激及菌群代谢物的作用。",
+      "finding": "Lamtor5 不足使肠腔氧化环境不利于假长双歧杆菌生存。补充该菌或其代谢物肌苷可改善模型小鼠的肠干细胞再生，并缓解实验性结肠炎。",
+      "source": "https://doi.org/10.1080/19490976.2026.2777046",
+      "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=9909"
+    },
+    {
+      "doi": "10.1093/brain/awag424",
+      "title": "Microvascular pathology of proteotoxic endothelial signature characterizes progressive supranuclear palsy",
+      "zh": "进行性核上性麻痹的微血管病变与内皮细胞蛋白毒性应激相关",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "不同神经退行性疾病的小血管损伤是否具有可区分的分子特征？",
+      "method": "比较 178 例脑组织的血管病理与铁负荷，并以单核 RNA 测序和独立队列验证进行性核上性麻痹的血管细胞特征。",
+      "finding": "进行性核上性麻痹组的小动脉壁增厚尤为突出。内皮细胞和周细胞的热休克及缺氧相关基因上调，蛋白毒性应激特征与病变严重程度相关。",
+      "source": "https://doi.org/10.1093/brain/awag424",
+      "jifSource": "https://academic.oup.com/brain/pages/about"
+    },
+    {
+      "doi": "10.1038/s41418-026-01945-w",
+      "title": "TGF-β inhibition ameliorates reactive ALS astrocyte sub-states at single-cell resolution",
+      "zh": "单细胞分析揭示抑制 TGF-β 可缓解 ALS 星形胶质细胞的反应性状态",
+      "journal": "Cell Death & Differentiation",
+      "jif": 13.6,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "家族性肌萎缩侧索硬化中的星形胶质细胞是否因自身 TGF-β 信号异常而损伤运动神经元？",
+      "method": "在人 iPSC 来源、携带 VCP 突变的星形胶质细胞中抑制 TGF-β，结合单细胞转录组、蛋白质组及培养液对运动神经元的作用进行检验。",
+      "finding": "抑制 TGF-β 后，部分促炎和线粒体功能异常的细胞状态减少，突变星形胶质细胞培养液诱发的运动神经元凋亡也减轻。",
+      "source": "https://www.nature.com/articles/s41418-026-01945-w",
+      "jifSource": "https://www.nature.com/cdd/journal-information"
+    },
+    {
+      "doi": "10.1038/s41467-026-80038-1",
+      "title": "SOX2-GLI3A reprogramming generates circuit-integrated neurons and promotes motor recovery after spinal cord injury",
+      "zh": "SOX2 与 GLI3A 重编程产生可接入脊髓回路的神经元，并改善小鼠运动功能",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "颈髓损伤后，由原位胶质细胞产生的新神经元能否接入与前肢运动有关的通路？",
+      "method": "研究者在小鼠模型中结合重编程筛选、单细胞分析、谱系示踪、回路标记和前肢运动测量。",
+      "finding": "GLI3A 增强了 SOX2 诱导的神经元生成。新生神经元接入与前肢肌肉相连的运动通路，损伤小鼠的前肢协调和精细动作改善。",
+      "source": "https://www.nature.com/articles/s41467-026-80038-1",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41593-026-02521-8",
+      "title": "Coordination of spike timing among the neurons of the cerebellum",
+      "zh": "小脑神经元如何协调放电时序",
+      "journal": "Nature Neuroscience",
+      "jif": 20.3,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "抑制性中间神经元之间的电耦联如何影响浦肯野细胞下一次放电的时间？",
+      "method": "比较小脑分子层中间神经元不同放电间隔下，其共同靶细胞的抑制反应、反弹及放电时间变异。",
+      "finding": "相隔不到 1 毫秒的放电产生可叠加的抑制与反弹，浦肯野细胞下一次放电更精准。相隔 2 至 4 毫秒时，效应会部分抵消。",
+      "source": "https://www.nature.com/articles/s41593-026-02521-8",
+      "jifSource": "https://www.nature.com/neuro/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79695-z",
+      "title": "Treatment of multiple sclerosis with CD19-targeting CAR-T cells",
+      "zh": "三例难治性多发性硬化患者接受靶向 CD19 的 CAR-T 细胞治疗",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "靶向 B 细胞的治疗后，中枢炎症、影像和临床表现如何变化？",
+      "method": "研究者随访 3 名接受治疗的难治性多发性硬化患者，比较临床状态、脑脊液抗体和磁共振炎症病灶，随访分别为 9、13 和 18 个月。",
+      "finding": "3 名患者的临床损害趋于稳定，鞘内抗体水平及影像炎症病灶减少。病例系列缺少对照组，疗效仍需临床试验验证。",
+      "source": "https://www.nature.com/articles/s41467-026-79695-z",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1093/brain/awag357",
+      "title": "LARGE-PD genome-wide association study and admixture mapping identify new loci in Parkinson’s disease",
+      "zh": "LARGE-PD 通过全基因组关联及祖源混合定位分析帕金森病风险位点",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "在遗传学研究覆盖较少的拉丁美洲人群中，哪些变异与帕金森病风险相关？",
+      "method": "在 1,504 人的发现队列和 6,071 人的验证队列中进行全基因组关联、局部祖源推断及混合定位分析。",
+      "finding": "分析识别出包括 ITPKB、SNCA 和 LRRK2 在内的关联位点。ITPKB 的候选调控变异在部分美洲混合祖源人群中更常见，祖源分层分析还提示了新的候选位点。",
+      "source": "https://doi.org/10.1093/brain/awag357",
+      "jifSource": "https://academic.oup.com/brain/pages/about"
+    },
+    {
+      "doi": "10.1212/WNL.0000000000218556",
+      "title": "Cerebral Amyloid Angiopathy Diagnosis in Patients With Mixed Hemorrhage Locations: Boston Criteria v2.0, Mixed With CAA Features",
+      "zh": "利用磁共振特征识别混合部位脑出血患者中的脑淀粉样血管病",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "当脑叶和深部均有出血标志时，哪些影像特征有助于识别脑淀粉样血管病？",
+      "method": "在有影像和组织病理对照的多中心队列中，单独分析 38 名出血分布混合的患者，以病理作为参照。",
+      "finding": "38 人中有 16 人经病理证实存在脑淀粉样血管病。皮层表面铁沉积及脑叶与深部微出血数量比至少为 4 均提示该病；这一比值阈值仍待独立验证。",
+      "source": "https://doi.org/10.1212/WNL.0000000000218556",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288"
+    },
+    {
+      "doi": "10.1080/15548627.2026.2778999",
+      "title": "Chemical ligands targeting the SQSTM1/p62 ZZ domain activate NIPSNAP1/2- and PA2G4/EBP1-mediated mitophagy to alleviate mitochondrial neuropathies",
+      "zh": "靶向 SQSTM1/p62 的配体促进受损线粒体清除，并减轻小鼠神经系统损伤",
+      "journal": "Autophagy",
+      "jif": 18.6,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "促进选择性线粒体自噬，能否保护线粒体功能障碍或脑缺血后的神经组织？",
+      "method": "研究者分析配体 ATB1071 作用于 SQSTM1 后的线粒体自噬通路，并在 Leigh 综合征和脑缺血再灌注小鼠模型中评估神经损伤与行为。",
+      "finding": "ATB1071 在 Leigh 模型中降低神经炎症、改善运动协调并延长生存，在缺血模型中减小梗死体积和神经元死亡。效果来自临床前模型。",
+      "source": "https://doi.org/10.1080/15548627.2026.2778999",
+      "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=3190"
+    },
+    {
+      "doi": "10.1038/s41467-026-80101-x",
+      "title": "Single-cell multiomics reveals key nodes and cis-regulatory elements specifying zebrafish eye domains",
+      "zh": "单细胞多组学识别决定斑马鱼眼部区域分化的调控节点与顺式元件",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "早期前脑中的细胞如何形成神经视网膜等不同眼部组织？",
+      "method": "研究者联合分析发育中斑马鱼前脑细胞的转录与染色质可及性，重建组织特异性调控网络，并验证候选顺式元件。",
+      "finding": "多个眼区具有不同的调控模块。分析还将 foxp1b 定位为神经视网膜发育网络中的保守核心节点。",
+      "source": "https://www.nature.com/articles/s41467-026-80101-x",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1093/neuonc/noag314",
+      "title": "Pharmacological induction of mitochondrial stress counteracts therapy resistance in glioblastoma stem-like cells",
+      "zh": "药理性诱导线粒体应激削弱胶质母细胞瘤干样细胞的治疗抵抗",
+      "journal": "Neuro-Oncology",
+      "jif": 13.2,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "胶质母细胞瘤干样细胞是否存在有别于分化肿瘤细胞和正常神经细胞的代谢弱点？",
+      "method": "在患者来源的干样细胞、分化细胞和非恶性神经细胞间比较线粒体翻译受抑后的反应，并用肿瘤类器官和原位移植模型验证。",
+      "finding": "抑制线粒体翻译选择性损害干样细胞，引起线粒体碎片化、整合应激反应及凋亡。在患者来源的模型中，肿瘤起始能力也随之下降。",
+      "source": "https://doi.org/10.1093/neuonc/noag314",
+      "jifSource": "https://academic.oup.com/neuro-oncology/pages/About"
+    }
+  ],
+  "updatedAt": "2026-12-15T00:08:13Z"
+}
