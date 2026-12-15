@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "status": "partial",
-  "coverageNote": "本期收录 12 月 14 日首次在线发表的原创研究。神经生物学与衰老按栏计数，肠道微生物代谢物影响脑老化的研究跨列两栏。三本主刊暂未核实到符合条件的其它生物学原创研究。会议摘要、综述和仅有题录而无法核实研究内容的候选未计入。部分 Crossref 查询受限，数据库索引也可能滞后。",
+  "coverageNote": "09:00 复核补录 4 篇神经生物学研究，涉及卒中后运动皮层刺激、脊髓硬膜动静脉瘘、轻链淀粉样变性周围神经病和脑震荡恢复。本期已核实 20 篇；神经生物学 18 篇，衰老 3 篇，肠道微生物代谢物与脑老化研究在两栏均收录。三本主刊暂未核实到当日首发的其它生物学原创研究。部分期刊索引和候选原文未能完整核查。",
   "articles": [
     {
       "doi": "10.1038/s41564-026-02532-y",
@@ -275,7 +275,79 @@
       "finding": "抑制线粒体翻译选择性损害干样细胞，引起线粒体碎片化、整合应激反应及凋亡。在患者来源的模型中，肿瘤起始能力也随之下降。",
       "source": "https://doi.org/10.1093/neuonc/noag314",
       "jifSource": "https://academic.oup.com/neuro-oncology/pages/About"
+    },
+    {
+      "doi": "10.1161/STROKEAHA.126.055904",
+      "title": "Temporal and Region-Specific Transcriptomic Profiling Reveals Cholesterol Pathway Modulation by Optogenetic Motor Cortex Stimulation After Stroke",
+      "zh": "卒中后刺激运动皮层，胆固醇合成通路呈现脑区与时间特异性变化",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "刺激受损侧运动皮层后，哪些分子变化与运动恢复同时出现？",
+      "method": "在缺血性卒中小鼠中，研究者刺激受损侧运动皮层的兴奋性神经元，评估运动表现，并在卒中后第 7 和第 15 天对运动皮层及颈髓进行转录组分析。",
+      "finding": "刺激组在第 14 天的运动表现改善。第 7 天对侧脊髓的变化集中在突触形成和轴突导向；第 15 天受损侧皮层的胆固醇合成通路富集，神经元中相关酶 HMGCS1 表达升高。",
+      "source": "https://doi.org/10.1161/STROKEAHA.126.055904",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/stroke-404",
+      "supplemental": true
+    },
+    {
+      "doi": "10.1001/jamaneurol.2026.4757",
+      "title": "Insights From the Spinal Dural Arteriovenous Fistula International Data and Outcomes Registry",
+      "zh": "脊髓硬膜动静脉瘘的诊断延迟与治疗后结局：国际登记研究",
+      "journal": "JAMA Neurology",
+      "jif": 23.6,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "脊髓硬膜动静脉瘘患者从发病到确诊要经历多久，治疗后哪些功能可以改善？",
+      "method": "研究者回顾 15 个国家、72 个中心的 1,916 例经血管造影确诊病例，统计误诊、确诊时间及随访时的步态、膀胱功能和残疾程度。",
+      "finding": "从症状出现到确诊的中位时间为 9 个月，35% 的患者曾被误诊。可评估者中，55% 的步态改善，46% 的膀胱功能改善，但仍有患者遗留残疾。",
+      "source": "https://jamanetwork.com/journals/jamaneurology/article-abstract/2857847",
+      "jifSource": "https://jamanetwork.com/journals/jamaneurology/pages/for-authors",
+      "supplemental": true
+    },
+    {
+      "doi": "10.1212/WNL.0000000000218903",
+      "title": "From Focal Light Chain Amyloid Neuropathy to Multiple Mononeuropathies or Plexopathies: Clinicopathologic Features and Long-Term Outcomes",
+      "zh": "从局灶性轻链淀粉样变性神经病到多发性单神经病或神经丛病：临床病理与长期结局",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "免疫球蛋白轻链淀粉样变性以单条周围神经病变起病时，病程和病理有何特征？",
+      "method": "回顾梅奥诊所数据库中 12 例经活检证实的局灶起病患者，结合神经电生理、磁共振、组织质谱和长期随访分析。",
+      "finding": "所有患者均由单条神经受累逐渐进展至多条神经受累，从起病到确诊的中位时间为 57 个月。9 例活检同时检出重链和轻链淀粉样蛋白特征，6 例随后出现神经外组织受累。",
+      "source": "https://doi.org/10.1212/WNL.0000000000218903",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288",
+      "supplemental": true
+    },
+    {
+      "doi": "10.1001/jamanetworkopen.2026.49073",
+      "title": "Early Concussion Symptom Recovery Trajectories Among Collegiate Athletes and Military Cadets",
+      "zh": "大学运动员与军校学员脑震荡后的早期症状恢复轨迹",
+      "journal": "JAMA Network Open",
+      "jif": 11.7,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "脑震荡后症状是否遵循同一种恢复轨迹？",
+      "method": "研究者分析 1,274 名大学运动员和军校学员脑震荡后的重复症状评估，用增长混合模型识别不同的早期恢复轨迹。",
+      "finding": "62.8% 的参与者属于典型低症状组，30.1% 属于典型高症状组，另有 7.1% 呈非典型高症状轨迹。群体平均值掩盖了这部分人的恢复差异。",
+      "source": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857973",
+      "jifSource": "https://jamanetwork.com/journals/jamanetworkopen/pages/for-authors",
+      "supplemental": true
     }
   ],
-  "updatedAt": "2026-12-15T00:08:13Z"
+  "updatedAt": "2026-12-15T01:03:05Z"
 }
