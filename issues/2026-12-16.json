@@ -1,0 +1,484 @@
+{
+  "date": "2026-12-16",
+  "status": "partial",
+  "coverageNote": "本期已核实 12 月 15 日首次在线的原创研究 28 篇，其中神经生物学 25 篇、衰老 3 篇。两栏各展示 3 篇精选。已检查 PubMed、Crossref 和出版方记录。Nature 和 Cell 主刊暂未核实到符合条件的其它生物学研究；Science 主刊与部分期刊的日期检索受到限流，其余栏目也可能因索引延迟而补录。",
+  "articles": [
+    {
+      "doi": "10.1038/s43587-026-01280-2",
+      "title": "Fusing depth and breadth in plasma proteomics to scale deep Alzheimer’s phenotyping to global cohorts",
+      "zh": "用血浆蛋白质组在全球队列中推断阿尔茨海默病的临床与病理特征",
+      "journal": "Nature Aging",
+      "jif": 25,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否从一管血的蛋白质谱，推断通常需要认知随访或脑组织检查才能获得的特征？",
+      "method": "以 ROSMAP 的 1,611 人训练模型，从血浆蛋白推断约 100 项表型，再应用于另一联盟的 18,925 人。",
+      "finding": "以推断表型识别阿尔茨海默病时，精确率–召回率表现比直接使用蛋白水平平均提高 17.8%。模型还提示女性的 tau 累积可能更快。",
+      "source": "https://www.nature.com/articles/s43587-026-01280-2",
+      "jifSource": "https://www.nature.com/nataging/journal-impact"
+    },
+    {
+      "doi": "10.1002/alz.72062",
+      "title": "Detection of tau spatial extent using MK6240 and flortaucipir PET",
+      "zh": "两种 PET 示踪剂测出的 tau 病理范围能否直接比较？",
+      "journal": "Alzheimer’s & Dementia",
+      "jif": 12.8,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "MK6240 和 flortaucipir 对同一脑区早期 tau 异常的检出范围是否一致？",
+      "method": "在阿尔茨海默病谱系的 682 人中头对头比较两种 PET，将每一脑区超过示踪剂特异阈值的体素比例定义为空间范围。",
+      "finding": "在淀粉样蛋白阳性且认知正常的人群中，两种示踪剂测得内侧颞叶的异常范围分别为 42% 和 25%。跨示踪剂比较需要校准。",
+      "source": "https://doi.org/10.1002/alz.72062",
+      "jifSource": "https://alz-journals.onlinelibrary.wiley.com/journal/15525279"
+    },
+    {
+      "doi": "10.1038/s41588-026-02874-7",
+      "title": "Genetic and functional analysis of unproductive splicing using LeafCutter2",
+      "zh": "用 LeafCutter2 识别无效剪接，揭示阿尔茨海默病风险基因的调控线索",
+      "journal": "Nature Genetics",
+      "jif": 25.5,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "哪些剪接事件可能通过触发无义介导的降解影响基因表达和疾病风险？",
+      "method": "开发 LeafCutter2 分析 RNA 测序数据，并将脑组织剪接信号与表达、蛋白水平及疾病风险的遗传关联整合。",
+      "finding": "研究在 17 个阿尔茨海默病风险基因中识别到无效剪接事件，包括 PICALM、TSPAN14 和 CASS4，为解释这些位点的风险效应提供了候选机制。",
+      "source": "https://www.nature.com/articles/s41588-026-02874-7",
+      "jifSource": "https://www.nature.com/ng/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41556-026-02138-w",
+      "title": "A sex-resolved single-cell multi-omic atlas of mouse liver ageing",
+      "zh": "雌雄小鼠肝脏衰老的单细胞多组学图谱",
+      "journal": "Nature Cell Biology",
+      "jif": 22.7,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "aging"
+      ],
+      "question": "单看年轻和年老两个时间点，会遗漏哪些性别特异的肝脏变化？",
+      "method": "在五个年龄组测量雌雄小鼠肝脏单细胞的 RNA 与染色质可及性，比较不同细胞类型与肝小叶区域。",
+      "finding": "雌鼠部分肝细胞短暂激活 Ascl1，进入类似再生的细胞周期。这群细胞在高龄时选择性减少。",
+      "source": "https://www.nature.com/articles/s41556-026-02138-w",
+      "jifSource": "https://www.nature.com/ncb/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41746-026-03567-5",
+      "title": "Development and multi-cohort validation of frailty screening from chest radiographs using deep learning",
+      "zh": "用胸片筛查老年衰弱的深度学习模型及多队列验证",
+      "journal": "npj Digital Medicine",
+      "jif": 18,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "aging"
+      ],
+      "question": "常规胸片能否提示活动、认知和营养等方面的衰弱？",
+      "method": "用 11,987 人的临床衰弱量表训练模型，再用 1,358 人的老年综合评估数据微调，并在独立队列检验预后关联。",
+      "finding": "模型识别衰弱的 AUROC 为 0.845。预测结果与握力、肌少症和认知障碍相关，在两个独立队列中还与死亡风险相关。",
+      "source": "https://www.nature.com/articles/s41746-026-03567-5",
+      "jifSource": "https://www.nature.com/npjdigitalmed/journal-impact"
+    },
+    {
+      "doi": "10.1186/s12933-026-03484-7",
+      "title": "An unadjusted epigenetic-biomarker score predicts serious health outcomes independent of chronologic age in adults with dysglycemia",
+      "zh": "表观遗传与血液标志物评分可预测血糖异常者的健康寿命",
+      "journal": "Cardiovascular Diabetology",
+      "jif": 15.6,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "aging"
+      ],
+      "question": "同龄的糖尿病或糖尿病前期成人，未来无重大疾病的时间能相差多少？",
+      "method": "在 ORIGIN 的 2,755 人中检验评分与 11 项结局的关系，中位随访 6.2 年，并评估加入多基因风险评分的增益。",
+      "finding": "在六年观察窗口内，评分最低和最高四分位组平均无事件时间分别为 5.0 年和 3.3 年。加入遗传风险评分未改善区分能力。",
+      "source": "https://doi.org/10.1186/s12933-026-03484-7",
+      "jifSource": "https://link.springer.com/journal/12933"
+    },
+    {
+      "doi": "10.1161/circresaha.126.329515",
+      "title": "Platelet Proteotoxic Functional Reprogramming Correlates With Cognitive Performance in Alzheimer Disease",
+      "zh": "阿尔茨海默病患者血小板蛋白聚集与认知表现相关",
+      "journal": "Circulation Research",
+      "jif": 18,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "血小板内的 Aβ、tau 聚集是否伴随可测量的功能改变？",
+      "method": "比较阿尔茨海默病及对照人群的血小板内蛋白聚集、应激信号和促血栓表型，再与认知表现关联。",
+      "finding": "患者血小板内可见富含 Aβ 和 tau 的聚集物，伴随应激反应和促血栓功能改变。这些变化与认知表现相关。",
+      "source": "https://doi.org/10.1161/circresaha.126.329515",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/454"
+    },
+    {
+      "doi": "10.1038/s41467-026-80120-8",
+      "title": "Task-evoked multimodal wearable sensing for community-based cognitive impairment assessment",
+      "zh": "用任务诱发的多模态可穿戴信号评估社区人群认知障碍",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "完成不同认知任务时的生理和行为信号，能否辅助识别认知障碍？",
+      "method": "在社区队列中采集多项任务下的可穿戴信号，训练分类模型，并用外部队列验证。",
+      "finding": "区分认知正常与认知障碍的 AUROC 在内部和外部队列分别为 0.93 和 0.90。不同任务提供了互补的认知功能信息。",
+      "source": "https://www.nature.com/articles/s41467-026-80120-8",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1212/wnl.0000000000218690",
+      "title": "Spatiotemporal Trajectories of Plasma Biomarkers and Diffusion MRI Metrics in Parkinson Disease",
+      "zh": "帕金森病血浆标志物与弥散 MRI 的时空轨迹",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "哪些血液和脑影像变量最能提示一年后的认知下降？",
+      "method": "联合分析血浆标志物和脑区弥散 MRI，评估变量对认知预测的贡献，并对变化先后顺序建模。",
+      "finding": "游离水和 GFAP 对预测贡献较大。模型提示迈内特基底核的游离水变化较早出现，时间顺序仍需纵向验证。",
+      "source": "https://doi.org/10.1212/wnl.0000000000218690",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288"
+    },
+    {
+      "doi": "10.1038/s41593-026-02528-1",
+      "title": "A cortical functional network mediating naturalistic navigation in humans",
+      "zh": "自然场景导航中的人脑皮层功能网络",
+      "journal": "Nature Neuroscience",
+      "jif": 20.3,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "人在接近真实环境的空间中导航时，各脑区分别表征哪些信息？",
+      "method": "记录虚拟现实导航时的功能 MRI，用逐体素编码模型拟合 38 组任务特征。",
+      "finding": "识别出 11 个表征不同特征组合的皮层区域，分布在前额叶、顶叶和视觉皮层，并沿大范围功能梯度组织。",
+      "source": "https://www.nature.com/articles/s41593-026-02528-1",
+      "jifSource": "https://www.nature.com/neuro/journal-impact"
+    },
+    {
+      "doi": "10.1186/s40035-026-00600-1",
+      "title": "Serum-specific α-synuclein seed amplification detecting α-synuclein aggregates for Parkinson's disease scalable diagnosis",
+      "zh": "血清 α-突触核蛋白种子扩增检测用于评估帕金森病",
+      "journal": "Translational Neurodegeneration",
+      "jif": 19.1,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "血清中的异常 α-突触核蛋白能否区分帕金森病患者与对照，并识别前驱期异常？",
+      "method": "在多中心人群中验证血清种子扩增检测，并比较皮肤检测结果及孤立性快速眼动睡眠行为障碍人群的表现。",
+      "finding": "帕金森病检测的灵敏度为 90%，特异度为 94.7%。睡眠行为障碍组中也有部分人检测阳性，且其前驱期表现更重。",
+      "source": "https://doi.org/10.1186/s40035-026-00600-1",
+      "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=22873"
+    },
+    {
+      "doi": "10.1038/s41419-026-09475-6",
+      "title": "Defective synapto-nuclear signaling contributes to motoneuron vulnerability in SOD1-ALS",
+      "zh": "突触到细胞核的信号传递障碍与 SOD1 型肌萎缩侧索硬化的运动神经元易损性相关",
+      "journal": "Cell Death & Disease",
+      "jif": 12.1,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "脊髓运动神经元能否在症状出现前将突触兴奋传递到细胞核？",
+      "method": "在突变 SOD1 小鼠中刺激感觉传入突触，检测运动神经元核内 CREB 磷酸化，并测试增强 cAMP 信号的作用。",
+      "finding": "症状前期信号耦联已经受损。增强 cAMP/PKA 信号恢复了 CREB 反应，减少错误折叠的 SOD1，并减慢神经肌肉接头去神经化。",
+      "source": "https://www.nature.com/articles/s41419-026-09475-6",
+      "jifSource": "https://www.nature.com/cddis/journal-information"
+    },
+    {
+      "doi": "10.1038/s41467-026-79886-8",
+      "title": "Memory formation requires Rab3-mediated presynaptic depression",
+      "zh": "果蝇记忆形成需要 Rab3 介导的突触前抑制",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "学习时升高的 cAMP 如何改变神经递质释放？",
+      "method": "结合果蝇嗅觉学习、突触生理、光遗传学及活性区成像，检验 Rab3 对释放变化的作用。",
+      "finding": "降低 Rab3 表达削弱学习诱导的突触抑制。实验结果支持 Rab3 依赖的囊泡耗竭参与记忆形成。",
+      "source": "https://www.nature.com/articles/s41467-026-79886-8",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-81121-3",
+      "title": "Neural reconstruction of an event’s prior temporal context",
+      "zh": "再次识别事件时，视觉皮层重现初次经历的时间背景",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "看到熟悉的图像时，脑内是否也会重现上一次前后出现的内容？",
+      "method": "用功能 MRI 比较初次观看与再次识别图像时的脑活动，并估计视觉皮层和海马活动模式的相似性。",
+      "finding": "正确识别时，外侧枕颞皮层重现了原先的时间背景。重现强度与海马在两次经历间的活动相似度相关。",
+      "source": "https://www.nature.com/articles/s41467-026-81121-3",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80968-w",
+      "title": "Subregional somatostatin-expressing neurons in thalamic reticular nucleus differentially modulate propofol anesthesia in adult male mice",
+      "zh": "丘脑网状核前后部神经元对丙泊酚麻醉产生相反作用",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "表达生长抑素的丘脑网状核神经元如何影响麻醉时的意识状态？",
+      "method": "在成年雄鼠中记录前后亚区活动，并通过光遗传学分析其通向不同丘脑核团的投射。",
+      "finding": "前部神经元抵抗丙泊酚诱导的意识丧失，后部神经元促进这一过程。两者在自然睡眠与觉醒期间也呈相反活动模式。",
+      "source": "https://www.nature.com/articles/s41467-026-80968-w",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80657-8",
+      "title": "Ultrasonic amygdala modulation promotes calmer responses and adaptive decisions under threat",
+      "zh": "聚焦超声调节杏仁核改变人在威胁下的逃避决策",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否减少过早逃离，同时保留面对直接攻击时的逃生反应？",
+      "method": "在共 111 名参与者中，通过模拟威胁任务比较杏仁核刺激条件下的选择、焦虑评分及心率。",
+      "finding": "威胁转向时，参与者较少提前逃离并继续获取奖励。直接受攻击时仍会逃离。前一种行为变化与当下焦虑降低相关。",
+      "source": "https://www.nature.com/articles/s41467-026-80657-8",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1093/brain/awag358",
+      "title": "Nicotinamide rescues lipid and glycosylation defects in DHDDS-related myoclonus epilepsy and ataxia",
+      "zh": "烟酰胺类前体改善 DHDDS 相关肌阵挛癫痫和共济失调模型的脂质与糖基化异常",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "DHDDS 变异如何影响脑细胞，哪些异常可以逆转？",
+      "method": "对患者来源前脑类器官进行脂质组、蛋白组和功能检测，并以酵母筛选出的 NAD⁺ 前体进行验证。",
+      "finding": "类器官中多萜醇减少，伴随糖基化异常和深层神经元丢失。烟酰胺单核苷酸改善了线粒体呼吸和神经网络活动。",
+      "source": "https://doi.org/10.1093/brain/awag358",
+      "jifSource": "https://academic.oup.com/brain/pages/about"
+    },
+    {
+      "doi": "10.1093/brain/awag372",
+      "title": "Systematic analysis of adaptive immune gene expression reveals unique isoforms in neurons and glia",
+      "zh": "神经元与胶质细胞表达独特的适应性免疫基因转录本",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "脑内检出的免疫受体基因转录本来自哪些细胞，与哪些神经功能相关？",
+      "method": "分析脑组织转录组及转录本结构，并在第六层皮质丘脑神经元中构建共表达网络。",
+      "finding": "发现不同于免疫细胞的转录本。在一群第六层神经元中，Ighm 和 Trbc2 与突触组织及可塑性相关基因共同表达，功能仍待验证。",
+      "source": "https://doi.org/10.1093/brain/awag372",
+      "jifSource": "https://academic.oup.com/brain/pages/about"
+    },
+    {
+      "doi": "10.1093/brain/awag434",
+      "title": "Association of melatonin use with phenoconversion in isolated REM sleep behaviour disorder",
+      "zh": "使用褪黑素与孤立性快速眼动睡眠行为障碍的临床转化风险相关",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "服用褪黑素的人，此后发展为临床明确的突触核蛋白病的风险是否不同？",
+      "method": "在孤立性快速眼动睡眠行为障碍人群中进行随访，比较用药情况与临床转化。",
+      "finding": "使用褪黑素与较低的总体转化风险相关。观察性数据无法确定褪黑素能否延缓疾病。",
+      "source": "https://doi.org/10.1093/brain/awag434",
+      "jifSource": "https://academic.oup.com/brain/pages/about"
+    },
+    {
+      "doi": "10.1212/wnl.0000000000218877",
+      "title": "One-Year Cerebral Atrophy Progression in Patients With Dutch-Type Hereditary and Sporadic Cerebral Amyloid Angiopathy",
+      "zh": "遗传性与散发性脑淀粉样血管病患者一年的脑萎缩进展",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "两类脑淀粉样血管病的短期脑容量变化是否不同？",
+      "method": "用纵向 MRI 比较荷兰型遗传性和散发性患者的脑容量轨迹，同时检验超过预设萎缩阈值的比例。",
+      "finding": "组间连续变化轨迹差异未达显著。年龄较大者更可能超过萎缩阈值，部分亚组样本较小。",
+      "source": "https://doi.org/10.1212/wnl.0000000000218877",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288"
+    },
+    {
+      "doi": "10.1161/strokeaha.126.056842",
+      "title": "Plasma Brain-Derived Tau as a Biomarker of Brain Injury in Acute Intracerebral Hemorrhage",
+      "zh": "血浆脑源性 tau 可反映急性脑出血后的脑损伤",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "患者入院时的脑源性 tau 能否在血肿体积等信息之外提示预后？",
+      "method": "在自发性脑出血的发现与复核队列中测量血浆脑源性 tau，对照影像、临床指标和 90 天功能结局。",
+      "finding": "脑源性 tau 与损伤严重程度和 90 天功能结局相关，加入既有模型后提高了区分能力，复核队列结果一致。",
+      "source": "https://doi.org/10.1161/strokeaha.126.056842",
+      "jifSource": "https://www.bioxbio.com/journal/STROKE"
+    },
+    {
+      "doi": "10.1212/wnl.0000000000218834",
+      "title": "Association Between Interictal Spike Rate and Seizure Frequency in Outpatients With Epilepsy",
+      "zh": "癫痫门诊患者发作间期棘波率与发作频率相关",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "一次常规脑电图的棘波率能提示患者平时的发作负担吗？",
+      "method": "回顾分析门诊患者常规脑电图与发作频率，按癫痫类型比较关联强度。",
+      "finding": "较高棘波率与较频繁的发作相关，全面性癫痫中的关联最强。多数患者只有一次记录，尚无法判断其能否追踪个体随时间的变化。",
+      "source": "https://doi.org/10.1212/wnl.0000000000218834",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288"
+    },
+    {
+      "doi": "10.1212/wnl.0000000000218880",
+      "title": "Endovascular Thrombectomy vs Standard Medical Management for Acute Posterior Cerebral Artery Occlusion Stroke: A Multicenter Registry",
+      "zh": "急性大脑后动脉闭塞卒中的血管内取栓与标准药物管理比较",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "在真实诊疗中，取栓与 90 天功能结局有何关联？",
+      "method": "分析多中心登记数据，对治疗组的基线差异加权，并比较功能、出血和死亡结局。",
+      "finding": "取栓与较好的 90 天功能结局相关，症状性颅内出血和死亡的差异未达统计学显著。非随机分组限制了因果解释。",
+      "source": "https://doi.org/10.1212/wnl.0000000000218880",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288"
+    },
+    {
+      "doi": "10.1021/acsnano.6c15078",
+      "title": "Electronic Epineurium with Minimal Fibrotic Encapsulation for High-Fidelity Chronic Peripheral Nerve Interfacing and Behavior Decoding in Freely Moving Animals",
+      "zh": "电子神经外膜可长期记录外周神经活动并解码自由活动动物的行为",
+      "journal": "ACS Nano",
+      "jif": 17.3,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "如何在植入后的组织反应和动物活动条件下保持稳定神经记录？",
+      "method": "将柔软的水凝胶界面与液态金属电极结合，评估植入组织反应、神经信号质量及行为解码。",
+      "finding": "在长达 21 周的植入观察中，界面维持了较高的信噪比，纤维化包裹较少。记录可用于预测节律性及短暂行为。",
+      "source": "https://doi.org/10.1021/acsnano.6c15078",
+      "jifSource": "https://pubs.acs.org/journals/ancac3/index.html"
+    },
+    {
+      "doi": "10.1002/anie.7649785",
+      "title": "Single-Vesicle Electrochemistry Reveals Nanoplastic-Induced Disruption of Neurochemical Communication in a Gut-Neuron-Like Model",
+      "zh": "单囊泡电化学揭示纳米塑料对肠道细胞与神经元样细胞通信的干扰",
+      "journal": "Angewandte Chemie International Edition",
+      "jif": 17.6,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "纳米塑料是否会改变一种细胞释放递质后另一种细胞的分泌反应？",
+      "method": "在肠内分泌细胞与神经元样细胞模型中，以单囊泡电化学测量暴露前后的储存与释放，并检验外源血清素的作用。",
+      "finding": "聚乳酸纳米塑料损害细胞间的血清素信号。补充血清素可恢复下游反应，提示这种信号在该体外模型中起重要作用。",
+      "source": "https://doi.org/10.1002/anie.7649785",
+      "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=1882"
+    },
+    {
+      "doi": "10.1172/jci207428",
+      "title": "Allele-specific antisense oligonucleotide with enhanced specificity for Timothy syndrome type 1",
+      "zh": "等位基因特异性反义寡核苷酸改善 1 型蒂莫西综合征模型的钙通道异常",
+      "journal": "Journal of Clinical Investigation",
+      "jif": 14.3,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否选择性调节突变 CACNA1C 转录本，同时保留正常等位基因的表达？",
+      "method": "在患者来源的人脑类器官和神经元中比较候选分子的剪接选择性，并以膜片钳检测通道失活动力学。",
+      "finding": "候选分子选择性降低突变背景下外显子 8A 的表达，并改善钙通道失活缺陷。结果来自细胞和类器官。",
+      "source": "https://doi.org/10.1172/jci207428",
+      "jifSource": "https://www.jci.org/kiosks/about"
+    },
+    {
+      "doi": "10.1172/jci211774",
+      "title": "Untreated hypercholesterolemia is associated with a favorable clinical trajectory in Huntington's disease",
+      "zh": "未经治疗的高胆固醇血症与亨廷顿病较慢的临床进展相关",
+      "journal": "Journal of Clinical Investigation",
+      "jif": 14.3,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "亨廷顿病患者的胆固醇状态和他汀用药与疾病轨迹有何关系？",
+      "method": "分析国际 Enroll-HD 队列的纵向运动、功能评分和用药记录，比较高胆固醇状态及他汀治疗前后的关联。",
+      "finding": "未治疗的高胆固醇血症与较慢进展相关，开始他汀治疗后这一关联减弱。观察结果不能确定改变胆固醇或用药会改变病程。",
+      "source": "https://doi.org/10.1172/jci211774",
+      "jifSource": "https://www.jci.org/kiosks/about"
+    },
+    {
+      "doi": "10.1038/s41588-026-02837-y",
+      "title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction",
+      "zh": "视网膜影像的可解释特征与深度学习特征提供互补的遗传信息",
+      "journal": "Nature Genetics",
+      "jif": 25.5,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "深度模型从眼底图像中提取的信息，与可直接测量的视网膜特征有多少重合？",
+      "method": "比较 RETFound 的潜在特征、模型预测的视网膜特征及直接测量值，分别开展遗传关联和表型预测。",
+      "finding": "潜在特征尤其反映色素相关遗传差异，与直接测量特征的关联位点重合较少。结合三类特征改善了血压和体重指数预测。",
+      "source": "https://www.nature.com/articles/s41588-026-02837-y",
+      "jifSource": "https://www.nature.com/ng/journal-impact"
+    }
+  ],
+  "updatedAt": "2026-12-16T00:05:39Z"
+}
