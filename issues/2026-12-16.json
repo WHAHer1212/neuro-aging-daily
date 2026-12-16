@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "status": "partial",
-  "coverageNote": "本期已核实 12 月 15 日首次在线的原创研究 28 篇，其中神经生物学 25 篇、衰老 3 篇。两栏各展示 3 篇精选。已检查 PubMed、Crossref 和出版方记录。Nature 和 Cell 主刊暂未核实到符合条件的其它生物学研究；Science 主刊与部分期刊的日期检索受到限流，其余栏目也可能因索引延迟而补录。",
+  "coverageNote": "本次复核补录 1 篇《Molecular Psychiatry》大鼠研究，探讨产前七氟烷暴露与子代创伤后应激样行为。截至本次复核，已核实 12 月 15 日首发原创研究 29 篇，其中神经生物学 26 篇、衰老 3 篇。复查 Crossref、PubMed 及 Science 提前发表目录后，三本主刊暂未发现符合条件的其它生物学原创研究。部分期刊的日期检索仍受限，覆盖状态为 partial。",
   "articles": [
     {
       "doi": "10.1038/s43587-026-01280-2",
@@ -478,7 +478,25 @@
       "finding": "潜在特征尤其反映色素相关遗传差异，与直接测量特征的关联位点重合较少。结合三类特征改善了血压和体重指数预测。",
       "source": "https://www.nature.com/articles/s41588-026-02837-y",
       "jifSource": "https://www.nature.com/ng/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41380-026-03999-1",
+      "title": "Perinatal sevoflurane preconditioning confers durable offspring resilience to PTSD-like behaviors via coordinated remodeling of the gut-microbiota-brain axis and activation of the hippocampal SIRT1-BDNF signaling cascade",
+      "zh": "围产期七氟烷预处理减轻大鼠子代创伤后应激样行为，伴随肠道菌群与海马信号改变",
+      "journal": "Molecular Psychiatry",
+      "jif": 10.4,
+      "year": 2025,
+      "date": "2026-12-15",
+      "groups": [
+        "neuro"
+      ],
+      "question": "产前接触七氟烷会如何影响子代大鼠在创伤应激后的恐惧记忆和回避行为？",
+      "method": "比较母鼠孕期接触七氟烷后子代的应激行为，并结合多组学分析肠道菌群、代谢物及海马神经营养信号。",
+      "finding": "子代大鼠在创伤应激后表现出较少的病理性恐惧、过度警觉和回避行为，同时出现色氨酸代谢改变、短链脂肪酸升高及海马 SIRT1–BDNF 信号增强。",
+      "source": "https://www.nature.com/articles/s41380-026-03999-1",
+      "jifSource": "https://www.nature.com/mp/journal-information",
+      "backfill": true
     }
   ],
-  "updatedAt": "2026-12-16T00:05:39Z"
+  "updatedAt": "2026-12-16T00:59:37Z"
 }
