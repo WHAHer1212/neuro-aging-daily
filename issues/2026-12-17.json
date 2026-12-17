@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "coverageNote": "本期已核实 12 月 16 日首次在线发表的原创研究 34 篇：神经生物学 20 篇、衰老 4 篇、其它主刊生物学 13 篇。其中 3 篇同时计入神经与衰老。已检索 PubMed、Crossref 及期刊官网；其它生物学已核实条目来自 Nature 主刊。Science 主刊及部分专业期刊的日期检索未完整返回，仍可能补录。",
+  "coverageNote": "九点复核补录 26 篇，包括阿尔茨海默病配体–受体连接图谱、血浆磷酸化 tau217 与尸检病理对照，以及运动学习中的髓鞘重塑。本期共核实 12 月 16 日首次在线发表的原创研究 60 篇，神经生物学 46 篇、衰老 6 篇、其它主刊生物学 13 篇。其中 5 篇跨神经与衰老两栏。已复查 PubMed、Crossref 及 Science 提前发表目录。其它生物学条目均来自 Nature 主刊，部分专业期刊的日期检索仍受限。",
   "articles": [
     {
       "doi": "10.1038/s43587-026-01284-y",
@@ -583,7 +583,477 @@
       "finding": "多个物种和状态都出现了相近的瞬时活动模式。该模式的强弱还与人类静息态功能连接估值共同变化，提示解读连接差异时需要考虑觉醒状态。",
       "source": "https://www.science.org/doi/10.1126/sciadv.aef8321",
       "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances"
+    },
+    {
+      "doi": "10.1126/sciadv.aef9922",
+      "title": "Cell-type-resolved ligand-receptor connectome of the human brain and its disruption in Alzheimer's disease",
+      "zh": "人脑细胞类型特异的配体–受体连接图谱及其在阿尔茨海默病中的改变",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "哪些细胞之间的分子通信最能解释 AD 患者脑网络的变化？",
+      "method": "整合 109 个脑区、31 类细胞的单核转录组，推断脑区内外的配体–受体联系，再分析 AD 谱系的 111 名参与者。",
+      "finding": "异常集中在丘脑兴奋性神经元、少突胶质前体细胞及前额叶与内侧颞叶之间的协调。这里的通信强度由转录数据推断。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aef9922",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/scitranslmed.aeh6358",
+      "title": "Mapping the tumor microenvironment of pediatric diffuse midline glioma using a spatial proteomic atlas with AI-based application",
+      "zh": "用空间蛋白质图谱和 AI 病理分析儿童弥漫性中线胶质瘤",
+      "journal": "Science Translational Medicine",
+      "jif": 15.6,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "常规染色切片能否提示肿瘤内免疫细胞的分布？",
+      "method": "分析 49 名中线胶质瘤患者、20 名其它脑癌患者和 10 名非病理对照的脑组织，用多重成像测量 22 种标志物，并训练数字病理模型。",
+      "finding": "原发和播散病灶中均富集 M1 样小胶质细胞。模型可从常规 H&E 切片预测 15 种标志物，仍需外部验证。",
+      "source": "https://www.science.org/doi/10.1126/scitranslmed.aeh6358",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-translational-medicine-14113",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/sciadv.aed1983",
+      "title": "Activity-dependent node of Ranvier shortening and myelin increases enhance thalamocortical synchrony in motor learning",
+      "zh": "运动学习中郎飞结缩短和髓鞘增厚，使丘脑到皮层的信号更同步",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "运动练习如何让来自丘脑的不同轴突更同步地向皮层传递信号？",
+      "method": "结合活体成像、电生理和组织染色观察学习期间的轴突与髓鞘，并干预少突胶质细胞中髓鞘碱性蛋白的局部翻译。",
+      "finding": "学习期间郎飞结缩短、髓鞘增厚，传导速度和输入同步性提高。干预实验表明，活动依赖的髓鞘碱性蛋白翻译参与了这一过程。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aed1983",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/sciadv.aef9367",
+      "title": "Metabolic connectivity gradients of the human brain",
+      "zh": "人脑代谢连接梯度及其与年龄和认知的关系",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "脑区能量利用是否存在连续的组织梯度，梯度强弱与认知有何关系？",
+      "method": "用氟代脱氧葡萄糖功能 PET 描绘代谢连接，并与皮层厚度、能量代谢相关基因表达和认知表现对照。",
+      "finding": "发现四条主要梯度，最突出的一条连接跨模态区与视觉区。梯度减弱与较高年龄相关，并预示较差的认知表现。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aef9367",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/scitranslmed.aed4744",
+      "title": "Glutamatergic neuron-associated adenosine deficits are a feature of human epilepsy and targetable by deep brain stimulation in mice",
+      "zh": "难治性癫痫患者兴奋性神经元的腺苷异常及其对脑深部刺激的响应",
+      "journal": "Science Translational Medicine",
+      "jif": 15.6,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "难治性癫痫是否存在特定细胞类型的腺苷缺陷，脑深部刺激能否调节这一过程？",
+      "method": "比较人脑组织与小鼠癫痫模型中的腺苷相关变化，并检测丘脑前核刺激后的腺苷释放、发作严重度及转录反应。",
+      "finding": "患者和模型均出现与谷氨酸能神经元相关的腺苷异常。在小鼠中，刺激可促进腺苷释放、减轻发作，并改变长期受刺激神经元的代谢相关表达。",
+      "source": "https://www.science.org/doi/10.1126/scitranslmed.aed4744",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-translational-medicine-14113",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/scitranslmed.adz4963",
+      "title": "Tissue-adhesive hydrogels sustain chemoimmunotherapy release to treat brain tumors in mice by stimulating innate and adaptive immunity",
+      "zh": "组织黏附水凝胶持续释放化学免疫治疗药物，在小鼠中抑制脑肿瘤",
+      "journal": "Science Translational Medicine",
+      "jif": 15.6,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "局部持续给药是否能改善胶质母细胞瘤免疫抑制的微环境？",
+      "method": "在两种小鼠胶质瘤模型中评估组织黏附水凝胶递药，并追踪肿瘤局部髓系细胞和效应免疫细胞的变化。",
+      "finding": "局部治疗先诱导促炎性髓系反应，随后促进抗原呈递细胞及效应细胞募集和持续活化，在模型中促成肿瘤排斥。",
+      "source": "https://www.science.org/doi/10.1126/scitranslmed.adz4963",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-translational-medicine-14113",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/sciadv.ael0460",
+      "title": "Deterministic three-dimensional neural microcircuits for biological computation",
+      "zh": "用连接可控的三维神经微回路进行生物计算",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否通过安排活神经元之间的连接，使信号按预定路径传播并执行逻辑运算？",
+      "method": "用三维支架及表面图案引导神经元位置和突起生长，以微电极刺激和记录输入层、隐藏层和输出层。",
+      "finding": "不同连接结构产生不同活动模式。构建的回路执行所测试逻辑运算的准确率为 82% 至 98%。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.ael0460",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/sciadv.aed7449",
+      "title": "From topography to connectome: Toward an integrated understanding of the resting brain",
+      "zh": "从皮层功能空间分布预测个体静息态脑连接组",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "描述脑区功能位置的空间图能否用于重建同一个人的脑区连接？",
+      "method": "用皮层表面视觉 Transformer 学习静息态功能 MRI 空间图到连接组的映射，并检验个体识别与认知关联。",
+      "finding": "预测连接组仍保留个体辨识信息和脑–认知关联，说明两种描述静息态活动的方式共享可提取的信息。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aed7449",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/sciadv.aef9614",
+      "title": "Directed brain connectomics revealed by bicommunity structure",
+      "zh": "区分信号发送与接收脑区，揭示脑连接的方向性结构",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "只按脑区所属模块分组时，会遗漏哪些有方向的信息流？",
+      "method": "将结构和功能信息整合成有向连接图，分别聚类发送端与接收端，并用侵入性电生理记录验证。",
+      "finding": "发现一条从感觉皮层指向联合皮层的主要轴线。部分模块与已知解剖纤维束对应，其方向性获得跨测量方式支持。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aef9614",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/sciadv.aef9853",
+      "title": "Uncovering the basis of human connectome complexity: The role of neuronal morphology",
+      "zh": "神经元形态如何塑造人脑局部连接的复杂性",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "人和啮齿动物神经元的轴突、树突几何差异能解释多少回路差异？",
+      "method": "用重建的神经元形态估计潜在突触接触，再比较不同成突触模型与实验连接图。",
+      "finding": "人神经元形态预测出更复杂、更聚集的局部网络。在研究所比较的模型中，符合赫布可塑性的连接规则最接近实测图案。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aef9853",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/sciadv.aeh2174",
+      "title": "Cortical dynamics in macaque: Conserved organization, heterochronic maturation, and neurochemical constraints",
+      "zh": "猕猴皮层活动传播的发育轨迹与神经化学约束",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "自发活动沿皮层传播的方式在灵长类间保留到什么程度，又在何时成熟？",
+      "method": "整合跨物种静息态功能 MRI、猕猴发育影像与受体放射自显影，提取主要时空模式。",
+      "finding": "三种主要模式解释了过半皮层静息活动变异，其中两种与人类模式相似。猕猴在婴儿期已接近成年传播模式，传播轨迹还与受体分布有关。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aeh2174",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/sciadv.aeg0350",
+      "title": "Connectomes across temporal scales with simultaneous wide-field optical imaging and resting-state functional MRI",
+      "zh": "同步光学成像与功能 MRI 比较不同时间尺度的脑连接",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "静息态功能 MRI 中快速变化的连接能多准确地反映神经活动？",
+      "method": "同步测量钙信号、总血红蛋白光学信号和功能 MRI，分别比较时间平均及短时间窗连接。",
+      "finding": "功能 MRI 较好地保留了平均神经活动的空间结构。短时间窗的连接估计波动更大，部分差异可由测量灵敏度解释。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aeg0350",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/sciadv.aef9502",
+      "title": "Structural and dynamic embedding of the mouse functional connectome revealed by functional ultrasound imaging (fUSI)",
+      "zh": "用功能超声描绘小鼠脑功能连接的结构基础与动态变化",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "经颅功能超声能否捕捉功能 MRI 所见的小鼠脑网络组织？",
+      "method": "将功能超声与功能 MRI 的网络图及解剖连接对齐，比较静态耦合和活动状态转换。",
+      "finding": "超声测得的功能网络与结构连接之间存在四条主要耦合轴，也重现了功能 MRI 中的反相关共激活模式和三种稳定状态。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aef9502",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/sciadv.aeh3375",
+      "title": "Thalamocortical constraints on areal connectivity in the developing human brain",
+      "zh": "丘脑成熟时序与发育中人脑皮层连接的形成",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "较晚成熟的丘脑核团会优先连接皮层网络的枢纽吗？",
+      "method": "整合胎儿丘脑转录组、发育期连接数据及网络模型，分析核团成熟时间、连线距离与皮层连接分布。",
+      "finding": "较晚成熟的高阶丘脑核团连接范围更广，但未优先连接高连接度枢纽。距离与成熟时序合起来能预测新生儿皮层枢纽的空间分布。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aeh3375",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/sciadv.aef8956",
+      "title": "Hierarchical community structure of the adult Drosophila connectome reveals conserved circuit archetypes",
+      "zh": "成年果蝇脑连接组的层级模块揭示重复出现的回路类型",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "全脑突触网络能否分解成在不同位置重复出现的基本回路？",
+      "method": "在成年果蝇全脑连接图中识别层级模块，再按空间位置、功能和分子属性聚类。",
+      "finding": "分析得到 45 类模块原型。视觉通路中还存在一类以跨模块连接为特征的结构，补充了仅关注模块内部密集连接的描述。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aef8956",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances",
+      "backfill": true
+    },
+    {
+      "doi": "10.1126/sciadv.aej1304",
+      "title": "A skin-integrated thermo-mechanical multimodal array transducer for haptic stimulations",
+      "zh": "皮肤贴附式阵列联合温度与按压刺激传递触觉信息",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "热与机械刺激结合后，人能否辨认更复杂的触觉信号？",
+      "method": "将局部加热、冷却和按压集成到柔性阵列，并在人体验证中测试对组合刺激的辨认。",
+      "finding": "受试者在初步可行性测试中的感知准确率为 93%，显示温度与压力可以共同编码可辨识的时空触觉信息。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aej1304",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances",
+      "backfill": true
+    },
+    {
+      "doi": "10.1001/jamapsychiatry.2026.4247",
+      "title": "Inflammatory and Anhedonic Response to Immune Challenge in Major Depression: A Randomized Clinical Trial",
+      "zh": "随机试验检验重性抑郁障碍患者接受免疫刺激后的炎症与快感缺失反应",
+      "journal": "JAMA Psychiatry",
+      "jif": 18,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "相同的免疫刺激是否会在抑郁患者中引起更强的炎症反应和快感变化？",
+      "method": "合并两项双盲安慰剂对照试验数据，比较低剂量免疫刺激后患者与健康对照的细胞因子和快感变化。",
+      "finding": "患者的炎症反应更强，炎症升高与快感缺失之间的关联也更明显。两组的总体抑郁症状均未在短时间内加重。",
+      "source": "https://doi.org/10.1001/jamapsychiatry.2026.4247",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/jama-psychiatry-263",
+      "backfill": true
+    },
+    {
+      "doi": "10.1038/s41380-026-03989-3",
+      "title": "Prenatal stress induces depression-like behaviors through epigenetic repression of galanin type 2 receptor in the ventral hippocampus of offspring rats",
+      "zh": "产前应激通过抑制子代大鼠腹侧海马 GALR2 表达引发抑郁样行为",
+      "journal": "Molecular Psychiatry",
+      "jif": 10.4,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "产前应激如何改变子代海马信号，并影响成年后的情绪样行为？",
+      "method": "在雄性子代中测量行为、GALR2 启动子甲基化与受体表达，并检验降低或激活 GALR2 的影响。",
+      "finding": "产前应激与腹侧海马 GALR2 启动子甲基化升高、受体表达降低及快感缺失相关。激活受体可缓解模型中的抑郁样行为。",
+      "source": "https://doi.org/10.1038/s41380-026-03989-3",
+      "jifSource": "https://www.nature.com/mp/journal-information",
+      "backfill": true
+    },
+    {
+      "doi": "10.1212/wnl.0000000000218910",
+      "title": "Association of Mass Spectrometry-Based Plasma Biomarkers With Postmortem Alzheimer Disease Neuropathology",
+      "zh": "血浆质谱标志物与尸检证实的阿尔茨海默病病理严重度相关",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "生前血浆中的哪些指标最能反映脑内 AD 病理的严重程度？",
+      "method": "对有尸检结果的参与者比较质谱测得的血浆 Aβ42/40、磷酸化 tau217 比例和复合评分 APS2，并与 Braak、Thal 等病理分级对照。",
+      "finding": "磷酸化 tau217 比例和 APS2 随病理负担增加而升高，与尸检严重度的对应比单独使用 Aβ42/40 更紧密。",
+      "source": "https://doi.org/10.1212/wnl.0000000000218910",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288",
+      "backfill": true
+    },
+    {
+      "doi": "10.1212/wnl.0000000000218905",
+      "title": "Brain Glycoproteome-Wide Analysis of Associations With Decline in Different Cognitive Abilities in Older Adults",
+      "zh": "老年人脑糖蛋白组与不同认知能力下降的关联",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "蛋白质上的不同糖修饰能否区分老年人哪些认知能力下降得更快？",
+      "method": "将背外侧前额叶的糖肽测量与纵向认知测验联系起来，检验蛋白总量和常见痴呆病理能否解释关联。",
+      "finding": "不同糖肽与不同认知领域相关。调整痴呆相关病理后，25 种候选糖肽中仍有 21 种与认知下降相关，包括涉及 APP 和 NPTX2 的信号。",
+      "source": "https://doi.org/10.1212/wnl.0000000000218905",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288",
+      "backfill": true
+    },
+    {
+      "doi": "10.1212/wnl.0000000000218901",
+      "title": "Thrombotic Events, Hematoma Expansion, and Functional Outcome: A Secondary Analysis of the TICH-2 Randomized Controlled Trial",
+      "zh": "脑出血后血肿扩大、血栓事件与功能结局的关系",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "脑出血后，血肿扩大与血栓事件分别有多常见，与预后有何关系？",
+      "method": "对 TICH-2 随机试验进行二次分析，比较两种并发症与 90 天死亡及功能恢复的关系。",
+      "finding": "血肿扩大约为血栓事件的五倍常见。两者分别与较高死亡风险及较低良好功能结局概率相关。",
+      "source": "https://doi.org/10.1212/wnl.0000000000218901",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288",
+      "backfill": true
+    },
+    {
+      "doi": "10.1212/wnl.0000000000218858",
+      "title": "Integration of Serum Biomarkers and Spinal Cord Atrophy in Multiple Sclerosis Progression Independent of Relapse Activity",
+      "zh": "联合血清标志物与颈髓萎缩评估多发性硬化独立于复发的进展",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "血清 GFAP 与颈髓测量能否提供互补的疾病进展信息？",
+      "method": "在多发性硬化队列中纵向测量颈髓横截面积、血清 GFAP 和神经丝轻链，再在独立队列复核。",
+      "finding": "较高的基线 GFAP 与更快的颈髓萎缩相关。GFAP 较高和颈髓横截面积较小，分别与更早出现独立于复发的进展相关。",
+      "source": "https://doi.org/10.1212/wnl.0000000000218858",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288",
+      "backfill": true
+    },
+    {
+      "doi": "10.1212/wnl.0000000000218902",
+      "title": "Prevalence and Progression of Nonataxic Signs and Symptoms in Patients With Polyglutamine Spinocerebellar Ataxias",
+      "zh": "多聚谷氨酰胺型脊髓小脑性共济失调的非共济失调症状如何进展",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "不同遗传亚型在眼动、反射和感觉方面是否有不同的演变轨迹？",
+      "method": "整合多个队列，按基因亚型和疾病阶段分析患者的非共济失调症状，并检验 CAG 重复长度的关联。",
+      "finding": "各亚型的振动觉减退、吞咽及排尿障碍均有进展，但反射与眼动改变的轨迹不同，部分表现早在共济失调出现前即可检出。",
+      "source": "https://doi.org/10.1212/wnl.0000000000218902",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288",
+      "backfill": true
+    },
+    {
+      "doi": "10.1212/wnl.0000000000218891",
+      "title": "Stroke and Survival Outcomes in Patients With Lymphoma: A Nationwide Population-Based Cohort Study",
+      "zh": "全国队列中的淋巴瘤患者卒中风险与生存结局",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "淋巴瘤诊断后何时更容易发生卒中，卒中与后续死亡风险有何关系？",
+      "method": "基于全国人群资料分析淋巴瘤诊断后的新发卒中、伴随风险因素和后续生存。",
+      "finding": "新发卒中在诊断后前六个月更常见。发生卒中与后续全因死亡风险升高相关，校正后的风险比为 2.28。",
+      "source": "https://doi.org/10.1212/wnl.0000000000218891",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288",
+      "backfill": true
+    },
+    {
+      "doi": "10.1212/wnl.0000000000218772",
+      "title": "Burden of Multiple Sclerosis Across the United States, 1990-2021: A Systematic Analysis for the Global Burden of Disease Study 2021",
+      "zh": "1990—2021 年美国各州多发性硬化的疾病负担",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "美国多发性硬化的患病、致残与死亡负担如何随时间及地区变化？",
+      "method": "使用全球疾病负担研究估计，比较各州历年患病、伤残调整寿命年和死亡率，并按性别及社会人口学指标分层。",
+      "finding": "全国负担总体上升，近年增长趋缓。不同州间差异明显，社会人口学指数较低州的致残负担相对增幅更大。",
+      "source": "https://doi.org/10.1212/wnl.0000000000218772",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288",
+      "backfill": true
+    },
+    {
+      "doi": "10.1007/s00125-026-06947-4",
+      "title": "Sciatic nerve microstructure assessed via magnetic resonance neurography predicts future sensory loss in diabetes",
+      "zh": "坐骨神经的 MRI 微结构变化预测糖尿病患者后续感觉丧失",
+      "journal": "Diabetologia",
+      "jif": 10.4,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "近端坐骨神经的影像改变能否先于临床感觉功能下降出现？",
+      "method": "用磁共振神经成像测量坐骨神经各向异性分数，随访感觉表型并分析新发感觉丧失。",
+      "finding": "较低的基线各向异性分数与后续感觉丧失相关。随访中有 17 人出现该结局，影像指标的预测能力仍需在更大队列中验证。",
+      "source": "https://doi.org/10.1007/s00125-026-06947-4",
+      "jifSource": "https://link.springer.com/journal/125",
+      "backfill": true
     }
   ],
-  "updatedAt": "2026-12-17T00:00:50Z"
+  "updatedAt": "2026-12-17T00:59:50Z"
 }
