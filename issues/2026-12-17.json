@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "coverageNote": "九点复核补录 26 篇，包括阿尔茨海默病配体–受体连接图谱、血浆磷酸化 tau217 与尸检病理对照，以及运动学习中的髓鞘重塑。本期共核实 12 月 16 日首次在线发表的原创研究 60 篇，神经生物学 46 篇、衰老 6 篇、其它主刊生物学 13 篇。其中 5 篇跨神经与衰老两栏。已复查 PubMed、Crossref 及 Science 提前发表目录。其它生物学条目均来自 Nature 主刊，部分专业期刊的日期检索仍受限。",
+  "coverageNote": "九点复核累计补录 27 篇。最新补录的一项研究整合了 372 名参与者的认知与脑影像数据，以评估阿尔茨海默病分期。本期共核实 12 月 16 日首次在线发表的原创研究 61 篇，神经生物学 47 篇、衰老 6 篇、其它主刊生物学 13 篇。其中 5 篇同时计入神经与衰老两栏。其它主刊生物学条目均来自 Nature。部分专业期刊的日期检索仍受限，后续仍可能补录。",
   "articles": [
     {
       "doi": "10.1038/s43587-026-01284-y",
@@ -1053,7 +1053,25 @@
       "source": "https://doi.org/10.1007/s00125-026-06947-4",
       "jifSource": "https://link.springer.com/journal/125",
       "backfill": true
+    },
+    {
+      "doi": "10.1002/alz.71992",
+      "title": "Multidomain analysis of clinical cognitive assessments and imaging data in Alzheimer's disease accurately predicts disease stage and grade independent of amyloid and Tau",
+      "zh": "联合认知测验与脑影像评估阿尔茨海默病分期和严重程度",
+      "journal": "Alzheimer’s & Dementia",
+      "jif": 12.8,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "不把淀粉样蛋白或 tau 作为输入，能否用认知测验和脑区代谢、血管指标刻画 AD 的不同阶段？",
+      "method": "研究者整合 AD 谱系中 372 名参与者的认知与影像数据，按认知功能类别建立模型，比较不同脑区随疾病阶段变化的轨迹。",
+      "finding": "模型识别出变化轨迹不同的易损脑区和相对保留脑区。易损区的模型轨迹更长。研究提出了一种结合认知与区域影像的分期方法，其表现仍需在独立人群中检验。",
+      "source": "https://doi.org/10.1002/alz.71992",
+      "jifSource": "https://alz-journals.onlinelibrary.wiley.com/journal/15525279",
+      "backfill": true
     }
   ],
-  "updatedAt": "2026-12-17T00:59:50Z"
+  "updatedAt": "2026-12-17T01:06:17Z"
 }
