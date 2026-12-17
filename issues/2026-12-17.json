@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-17",
+  "status": "partial",
+  "coverageNote": "本期已核实 12 月 16 日首次在线发表的原创研究 34 篇：神经生物学 20 篇、衰老 4 篇、其它主刊生物学 13 篇。其中 3 篇同时计入神经与衰老。已检索 PubMed、Crossref 及期刊官网；其它生物学已核实条目来自 Nature 主刊。Science 主刊及部分专业期刊的日期检索未完整返回，仍可能补录。",
+  "articles": [
+    {
+      "doi": "10.1038/s43587-026-01284-y",
+      "title": "DNA methylation mediates the link between aging and Alzheimer’s neuropathology in the human prefrontal cortex",
+      "zh": "人前额叶 DNA 甲基化连接衰老与阿尔茨海默病理",
+      "journal": "Nature Aging",
+      "jif": 25,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "年龄与 AD 病理之间有多少关联可由甲基化差异解释？",
+      "method": "用中国脑多组学图谱中 1,057 名、年龄 1 至 106 岁供体的前额叶组织建立甲基化图谱，结合病理指标开展中介分析。",
+      "finding": "899 个 CpG 位点与 AD 病理改变或相关性状关联。模型估计甲基化变化解释了年龄与病理关联的 27.9%，这一统计结果仍需通过干预验证。",
+      "source": "https://www.nature.com/articles/s43587-026-01284-y",
+      "jifSource": "https://www.nature.com/nataging/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11394-7",
+      "title": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer’s disease via mis-splicing",
+      "zh": "胞质 TDP-43 通过异常剪接连接 ALS、额颞叶痴呆与阿尔茨海默病",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "胞质 TDP-43 聚集除了造成核内功能丧失，还会如何改变 RNA 剪接？",
+      "method": "比较疾病脑组织中的剪接和蛋白定位，在细胞中降低与 TDP-43 结合的剪接调节蛋白，检验能否重现患者的变化。",
+      "finding": "胞质 TDP-43 可扣留剪接调节因子。研究在 AD 中发现 APP 异构体失调，并在不同 TDP-43 蛋白病中找到共同的剪接异常机制。",
+      "source": "https://www.nature.com/articles/s41586-026-11394-7",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41593-026-02526-3",
+      "title": "Generative causal testing bridges data-driven models and scientific theories in language neuroscience",
+      "zh": "用生成式模型检验人脑语言区对语义的选择性",
+      "journal": "Nature Neuroscience",
+      "jif": 20.3,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "大语言模型预测脑区反应时，能否给出可由新实验检验的解释？",
+      "method": "从预测功能 MRI 反应的模型中提取语言特征假设，再生成新故事，在后续实验中检验目标脑区的反应。",
+      "finding": "生成的刺激能区分功能相近脑区对语言特征的不同偏好。解释的准确性与原预测模型的表现和稳定性相关。",
+      "source": "https://www.nature.com/articles/s41593-026-02526-3",
+      "jifSource": "https://www.nature.com/neuro/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11434-2",
+      "title": "Spatial single-cell transcriptome–translatome co-profiling in the ageing brain",
+      "zh": "在老化脑组织的同一细胞中同时测量转录与翻译",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "脑细胞随年龄改变蛋白合成时，总 RNA 能反映多少变化？",
+      "method": "用 qRIBOmap 在年轻和老年小鼠脑切片中同时测量 2,043 个基因的总转录本与正在翻译的转录本，并保留空间位置。",
+      "finding": "翻译层面的年龄差异比总 RNA 层面更明显，且因细胞类型而异。仅测总转录本会遗漏一部分脑老化信号。",
+      "source": "https://www.nature.com/articles/s41586-026-11434-2",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41746-026-03701-3",
+      "title": "A motor-function domain framework for multimodal digital phenotyping reveals motor–cognitive heterogeneity in community-dwelling older adults",
+      "zh": "社区老年人的多模态运动测量揭示运动与认知功能的异质性",
+      "journal": "npj Digital Medicine",
+      "jif": 18,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "能否用多项运动指标识别出认知表现也有差异的老年人群？",
+      "method": "对 164 名社区老年人的数字运动指标进行分型，再用步速和简易精神状态检查评分对照。",
+      "finding": "高负担组步速较慢，认知评分明显低于常模的比例也更高。加入认知评分后，159 人的分组不变。高负担组仅有 7 人。",
+      "source": "https://www.nature.com/articles/s41746-026-03701-3",
+      "jifSource": "https://www.nature.com/npjdigitalmed/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79896-6",
+      "title": "Functional brain network organization supports cognitive reserve in Alzheimer’s disease",
+      "zh": "功能脑网络的模块化组织与阿尔茨海默病认知储备相关",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "为什么淀粉样蛋白负担相近的人仍有不同的认知表现？",
+      "method": "在 807 名 55 至 96 岁参与者中，比较静息态脑网络分离程度、淀粉样蛋白和 tau 负担、脑结构与纵向认知表现。",
+      "finding": "在淀粉样蛋白水平升高者中，认知正常者的脑网络分离程度较高。该指标在已有病理和结构指标之外还能预测认知下降。",
+      "source": "https://www.nature.com/articles/s41467-026-79896-6",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41556-026-02150-0",
+      "title": "ALS- and FTD-associated TIA1 derepresses cGAS translation and potentiates innate immune signalling",
+      "zh": "与 ALS 和额颞叶痴呆相关的 TIA1 变异解除对 cGAS 翻译的抑制",
+      "journal": "Nature Cell Biology",
+      "jif": 22.7,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "应激颗粒蛋白 TIA1 异常如何影响神经退行性疾病相关的先天免疫信号？",
+      "method": "比较正常 TIA1 和疾病相关突变蛋白与 cGAS 转录本的结合，测量翻译和下游免疫信号。",
+      "finding": "正常 TIA1 抑制 cGAS 翻译。P362L 变异削弱这项调控，使 cGAS–STING 通路更活跃。",
+      "source": "https://www.nature.com/articles/s41556-026-02150-0",
+      "jifSource": "https://www.nature.com/ncb/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11381-y",
+      "title": "The neuronal circuit architecture of mouse brains",
+      "zh": "小鼠全脑神经回路的细胞类型与投射图谱",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "不同类型的神经元如何通过跨脑区投射组成全脑回路？",
+      "method": "联合细胞类型标注、脑区投射测绘以及单个神经元轴突与树突重建，整合为可对照的参考图谱。",
+      "finding": "研究定位了不同细胞类型的胞体和长程投射，揭示仅按脑区平均连接强度难以区分的回路组织。",
+      "source": "https://www.nature.com/articles/s41586-026-11381-y",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11432-4",
+      "title": "FOS binding sites shape evolution of human activity-dependent gene programs",
+      "zh": "FOS 结合位点塑造人类神经元活动依赖性基因程序的演化",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "人与黑猩猩神经元对活动刺激的转录反应为何不同？",
+      "method": "在人与黑猩猩四倍体杂合神经元中，同时比较两套基因组的活动依赖性表达及邻近调控区域的 FOS 结合。",
+      "finding": "许多具有物种偏向的活动响应基因附近也存在 FOS 结合差异，提示顺式调控序列演化改变了神经元对刺激的反应。",
+      "source": "https://www.nature.com/articles/s41586-026-11432-4",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11373-y",
+      "title": "TREX1 mislocalization enables PROTAC therapy for a genetic disease",
+      "zh": "利用 TREX1 错误定位选择性降解引起脑白质病的突变蛋白",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否去除致病性 TREX1，同时保留正常蛋白的功能？",
+      "method": "在伴脑白质病的视网膜血管病模型中比较不同 TREX1 变异对靶向降解分子的敏感性。",
+      "finding": "失去膜锚定的常见致病变异可被同一分子降解，膜上正常蛋白得以保留，并在模型中观察到保护作用。",
+      "source": "https://www.nature.com/articles/s41586-026-11373-y",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80074-x",
+      "title": "Stiffness and geometry couple elongation and patterning in human neuroepithelial organoids",
+      "zh": "基质硬度与几何形状共同调控人神经上皮类器官的伸长和分区",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "神经上皮伸长时，组织如何把物理环境转化为空间分化信号？",
+      "method": "改变人神经上皮类器官周围基质的硬度和几何约束，追踪伸长、信号活动和后部命运标志。",
+      "finding": "基质硬度增强 Wnt 驱动的伸长和后部神经身份，几何约束使 ERK 信号集中，从而改变组织内的分化格局。",
+      "source": "https://www.nature.com/articles/s41467-026-80074-x",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41588-026-02880-9",
+      "title": "Large-scale genetics integrated with fine-mapping and single-cell analyses prioritizes effector genes and cellular contexts underlying glaucoma risk",
+      "zh": "整合遗传精细定位与单细胞数据解析原发性开角型青光眼风险",
+      "journal": "Nature Genetics",
+      "jif": 25.5,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "哪些基因及细胞环境可能参与这种进行性视神经病变？",
+      "method": "开展多性状遗传关联分析，结合精细定位和单细胞多组学筛选候选效应基因。",
+      "finding": "发现新的关联位点，在小梁网细胞环境中优先定位到 ADAM15、GAS7 等候选基因，提供了可供验证的机制线索。",
+      "source": "https://www.nature.com/articles/s41588-026-02880-9",
+      "jifSource": "https://www.nature.com/ng/journal-impact"
+    },
+    {
+      "doi": "10.1186/s13024-026-01019-y",
+      "title": "Cross-platform reproducible plasma proteomic signals implicate early immune-axonal and lipid dysregulation in Parkinson's disease",
+      "zh": "跨平台血浆蛋白质组揭示帕金森病早期免疫、轴突与脂质异常",
+      "journal": "Molecular Neurodegeneration",
+      "jif": 19.6,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "两种不同蛋白检测平台能否找出可重复的早期血液信号？",
+      "method": "整合 SomaScan 与 Olink 的测量，检验跨平台重复性、诊断前轨迹和通路关联。",
+      "finding": "部分信号最早在诊断前约 12 年即可检出，并与先天免疫增强及突触、脂质代谢通路评分降低相关。",
+      "source": "https://doi.org/10.1186/s13024-026-01019-y",
+      "jifSource": "https://link.springer.com/journal/13024"
+    },
+    {
+      "doi": "10.1093/brain/awag442",
+      "title": "Multimodal semantic knowledge of emotion concepts in frontotemporal dementia",
+      "zh": "额颞叶痴呆患者对情绪概念的多模态语义认知",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "不同类型额颞叶痴呆在理解情绪概念时，是否表现出可区分的障碍？",
+      "method": "通过图片和词语任务比较临床亚型，并分析行为表现与颞叶体积的关系。",
+      "finding": "语义行为变异型患者在图像情绪任务上的障碍更明显，与右侧前颞叶体积相关。",
+      "source": "https://doi.org/10.1093/brain/awag442",
+      "jifSource": "https://academic.oup.com/brain/pages/about"
+    },
+    {
+      "doi": "10.1093/brain/awag430",
+      "title": "A 5' untranslated region CGG expansion in TBC1D7 causes oculopharyngodistal myopathy",
+      "zh": "TBC1D7 非翻译区 CGG 扩增可导致眼咽远端肌病",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "既有检测未解释的遗传性神经肌肉病是否存在新的重复扩增？",
+      "method": "用可检测甲基化的长读长测序分析患者，结合表达数据及肌肉活检确认分子和组织表现。",
+      "finding": "发现 TBC1D7 的非编码区扩增，患者肌肉中可见 p62 阳性核内包涵体。重复序列组成及甲基化状态也与致病性有关。",
+      "source": "https://doi.org/10.1093/brain/awag430",
+      "jifSource": "https://academic.oup.com/brain/pages/about"
+    },
+    {
+      "doi": "10.1002/advs.79387",
+      "title": "Wearable Transcranial Focused Ultrasound Neuromodulation of the Primary Motor Cortex Promotes Motor Recovery After Ischemic Stroke",
+      "zh": "可穿戴聚焦超声刺激初级运动皮层改善缺血性卒中模型的运动恢复",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "清醒状态下的运动皮层刺激在不同卒中模型中效果是否相同？",
+      "method": "在缺血性和出血性卒中动物模型中施加靶向超声刺激，检测神经元活动和运动恢复。",
+      "finding": "刺激优先激活兴奋性神经元。重复刺激改善了缺血模型的运动表现，在出血模型中未见显著改善。",
+      "source": "https://doi.org/10.1002/advs.79387",
+      "jifSource": "https://advanced.onlinelibrary.wiley.com/journal/21983844"
+    },
+    {
+      "doi": "10.1002/advs.79308",
+      "title": "Sonogenetic-PET Maps Brain-wide and Peripheral Metabolic Responses to Genetically Defined Neural Activation",
+      "zh": "将超声遗传学与 PET 结合，描绘特定神经元激活后的全身代谢反应",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "局部神经元群被激活后，脑内外哪些区域同步改变代谢活动？",
+      "method": "结合靶向超声调控和全身 PET，记录刺激纹状体等靶点后脑网络及外周组织反应。",
+      "finding": "激活背侧纹状体神经元可募集基底节回路，同时出现可测的外周代谢变化。",
+      "source": "https://doi.org/10.1002/advs.79308",
+      "jifSource": "https://advanced.onlinelibrary.wiley.com/journal/21983844"
+    },
+    {
+      "doi": "10.1002/advs.79364",
+      "title": "circSAP Stabilizes DDX5 to Activate p53 Signaling and Promote Therapy-Induced Senescence in Prostate Cancer",
+      "zh": "环状 RNA circSAP 稳定 DDX5，推动前列腺癌细胞进入治疗诱导的衰老",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "aging"
+      ],
+      "question": "治疗后出现的细胞周期停滞与促炎分泌由什么机制协调？",
+      "method": "在三种治疗诱导衰老模型中筛选环状 RNA，并检验其与 DDX5 稳定性、p53 和分泌表型的关系。",
+      "finding": "circSAP 稳定 DDX5，促进 p53 依赖的周期停滞，并通过 β-catenin 增强衰老相关分泌反应。",
+      "source": "https://doi.org/10.1002/advs.79364",
+      "jifSource": "https://advanced.onlinelibrary.wiley.com/journal/21983844"
+    },
+    {
+      "doi": "10.1161/strokeaha.126.056886",
+      "title": "Real-World Trends in Intracerebral Hemorrhage Evacuation After the ENRICH Trial",
+      "zh": "ENRICH 试验发表后脑出血血肿清除术的临床使用变化",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "脑叶出血患者接受血肿清除术的比例是否在试验发表后改变？",
+      "method": "在真实世界队列中比较试验发表前后经倾向评分匹配的患者，按出血部位和医院类型分层。",
+      "finding": "脑叶出血清除术比例由 1.97% 增至 2.77%，增加主要见于学术医疗中心。皮层下脑出血未见相应变化。",
+      "source": "https://doi.org/10.1161/strokeaha.126.056886",
+      "jifSource": "https://www.bioxbio.com/journal/STROKE"
+    },
+    {
+      "doi": "10.1038/s41586-026-11416-4",
+      "title": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands",
+      "zh": "WAPL 如何释放黏连蛋白以及细胞配体如何调节这一过程",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "染色体上的黏连蛋白如何卸载，哪些调控因子可阻止卸载？",
+      "method": "结合结构与功能实验，分析 WAPL、黏连蛋白及染色体调控因子的相互作用。",
+      "finding": "多种保守的调控因子都可拮抗 WAPL 介导的释放，为解释染色体折叠调控提供了共同机制。",
+      "source": "https://www.nature.com/articles/s41586-026-11416-4",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11418-2",
+      "title": "Cohesion establishment by CTCF and MCM3",
+      "zh": "CTCF 与 MCM3 促进姐妹染色单体黏连的建立",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "细胞如何保护黏连蛋白，维持复制后的姐妹染色单体配对？",
+      "method": "比较 CTCF 与 MCM3 的黏连蛋白结合基序及其对卸载、黏连和基因组拓扑的影响。",
+      "finding": "两种蛋白通过共有基序抵抗 WAPL 卸载，同时在不同途径中促进黏连，有助于姐妹染色单体对齐和复制应激应答。",
+      "source": "https://www.nature.com/articles/s41586-026-11418-2",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11430-6",
+      "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
+      "zh": "骨髓增生异常综合征的骨髓生态与免疫逃逸",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "恶性细胞如何在骨髓内维持自身克隆，同时抑制邻近免疫细胞？",
+      "method": "联合空间分子测量与单细胞分析，定位人骨髓中的异常造血细胞和适应性免疫细胞。",
+      "finding": "恶性巨核细胞的 TGFβ 表达升高与局部 T 细胞杀伤受抑有关，突变细胞自身则因异常剪接而改变对该通路的响应。",
+      "source": "https://www.nature.com/articles/s41586-026-11430-6",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11413-7",
+      "title": "CAR-DC1s drive polyclonal neoantigen-specific immunity",
+      "zh": "工程化一型树突状细胞诱导针对多种肿瘤新抗原的免疫记忆",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "能否让识别肿瘤的一型树突状细胞启动更广泛的 T 细胞应答？",
+      "method": "在肿瘤模型中检验表达嵌合抗原受体的树突状细胞，追踪交叉呈递、肿瘤控制和 T 细胞克隆。",
+      "finding": "处理增强交叉呈递，扩增可再次应答的多个新抗原特异性 T 细胞克隆，并在模型中产生持久的抗肿瘤作用。",
+      "source": "https://www.nature.com/articles/s41586-026-11413-7",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11390-x",
+      "title": "A paired superficial adenohypophysis is ancestral for jawed vertebrates",
+      "zh": "有颌脊椎动物祖先具有成对的表浅腺垂体",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "今天常见的中线腺垂体是否就是祖先形态？",
+      "method": "比较早期有颌类化石和现生全头类的垂体相关解剖结构，重建其演化过程。",
+      "finding": "祖先可能具有位于表面的成对腺叶。向内部中线融合结构的转变在多个谱系中独立发生。",
+      "source": "https://www.nature.com/articles/s41586-026-11390-x",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11425-3",
+      "title": "Priapulids polarize the recurring genomic evolution of Ecdysozoa",
+      "zh": "鳃曳动物基因组揭示蜕皮动物反复出现的演化变化",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "多个蜕皮动物谱系共有的基因组特征源自一次变化还是多次独立变化？",
+      "method": "组装两种鳃曳动物的染色体级基因组，与其它蜕皮动物比较祖先基因组特征。",
+      "finding": "鳃曳动物保留了较多祖先特征，支持其它多个分支独立经历基因组加速演化与祖先特征丢失。",
+      "source": "https://www.nature.com/articles/s41586-026-11425-3",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11450-2",
+      "title": "Genome-wide association study of child health and development in Japan",
+      "zh": "日本出生队列儿童健康与发育的全基因组关联研究",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "生命早期健康、发育及环境暴露与哪些遗传位点关联？",
+      "method": "对 80,639 名儿童进行基因分型，结合妊娠至 4 岁的随访，对 1,255 项性状开展全基因组分析。",
+      "finding": "研究识别出数千个常见变异关联位点，为区分遗传、早期环境及二者相关性提供了出生队列资源。",
+      "source": "https://www.nature.com/articles/s41586-026-11450-2",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11422-6",
+      "title": "A selective antimycobacterial agent targeting a unique site on the ribosome",
+      "zh": "一种在核糖体独特位置起作用的选择性抗分枝杆菌分子",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "天然产物 saskemycin 为什么能选择性抑制分枝杆菌？",
+      "method": "联合微生物学、生化测量和结构分析，研究其抗菌活性与核糖体结合方式。",
+      "finding": "该分子作用于核糖体小亚基，干扰转移 RNA 在解码中心的稳定结合，从而抑制蛋白质翻译。",
+      "source": "https://www.nature.com/articles/s41586-026-11422-6",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11443-1",
+      "title": "O-Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition",
+      "zh": "O-乙酰基 ADP 核糖通过抑制 ACADM 降低脂肪酸氧化",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "去乙酰化产生的代谢物能否直接调节线粒体脂肪酸利用？",
+      "method": "用蛋白质组热稳定性筛选寻找结合蛋白，在细胞和小鼠中检验中链脂肪酸氧化。",
+      "finding": "该代谢物干扰 ACADM 与电子转移黄素蛋白结合。缺失代谢物调控因子 MACROD1 会使其积累，并影响中链脂肪酸氧化。",
+      "source": "https://www.nature.com/articles/s41586-026-11443-1",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11405-7",
+      "title": "Autoantibody-bound extracellular MDA5 filaments on LINE RNA drive autoimmunity",
+      "zh": "自身抗体结合的细胞外 MDA5 丝状复合物驱动自身免疫",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "针对胞内蛋白 MDA5 的自身抗体如何触发炎症？",
+      "method": "用患者来源的四种单克隆抗体重建复合物，结合冷冻电镜和免疫功能测量。",
+      "finding": "抗体以两种模式识别丝状 MDA5。丝状复合物可激活多条先天免疫通路，反应强度取决于结合方式与组分比例。",
+      "source": "https://www.nature.com/articles/s41586-026-11405-7",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11398-3",
+      "title": "Computational design of a zero-radius proximity labelling enzyme",
+      "zh": "计算设计可直接标记接触蛋白的邻近标记酶",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "能否将蛋白邻近标记的空间范围缩小到直接接触？",
+      "method": "结合序列与结构模型设计 FlexID，并在活细胞内验证细胞器蛋白标记、靶点鉴定和互作检测。",
+      "finding": "该酶可用多种小分子探针直接标记接触的内源蛋白，提高了识别局部蛋白相互作用的空间特异性。",
+      "source": "https://www.nature.com/articles/s41586-026-11398-3",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11424-4",
+      "title": "Architecture and assembly mechanisms of PSI–PSII megacomplexes",
+      "zh": "光系统 I 与 II 超级复合物的结构和组装方式",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "不同光合生物如何把两套光系统连接起来并在其间传递能量？",
+      "method": "用冷冻电镜解析多类光合生物的光系统超级复合物，并比较接触界面。",
+      "finding": "观察到直接连接和由天线复合物桥接的两种方式，由此提出了不同组织结构下可能的能量传递路径。",
+      "source": "https://www.nature.com/articles/s41586-026-11424-4",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11440-4",
+      "title": "Conformational ensemble prediction for multidomain proteins and complexes",
+      "zh": "预测多结构域蛋白及复合物的构象集合",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "如何同时预测折叠结构域与无序区的多种构象？",
+      "method": "构建采用混合专家网络与流匹配的生成模型 IDPFold2，并将预测集合与多尺度实验观察比较。",
+      "finding": "模型可同时描述折叠区、无序区和多域蛋白的构象差异，在测试中更好地捕捉关键功能状态。",
+      "source": "https://www.nature.com/articles/s41586-026-11440-4",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80341-x",
+      "title": "Stimulus-driven thermodynamic shifts and geometric reorganization in mouse primary visual cortex",
+      "zh": "视觉刺激重组小鼠初级视皮层的群体活动",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "视觉输入怎样改变大量神经元共同表征刺激的方式？",
+      "method": "用钙成像记录清醒小鼠观看形状与运动刺激时数千个神经元的活动，并比较群体耦合、最大熵模型及活动空间的几何结构。",
+      "finding": "刺激出现时，活动集中到与刺激特征对齐的低维空间，线性解码效果提高。模型提示这种变化与神经元群体耦合的重组有关。",
+      "source": "https://www.nature.com/articles/s41467-026-80341-x",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1126/sciadv.aef8321",
+      "title": "A conserved locus coeruleus fMRI signature of brain-state transitions across sleep, anesthesia, and wakefulness",
+      "zh": "跨越睡眠、麻醉与清醒状态的蓝斑活动具有保守的功能 MRI 特征",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "neuro"
+      ],
+      "question": "不同物种转换觉醒状态时，是否会出现与蓝斑活动相联系的共同脑信号？",
+      "method": "从小鼠蓝斑刺激和自发活动中提取时空特征，再与啮齿动物和人类睡眠、清醒时的功能 MRI 比较。",
+      "finding": "多个物种和状态都出现了相近的瞬时活动模式。该模式的强弱还与人类静息态功能连接估值共同变化，提示解读连接差异时需要考虑觉醒状态。",
+      "source": "https://www.science.org/doi/10.1126/sciadv.aef8321",
+      "jifSource": "https://www.iit.comillas.edu/publicacion/info_revista/en/851/science-advances"
+    }
+  ],
+  "updatedAt": "2026-12-17T00:00:50Z"
+}
