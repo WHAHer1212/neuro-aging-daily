@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-18",
+  "status": "partial",
+  "coverageNote": "本期已核实 12 月 17 日首次在线发表的原创研究 20 篇，其中神经生物学 11 篇、衰老 1 篇、其它主刊生物学 8 篇。其它栏本次收录来自 Science。已按电子发表日期检索 PubMed、Crossref，并核查期刊页面。部分期刊的日期查询受到限流，数据库索引也可能延迟；当前篇数仅统计已核实论文。",
+  "articles": [
+    {
+      "doi": "10.1038/s41467-026-80558-w",
+      "title": "Genetically encoded postsynaptic protein synthesis inhibitor demonstrates the essential role of local translation in synaptic plasticity and memory",
+      "zh": "突触后局部蛋白质合成参与记忆的形成与维持",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "neuro"
+      ],
+      "question": "树突棘内合成的蛋白质，对新记忆和已形成的记忆分别有什么作用？",
+      "method": "研究者在培养的海马神经元和小鼠齿状回中选择性抑制突触后翻译，并结合蛋白质组学、突触可塑性和行为测试。",
+      "finding": "局部抑制足以阻断突触可塑性，既妨碍新记忆形成，也干扰已形成记忆的维持。",
+      "source": "https://www.nature.com/articles/s41467-026-80558-w",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79857-z",
+      "title": "Self-organized neural integrators in noisy spiking networks",
+      "zh": "带噪声的脉冲神经网络可自组织形成神经积分器",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "neuro"
+      ],
+      "question": "大脑怎样把短暂输入变成持续活动，又能容忍神经元放电中的噪声？",
+      "method": "研究者结合平均场理论与网络模拟，检验受奖赏调节的局部学习规则，再与触觉决策实验中的皮层活动比较。",
+      "finding": "随机连接网络可以学会近似积分，噪声在模型中有助于线性积分。模型复现了学习过程中皮层放电逐渐增强并调整时程的现象。",
+      "source": "https://www.nature.com/articles/s41467-026-79857-z",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s43587-026-01285-x",
+      "title": "Multi-organ aging signatures induced by long-term high-fat diet in male mice",
+      "zh": "长期高脂饮食在雄性小鼠中引起多器官衰老样改变",
+      "journal": "Nature Aging",
+      "jif": 25,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "aging"
+      ],
+      "question": "高脂饮食与正常衰老会在不同器官中留下哪些共同变化？",
+      "method": "结合雄性小鼠的行为、组织病理、14 种组织的转录组及单细胞或单核图谱，并在细胞中检验候选通路。",
+      "finding": "多个器官同时出现炎症增强和线粒体功能异常。IgG 可诱发部分细胞的衰老样表型，LARS2 则与另一条线粒体功能障碍通路有关。",
+      "source": "https://www.nature.com/articles/s43587-026-01285-x",
+      "jifSource": "https://www.nature.com/nataging/journal-impact"
+    },
+    {
+      "doi": "10.1126/science.aef6278",
+      "title": "Polyamine dysregulation causes resistance to sodium channel-targeting antiseizure medications",
+      "zh": "多胺代谢失调可导致靶向钠通道的抗癫痫药物失效",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "neuro"
+      ],
+      "question": "为什么药物仍能接触钠通道，部分癫痫模型却失去药物敏感性？",
+      "method": "研究者分析多胺代谢物、药物与电压门控钠通道的相互作用，并在人源和小鼠模型中恢复精胺合酶的表达。",
+      "finding": "精胺合酶减少使 N1-乙酰亚精胺积累，干扰药物与通道结合。恢复精胺合酶表达后，两类模型都重新表现出药物敏感性。",
+      "source": "https://doi.org/10.1126/science.aef6278",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aeb4238",
+      "title": "Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis",
+      "zh": "突变型 IDH 通过沉默 GSX2 改变神经祖细胞命运并促进胶质瘤发生",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "neuro"
+      ],
+      "question": "IDH 突变在肿瘤形成前怎样改变神经发育轨迹？",
+      "method": "在小鼠中用时间序列单细胞基因组学追踪神经祖细胞，并检验去除或恢复 Gsx2 后的细胞命运与肿瘤形成。",
+      "finding": "突变型 Idh 使 Gsx2 启动子过度甲基化。更多祖细胞转向少突胶质前体细胞命运，生成的中间神经元减少。恢复 Gsx2 可抑制该模型中的胶质瘤发生。",
+      "source": "https://doi.org/10.1126/science.aeb4238",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1038/s41467-026-80406-x",
+      "title": "Targeting of diazepam binding inhibitor reduces seizure in epilepsy and increases survival in glioma",
+      "zh": "抑制地西泮结合抑制因子可减轻癫痫发作并延长胶质瘤模型小鼠生存期",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "neuro"
+      ],
+      "question": "耐药性癫痫和高级别胶质瘤是否存在可共同干预的靶点？",
+      "method": "比较 11 名耐药性癫痫患者病灶内外的配对脑组织，再在癫痫和原位胶质瘤小鼠模型中抑制 DBI。",
+      "finding": "癫痫灶富集表达 DBI 的小胶质细胞。抑制 DBI 后，癫痫模型的自发发作减少，胶质瘤模型的中位生存期延长。",
+      "source": "https://www.nature.com/articles/s41467-026-80406-x",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41593-026-02494-8",
+      "title": "Characterizing brain network topography in children with precision neuroimaging",
+      "zh": "通过精细神经影像描绘儿童个体的脑网络空间分布",
+      "journal": "Nature Neuroscience",
+      "jif": 20.3,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "neuro"
+      ],
+      "question": "怎样可靠地测量单个儿童的功能脑网络，并区分共同特征与个体差异？",
+      "method": "对 12 名 8 至 12 岁儿童每人进行 3 至 12 次功能磁共振扫描，比较个体内重复测量和不同个体之间的网络分布。",
+      "finding": "约 45 分钟的静息态数据即可使个体内连接估计的可靠性达到 0.9。儿童既有稳定的个人网络特征，也共享核心网络布局。",
+      "source": "https://www.nature.com/articles/s41593-026-02494-8",
+      "jifSource": "https://www.nature.com/neuro/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80509-5",
+      "title": "Accurate tiling of spatial single-cell data with Tessera",
+      "zh": "空间单细胞算法 Tessera 可辨别小鼠脑内的解剖边界",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否用空间单细胞数据识别相邻脑区，同时保留清晰的组织边界？",
+      "method": "Tessera 结合保留边缘的平滑、拓扑数据分析与空间聚类，在健康小鼠脑、人淋巴结及肿瘤等样本中进行比较。",
+      "finding": "算法在小鼠脑中识别出已知解剖结构，在其他样本中也能区分肿瘤与间质，并可处理百万细胞规模的数据。",
+      "source": "https://www.nature.com/articles/s41467-026-80509-5",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79938-z",
+      "title": "SorCS2 controls Wnt signaling homeostasis during neurodevelopment by regulating Ror2 activity and trafficking",
+      "zh": "SorCS2 通过调控 Ror2 活性和转运维持神经发育中的 Wnt 信号稳态",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "neuro"
+      ],
+      "question": "发育中的神经祖细胞怎样限制 Wnt 信号的强度？",
+      "method": "结合蛋白质组学、细胞生物学与脊椎动物胚胎模型，追踪 Ror2 的转运，并检测小鼠多巴胺能祖细胞的信号响应。",
+      "finding": "SorCS2 调控 Ror2 内吞和溶酶体降解。缺失 SorCS2 可提高 Ror2 磷酸化和祖细胞对 Wnt 的响应，扰乱正常脑发育。",
+      "source": "https://www.nature.com/articles/s41467-026-79938-z",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1002/adma.76171",
+      "title": "PKM2-Targeted Glycopeptide Nanoassemblies Disrupt the Metabolism-Transcription Crosstalk to Restore Oxidative Phosphorylation and Overcome Chemoresistance in Glioblastoma",
+      "zh": "靶向 PKM2 的糖肽纳米组装体可改善胶质母细胞瘤模型的耐药性",
+      "journal": "Advanced Materials",
+      "jif": 29.1,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "neuro"
+      ],
+      "question": "同时改变 PKM2 的代谢与转录调控作用，能否恢复胶质母细胞瘤对替莫唑胺的敏感性？",
+      "method": "研究者在细胞、原位胶质母细胞瘤和患者来源移植瘤模型中，检验糖肽载体 G21 的递送、代谢效应及与替莫唑胺联用的效果。",
+      "finding": "G21 促进氧化代谢，影响 DNA 损伤识别与修复。载药后，耐药移植瘤缩小，原位模型中的生存结局改善。",
+      "source": "https://doi.org/10.1002/adma.76171",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/15214095"
+    },
+    {
+      "doi": "10.1021/acs.est.6c11667",
+      "title": "Particle Size-Dependent Metabolite Coronas Mitigate Nanoplastic Transport across the Blood-Brain Barrier Model via Blocked Cell Recognition",
+      "zh": "粒径依赖的代谢物包裹层可减少纳米塑料穿越血脑屏障",
+      "journal": "Environmental Science & Technology",
+      "jif": 12.2,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "neuro"
+      ],
+      "question": "血液中的蛋白质和小分子附着于纳米塑料后，会怎样改变其进入大脑的能力？",
+      "method": "在体外血脑屏障和动物模型中比较两种尺寸的聚氯乙烯纳米颗粒，结合多组学分析细胞识别途径。",
+      "finding": "载脂蛋白 B 促进颗粒被识别，而小颗粒表面的腺嘌呤和苯丙氨酸减弱与 LDLR 的相互作用，使跨屏障转运减少约 43%。",
+      "source": "https://doi.org/10.1021/acs.est.6c11667",
+      "jifSource": "https://pubs.acs.org/journal/esthag"
+    },
+    {
+      "doi": "10.1212/wnl.0000000000218894",
+      "title": "Endovascular Thrombectomy vs Medical Management for Acute Vertebrobasilar Tandem Artery Lesions",
+      "zh": "急性椎基底动脉串联病变的血管内取栓与药物治疗比较",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "neuro"
+      ],
+      "question": "对于这类后循环卒中，取栓与单纯药物治疗的 90 天功能结局有何差异？",
+      "method": "在观察性研究中比较两种治疗，并用倾向评分匹配减少基线差异。",
+      "finding": "取栓与较好的 90 天功能结局相关。较轻患者中未能证实获益，治疗选择的偏倚也限制了因果推断。",
+      "source": "https://doi.org/10.1212/wnl.0000000000218894",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288"
+    },
+    {
+      "doi": "10.1126/science.aef0738",
+      "title": "mRNAs undergo 5' nucleotide additions in response to UTP fluctuations",
+      "zh": "UTP 水平波动可使 mRNA 的 5′ 端增加核苷酸",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "other"
+      ],
+      "question": "细胞内核苷酸供应能否改变转录起始时生成的 RNA 序列？",
+      "method": "研究者分析转录起始位点、短新生转录本与 DNA 模板重新配对的过程，以及 UTP 变化后的 RNA 产物。",
+      "finding": "高 UTP 有利于短转录本重新起始，使某些 mRNA 的 5′ 端增加 U 或 A。这种受调控的变化涉及数千个基因。",
+      "source": "https://doi.org/10.1126/science.aef0738",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aee0783",
+      "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
+      "zh": "细胞外基质通过 YAP/TEAD 限制前列腺癌的细胞谱系转换",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "other"
+      ],
+      "question": "什么信号阻止前列腺腺癌细胞转向神经内分泌表型？",
+      "method": "在肿瘤模型中改变整合素与 YAP/TEAD 信号，并追踪谱系标志、转录因子和增强子的变化。",
+      "finding": "失去整合素信号可解除对 ASCL1 的抑制，促进谱系转换。恢复 YAP/TEAD 在模型中可以阻止或逆转这一变化。",
+      "source": "https://doi.org/10.1126/science.aee0783",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aeb4028",
+      "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
+      "zh": "蜘蛛多次独立演化出社会性，均伴随突变率下降",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "other"
+      ],
+      "question": "不同蜘蛛谱系独立演化出社会性时，生殖系突变率是否朝同一方向改变？",
+      "method": "比较同一属中三次独立社会性转变前后的新生突变率，并分析不同类别的突变和 DNA 修复通路表达。",
+      "finding": "每次转变均伴随生殖系新生突变率降低约一半，未观察到 DNA 修复通路表达相应上升。",
+      "source": "https://doi.org/10.1126/science.aeb4028",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aee6948",
+      "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
+      "zh": "酪氨酸卤化可将 α-防御素转化为免疫调节分子",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "other"
+      ],
+      "question": "中性粒细胞的氧化反应是否会改变其防御肽的功能？",
+      "method": "检测人和大鼠中性粒细胞中的肽修饰，比较修饰前后的结构与免疫调节活性。",
+      "finding": "髓过氧化物酶产生的氧化物可选择性修饰 α-防御素的酪氨酸，增强其疏水性和免疫调节作用。",
+      "source": "https://doi.org/10.1126/science.aee6948",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.adz3871",
+      "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
+      "zh": "利用烃类产甲烷可使地下甲烷保留较重的碳同位素特征",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "other"
+      ],
+      "question": "为什么某些由微生物产生的地下甲烷会富集碳-13？",
+      "method": "研究者测量以石油烃为底物的产甲烷古菌所产生甲烷的碳同位素组成，并分析碳源贡献。",
+      "finding": "多数甲烷保留了石油的碳同位素特征，为地下微生物甲烷的异常同位素组成提供了解释。",
+      "source": "https://doi.org/10.1126/science.adz3871",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aej0732",
+      "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+      "zh": "RNA 引导的 III-E 型 CRISPR 防御通过形成膜孔限制噬菌体",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "other"
+      ],
+      "question": "细菌如何把对噬菌体 RNA 的识别转化为对感染的防御？",
+      "method": "结合结构生物学、生化分析与细胞观察，比较识别发生前后相关蛋白的状态。",
+      "finding": "识别可触发膜孔形成，使受感染细胞死亡，并减少噬菌体传播。",
+      "source": "https://doi.org/10.1126/science.aej0732",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aeg9511",
+      "title": "A stalled 100,000-year-old human expansion wave out of Africa",
+      "zh": "一次约十万年前走出非洲的人群扩张为何中止",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "other"
+      ],
+      "question": "阿拉伯半岛南部的石器记录能否帮助追踪一次早期人群迁移？",
+      "method": "研究者对阿曼南部遗址开展释光测年，并比较石器技术的地理分布及其随时间的变化。",
+      "finding": "特定石器传统随干旱化消失，随后出现不同的工具体系。作者据此提出，此次早期扩张可能受气候变化限制。",
+      "source": "https://doi.org/10.1126/science.aeg9511",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aec8672",
+      "title": "Eating battery noodles for in-body power",
+      "zh": "可吞服的柔性电池为体内植入设备供电",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-17",
+      "groups": [
+        "other"
+      ],
+      "question": "能否经消化道反复为植入设备补充电能，减少更换电池所需的手术？",
+      "method": "研究者测试条状可吞服电池与目标设备的连接、供能及耗尽后的脱离，并在多种胃肠道应用情境中评估性能。",
+      "finding": "单条电池每天可提供超过 11 毫瓦时的电能，在所测试的胃肠环境中可维持供电，并在耗尽后脱离和降解。",
+      "source": "https://doi.org/10.1126/science.aec8672",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    }
+  ],
+  "updatedAt": "2026-12-18T00:07:48Z"
+}
