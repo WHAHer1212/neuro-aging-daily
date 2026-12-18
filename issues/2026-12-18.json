@@ -1,8 +1,26 @@
 {
   "date": "2026-12-18",
   "status": "partial",
-  "coverageNote": "本期已核实 12 月 17 日首次在线发表的原创研究 20 篇，其中神经生物学 11 篇、衰老 1 篇、其它主刊生物学 8 篇。其它栏本次收录来自 Science。已按电子发表日期检索 PubMed、Crossref，并核查期刊页面。部分期刊的日期查询受到限流，数据库索引也可能延迟；当前篇数仅统计已核实论文。",
+  "coverageNote": "09:00 复核补录 1 篇：Nature Methods 的 muSim 研究用深度强化学习模拟运动皮层控制，并与动物实测神经活动比较。本期已核实 12 月 17 日首次在线发表的原创研究共 21 篇：神经生物学 12 篇、衰老 1 篇、其它主刊生物学 8 篇（均来自 Science）。部分期刊日期检索仍受限，覆盖尚不完整。",
   "articles": [
+    {
+      "doi": "10.1038/s41592-026-03395-1",
+      "title": "muSim: a goal-driven framework for elucidating the neural control of movement through musculoskeletal modeling",
+      "zh": "muSim：用肌肉骨骼模型研究运动皮层如何控制动作",
+      "journal": "Nature Methods",
+      "year": 2025,
+      "jif": 28.2,
+      "date": "2026-12-17",
+      "groups": [
+        "neuro"
+      ],
+      "question": "运动皮层怎样利用来自身体的感觉反馈，灵活控制不同动作？",
+      "method": "研究者让循环神经网络驱动肌肉骨骼模型并接收感觉反馈，用深度强化学习训练网络，再将其活动与恒河猴和小鼠执行运动任务时记录的神经活动对照。",
+      "finding": "模型能预测动物执行循环运动和伸取动作时的运动皮层活动，也能推广到训练范围以外的条件。",
+      "source": "https://www.nature.com/articles/s41592-026-03395-1",
+      "jifSource": "https://www.nature.com/nmeth/journal-impact",
+      "backfill": true
+    },
     {
       "doi": "10.1038/s41467-026-80558-w",
       "title": "Genetically encoded postsynaptic protein synthesis inhibitor demonstrates the essential role of local translation in synaptic plasticity and memory",
@@ -344,5 +362,5 @@
       "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
     }
   ],
-  "updatedAt": "2026-12-18T00:07:48Z"
+  "updatedAt": "2026-12-18T01:03:03Z"
 }
