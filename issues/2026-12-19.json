@@ -1,8 +1,26 @@
 {
   "date": "2026-12-19",
   "status": "partial",
-  "coverageNote": "12 月 18 日首发研究已核实 17 篇，其中神经生物学 14 篇、衰老 3 篇。神经栏含 Cell 的谷氨酸成像研究。其它主刊生物学暂未核实到合格条目；部分期刊的日期索引不全或查询受限，仍可能补录。另补录 12 月 14 日首发的 Neuron 类器官研究，已归入 12 月 15 日刊，不计入上述篇数。",
+  "coverageNote": "九点复核补录 6 篇神经生物学原创研究，涉及 Aβ 相关睡眠障碍、LRRK2–APP 通路、术后认知障碍、胶质母细胞瘤及视网膜神经血管损伤。本期已核实 12 月 18 日首发研究 23 篇，其中神经生物学 20 篇、衰老 3 篇。其它主刊生物学尚无已核实条目。部分期刊日期查询仍受限，覆盖尚不完整。另有 1 篇 12 月 14 日首发的 Neuron 论文，已按原日期归档并单列补录。",
   "articles": [
+    {
+      "doi": "10.1186/s12951-026-05406-x",
+      "title": "Mitochondria-targeted NAD⁺ nanotherapy ameliorates amyloid-β–associated sleep disturbance",
+      "zh": "向线粒体递送 NAD⁺ 前体改善 Aβ 模型小鼠的睡眠障碍",
+      "journal": "Journal of Nanobiotechnology",
+      "year": 2025,
+      "jif": 15,
+      "jifSource": "https://link.springer.com/journal/12951",
+      "date": "2026-12-18",
+      "source": "https://link.springer.com/article/10.1186/s12951-026-05406-x",
+      "groups": [
+        "neuro"
+      ],
+      "question": "补充线粒体 NAD⁺ 前体能否同时改善 Aβ 相关的睡眠紊乱和海马功能？",
+      "method": "研究者将烟酰胺核糖装入靶向线粒体的纳米颗粒，在海马 Aβ₁₋₄₂ 小鼠模型中测量睡眠分期、认知行为和突触指标，并用单细胞转录组和代谢组分析相关变化。",
+      "finding": "干预后，小鼠睡眠结构、突触完整性和认知表现改善，氧化应激和神经炎症减轻。代谢数据提示脑能量稳态部分恢复。",
+      "backfill": true
+    },
     {
       "doi": "10.1126/sciadv.aeh9050",
       "title": "D-LSNAR: A deep learning framework for automated whole-brain single-neuron reconstruction and multiscale morphological analysis",
@@ -293,6 +311,96 @@
       "jifSource": "https://www.bioxbio.com/journal/STROKE"
     },
     {
+      "doi": "10.1186/s40035-026-00605-w",
+      "title": "Mitoxantrone hydrochloride modulates the LRRK2-APP axis and alleviates neurodegeneration in Parkinson’s disease",
+      "zh": "盐酸米托蒽醌调节 LRRK2–APP 通路，在帕金森病模型中减轻神经退行性改变",
+      "journal": "Translational Neurodegeneration",
+      "year": 2025,
+      "jif": 19.1,
+      "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=22873",
+      "date": "2026-12-18",
+      "source": "https://link.springer.com/article/10.1186/s40035-026-00605-w",
+      "groups": [
+        "neuro"
+      ],
+      "question": "米托蒽醌能否改变 LRRK2 与淀粉样前体蛋白 APP 的表达，并保护多巴胺能神经元？",
+      "method": "研究者在细胞、患者来源的多巴胺能神经元和无细胞激酶实验中检验药物作用，并在小鼠帕金森病损伤模型中评估神经元存留。",
+      "finding": "米托蒽醌降低细胞中 LRRK2 和 APP 的表达，抑制 LRRK2 对 Rab10 的磷酸化。小鼠损伤侧黑质保留了更多酪氨酸羟化酶阳性神经元。",
+      "backfill": true
+    },
+    {
+      "doi": "10.1186/s12951-026-05402-1",
+      "title": "Intranasal enzyme-responsive zwitterionic insulin nanogels remodel the hippocampal microenvironment in a mouse model of anesthesia- and surgery-induced neurocognitive dysfunction",
+      "zh": "鼻内胰岛素纳米凝胶改善麻醉和手术后小鼠的海马功能",
+      "journal": "Journal of Nanobiotechnology",
+      "year": 2025,
+      "jif": 15,
+      "jifSource": "https://link.springer.com/journal/12951",
+      "date": "2026-12-18",
+      "source": "https://link.springer.com/article/10.1186/s12951-026-05402-1",
+      "groups": [
+        "neuro"
+      ],
+      "question": "局部释放胰岛素能否减轻麻醉和手术引起的海马炎症及认知功能障碍？",
+      "method": "研究者设计可响应基质金属蛋白酶的载胰岛素凝胶，在小鼠中经鼻给药，检测脑内滞留、海马信号、突触可塑性及认知表现。",
+      "finding": "凝胶延长胰岛素在脑内的滞留时间，减轻小胶质细胞炎症并改善突触可塑性和认知表现；实验期间全身血糖稳态保持稳定。",
+      "backfill": true
+    },
+    {
+      "doi": "10.1186/s12974-026-04174-7",
+      "title": "Tumor-derived LOXL1 promotes glioblastoma progression and integrin α5β1-dependent microglia migration",
+      "zh": "胶质母细胞瘤分泌的 LOXL1 促进肿瘤侵袭及小胶质细胞迁移",
+      "journal": "Journal of Neuroinflammation",
+      "year": 2025,
+      "jif": 11.5,
+      "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=14647",
+      "date": "2026-12-18",
+      "source": "https://link.springer.com/article/10.1186/s12974-026-04174-7",
+      "groups": [
+        "neuro"
+      ],
+      "question": "胶质瘤细胞分泌的 LOXL1 如何同时影响肿瘤细胞和周围的小胶质细胞？",
+      "method": "研究者整合患者标本、队列和单细胞数据，在细胞模型中改变 LOXL1 表达或活性，再以原位移植小鼠检验肿瘤负荷。",
+      "finding": "LOXL1 在间质型胶质母细胞瘤中富集，可部分通过 STAT3 促进侵袭，并通过整合素 α5β1 增强小胶质细胞迁移。降低 LOXL1 表达后，小鼠肿瘤负荷下降。",
+      "backfill": true
+    },
+    {
+      "doi": "10.1038/s41419-026-09443-0",
+      "title": "PTTG1 promotes glioblastoma stemness and macrophage-mediated immune remodeling",
+      "zh": "PTTG1 促进胶质母细胞瘤干性并影响肿瘤细胞与巨噬细胞的相互作用",
+      "journal": "Cell Death & Disease",
+      "year": 2025,
+      "jif": 12.1,
+      "jifSource": "https://www.nature.com/cddis/journal-information",
+      "date": "2026-12-18",
+      "source": "https://www.nature.com/articles/s41419-026-09443-0",
+      "groups": [
+        "neuro"
+      ],
+      "question": "维持胶质瘤干细胞样特性的基因是否也影响肿瘤免疫环境？",
+      "method": "结合单细胞转录组、患者组织、细胞功能实验和原位异种移植模型，研究者检验了 PTTG1 与肿瘤干性、侵袭和巨噬细胞反应的关系。",
+      "finding": "高干性肿瘤细胞富集 PTTG1。功能实验显示，PTTG1 促进增殖、侵袭和干细胞样特性，并增强与巨噬细胞样细胞的相互作用。",
+      "backfill": true
+    },
+    {
+      "doi": "10.1186/s12951-026-05401-2",
+      "title": "A manganese-tannic acid nanozyme suppresses müller cell pyroptosis by activating the Nrf2/HO-1 signaling axis and ameliorates early neurovascular injury in diabetic retinopathy",
+      "zh": "锰–单宁酸纳米酶减轻 Müller 胶质细胞焦亡和糖尿病视网膜早期神经血管损伤",
+      "journal": "Journal of Nanobiotechnology",
+      "year": 2025,
+      "jif": 15,
+      "jifSource": "https://link.springer.com/journal/12951",
+      "date": "2026-12-18",
+      "source": "https://link.springer.com/article/10.1186/s12951-026-05401-2",
+      "groups": [
+        "neuro"
+      ],
+      "question": "减轻视网膜胶质细胞的氧化应激，能否保护糖尿病模型中的神经血管单元？",
+      "method": "研究者在高糖处理的 Müller 胶质细胞和动物模型中检测活性氧、Nrf2 核转位、细胞焦亡标志及视网膜血管通透性。",
+      "finding": "纳米酶增强 Nrf2/HO-1 抗氧化信号，减弱 NLRP3 炎症小体活化。动物模型中的视网膜血管渗漏和胶质细胞焦亡表型均减轻。",
+      "backfill": true
+    },
+    {
       "doi": "10.1016/j.neuron.2026.11.012",
       "title": "Human MGE organoids generate parvalbumin fast-spiking cortical interneurons and reveal SLC6A1-associated migration deficits",
       "zh": "人内侧神经节隆起类器官生成快放电中间神经元，并揭示 SLC6A1 相关迁移缺陷",
@@ -311,5 +419,5 @@
       "backfill": true
     }
   ],
-  "updatedAt": "2026-12-19T00:01:27Z"
+  "updatedAt": "2026-12-19T01:02:15Z"
 }
