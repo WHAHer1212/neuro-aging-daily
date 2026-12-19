@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "status": "partial",
-  "coverageNote": "09:00 复核补录 4 篇神经生物学研究，涉及卒中后运动皮层刺激、脊髓硬膜动静脉瘘、轻链淀粉样变性周围神经病和脑震荡恢复。本期已核实 20 篇；神经生物学 18 篇，衰老 3 篇，肠道微生物代谢物与脑老化研究在两栏均收录。三本主刊暂未核实到当日首发的其它生物学原创研究。部分期刊索引和候选原文未能完整核查。",
+  "coverageNote": "09:00 复核补录 4 篇神经生物学研究，涉及卒中后运动皮层刺激、脊髓硬膜动静脉瘘、轻链淀粉样变性周围神经病和脑震荡恢复。此前已核实 20 篇；神经生物学 18 篇，衰老 3 篇，肠道微生物代谢物与脑老化研究在两栏均收录。三本主刊暂未核实到当日首发的其它生物学原创研究。部分期刊索引和候选原文未能完整核查。 12 月 19 日补录 SLC6A1 相关中间神经元迁移研究 1 篇。本期累计核实 21 篇，神经生物学 19 篇、衰老 3 篇，其中 1 篇跨栏。",
   "articles": [
     {
       "doi": "10.1038/s41564-026-02532-y",
@@ -347,7 +347,25 @@
       "source": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857973",
       "jifSource": "https://jamanetwork.com/journals/jamanetworkopen/pages/for-authors",
       "supplemental": true
+    },
+    {
+      "doi": "10.1016/j.neuron.2026.11.012",
+      "title": "Human MGE organoids generate parvalbumin fast-spiking cortical interneurons and reveal SLC6A1-associated migration deficits",
+      "zh": "人内侧神经节隆起类器官生成快放电中间神经元，并揭示 SLC6A1 相关迁移缺陷",
+      "journal": "Neuron",
+      "jif": 16.9,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "与遗传性癫痫有关的 SLC6A1 变异是否会影响抑制性中间神经元进入发育中的皮层？",
+      "method": "研究者培养人内侧神经节隆起类器官，评估小清蛋白阳性中间神经元的快放电特征，并在含皮层组织的类器官模型中观察细胞迁移。",
+      "finding": "类器官产生了具有快放电特征的中间神经元。携带疾病相关变异的模型中，发育中的中间神经元迁入皮层组织受到影响。",
+      "source": "https://doi.org/10.1016/j.neuron.2026.11.012",
+      "jifSource": "https://www.bioxbio.com/journal/NEURON",
+      "backfill": true
     }
   ],
-  "updatedAt": "2026-12-15T01:03:05Z"
+  "updatedAt": "2026-12-19T00:01:27Z"
 }

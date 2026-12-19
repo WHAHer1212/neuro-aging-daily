@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-19",
+  "status": "partial",
+  "coverageNote": "12 月 18 日首发研究已核实 17 篇，其中神经生物学 14 篇、衰老 3 篇。神经栏含 Cell 的谷氨酸成像研究。其它主刊生物学暂未核实到合格条目；部分期刊的日期索引不全或查询受限，仍可能补录。另补录 12 月 14 日首发的 Neuron 类器官研究，已归入 12 月 15 日刊，不计入上述篇数。",
+  "articles": [
+    {
+      "doi": "10.1126/sciadv.aeh9050",
+      "title": "D-LSNAR: A deep learning framework for automated whole-brain single-neuron reconstruction and multiscale morphological analysis",
+      "zh": "D-LSNAR：用深度学习在全脑图像中自动重建单个神经元",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "怎样从大体积脑成像数据中追踪同一个神经元的长程突起？",
+      "method": "研究者用深度学习重建小鼠全脑荧光图像中的神经元形态，与专家手工描绘的骨架比较，并绘制长程投射图。",
+      "finding": "骨架匹配精度为 0.85，平均每小时重建 14.21 毫米。重建结果显示了不同脑区神经元形态与投射范围的差异。",
+      "source": "https://doi.org/10.1126/sciadv.aeh9050",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1038/s41467-026-81144-w",
+      "title": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures",
+      "zh": "可解释机器学习从空间组学图像中识别脑细胞的核内结构",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "仅凭细胞核中的蛋白质和染色质分布，能否辨认脑细胞类型？",
+      "method": "在雄性小鼠脑组织中联合成像最多 46 种蛋白质和 79 种 RNA，以约 37 万个细胞的数据训练分类模型，并定量验证模型采用的特征。",
+      "finding": "核内特征足以区分多种脑细胞，并定位其组织分布。模型还找到了能独立验证的细胞类型特异性核内结构。",
+      "source": "https://www.nature.com/articles/s41467-026-81144-w",
+      "jifSource": "https://www.nature.com/ncomms/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh5044",
+      "title": "Insulin-like peptide secretion is mediated by peroxisome-Golgi interplay",
+      "zh": "过氧化物酶体与高尔基体共同调控果蝇脑内胰岛素样肽分泌",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "过氧化物酶体如何影响神经分泌细胞释放肽类信号？",
+      "method": "研究者在果蝇脑内产胰岛素细胞中比较膜组装与基质蛋白导入异常的影响，并分析细胞器接触、囊泡脂质和肽分泌。",
+      "finding": "缺失 Pex19 会降低胰岛素样肽 2 的分泌。膜组装因子对分泌十分重要，结果提示 Pex19 可能通过改变高尔基体膜成分参与囊泡成熟。",
+      "source": "https://doi.org/10.1126/sciadv.aeh5044",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1038/s41514-026-00592-2",
+      "title": "Frailty-related plasma proteomic signatures capture multisystem biological dysregulation and predict long-term mortality",
+      "zh": "血浆蛋白质特征反映衰弱相关的多系统变化，并预测长期死亡风险",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "aging"
+      ],
+      "question": "在临床衰弱评分之外，血浆蛋白能否提供更多预后信息？",
+      "method": "使用英国生物样本库逾 5.2 万人的数据，在英格兰样本中分别建立身体衰弱和衰弱指数的蛋白评分，再在苏格兰和威尔士样本中验证。",
+      "finding": "两种评分分别包含 289 和 374 种蛋白。在验证队列中，评分每升高一个单位，全因死亡风险比分别为 3.62 和 2.72；加入评分改善了风险区分能力。",
+      "source": "https://www.nature.com/articles/s41514-026-00592-2",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-81304-y",
+      "title": "Mitochondrial protein synthesis aberrations drive metabolic rewiring and stress signalling in ageing and disease",
+      "zh": "线粒体蛋白质合成异常驱动衰老与疾病相关的代谢重塑和应激信号",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "aging"
+      ],
+      "question": "线粒体翻译出错是否能直接引起细胞应激，而不仅是减少能量供应？",
+      "method": "使用线粒体 DNA 易发生突变的小鼠来源细胞，追踪新生蛋白合成、代谢和应激信号，并考察影响线粒体翻译的人类致病变异。",
+      "finding": "核糖体停滞和新生蛋白错误折叠伴随细胞因子分泌及三羧酸循环改变。在细胞模型中抑制翻译延伸后，即便氧化磷酸化仍受抑，部分应激表型也能恢复。",
+      "source": "https://www.nature.com/articles/s41467-026-81304-y",
+      "jifSource": "https://www.nature.com/ncomms/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh2931",
+      "title": "Rapamycin enhances aged skeletal progenitors with sex-dependent skeletal effects",
+      "zh": "雷帕霉素改善老龄骨骼祖细胞功能，但骨组织反应因性别而异",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "aging"
+      ],
+      "question": "恢复老龄骨骼祖细胞功能能否同步改善骨结构？",
+      "method": "在老龄小鼠中比较持续给药与短期给药后撤药，结合单细胞转录组、谱系追踪和骨结构测量。",
+      "finding": "持续给药改善雄鼠骨结构，却降低雌鼠骨量。短期给药后撤药仍能改善祖细胞功能，并在老龄雌鼠中产生明显的皮质骨获益。",
+      "source": "https://doi.org/10.1126/sciadv.aeh2931",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.033",
+      "title": "Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation",
+      "zh": "红移谷氨酸探针可同步记录多种神经信号",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否在动物行为过程中同步测量谷氨酸和多巴胺，并区分两者变化的先后？",
+      "method": "研究者开发红移化学遗传谷氨酸探针，与绿色多巴胺探针配对，记录自由活动小鼠在学习获取水奖励时腹侧被盖区的信号。",
+      "finding": "随着学习，两种递质在接近奖励时的信号更加集中，多巴胺相对谷氨酸的滞后缩短，揭示了单色记录难以分辨的时序关系。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.033",
+      "jifSource": "https://dizin.docent.com.tr/en/dergiler/00928674"
+    },
+    {
+      "doi": "10.1126/sciadv.aej3442",
+      "title": "Hierarchical connectivity, not local NMDA receptor density, dominates the emergence of distributed working memory in the human cortex",
+      "zh": "皮层层级连接比局部 NMDA 受体密度更能解释分布式工作记忆",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "工作记忆相关活动主要依赖局部受体配置，还是脑区之间的连接？",
+      "method": "研究者分析人皮层 NMDA 和 AMPA 受体的放射自显影数据，并建立由这些数据约束的大尺度皮层网络模型。",
+      "finding": "工作记忆相关脑区的 NMDA 受体密度低于早期感觉区。在模型中，按层级组织的长程相互作用更能解释额顶活动及早期视觉皮层中的记忆信息。",
+      "source": "https://doi.org/10.1126/sciadv.aej3442",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1038/s41467-026-81133-z",
+      "title": "Electroencephalographic activity patterns distinguish interdigitated default and frontoparietal networks",
+      "zh": "脑电节律可区分空间上交错的默认网络和额顶网络",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "在个体脑内彼此邻近的功能网络，是否具有不同的快速电活动？",
+      "method": "在多个时段同步采集脑电与功能磁共振，结合个体脑网络定位、静息与任务比较及机器学习分析。",
+      "finding": "两个默认网络与不同频段的功率变化相关；两个额顶控制子网络也具有可区分的脑电特征。这些差异在重复测量中保持稳定。",
+      "source": "https://www.nature.com/articles/s41467-026-81133-z",
+      "jifSource": "https://www.nature.com/ncomms/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80497-6",
+      "title": "Extrinsic cues unlock cross-germ layer differentiation potential of CNS stem cells during regeneration",
+      "zh": "外部信号使中枢神经系统祖细胞在修复中转变为施旺细胞",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "中枢少突胶质前体细胞如何获得周围神经髓鞘细胞的命运？",
+      "method": "结合啮齿动物损伤模型、多发性硬化患者病灶的单细胞数据，以及调节 SOX10 和 OLIG2 后的髓鞘形成实验。",
+      "finding": "整合素与 BMP 信号激活了由 SOX10 和 OLIG2 参与的转录调控回路。转变后的细胞能形成髓鞘，人类病灶中也可见相应的转录特征。",
+      "source": "https://www.nature.com/articles/s41467-026-80497-6",
+      "jifSource": "https://www.nature.com/ncomms/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79795-w",
+      "title": "Disruption of shared neural representations of self and others’ aversive experiences in the ventromedial prefrontal cortex of Shank3-deficient mice",
+      "zh": "Shank3 缺失破坏小鼠腹内侧前额叶对自身与同伴厌恶经历的共同表征",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "小鼠对同伴痛苦线索的反应依赖哪些前额叶神经活动？",
+      "method": "研究者比较雄性野生型、全身及脑区特异性 Shank3 缺失小鼠，在观察恐惧任务中记录并调控神经元活动。",
+      "finding": "野生型小鼠中，部分神经元用相似活动表征自身与同伴的厌恶经历。两类缺失模型均表现出共同表征和观察性行为反应受损。",
+      "source": "https://www.nature.com/articles/s41467-026-79795-w",
+      "jifSource": "https://www.nature.com/ncomms/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80091-w",
+      "title": "Compressive Fourier-domain intensity coupling enables near-millimeter deep imaging in the intact mouse brain in vivo",
+      "zh": "压缩感知散射校正可在活体小鼠脑内实现近毫米深度成像",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "怎样提高组织深处双光子显微图像的亮度和清晰度？",
+      "method": "研究者将傅里叶域光强调制与压缩感知结合，在活体小鼠中成像标记的神经元、血管与树突。",
+      "finding": "该方法可在超过 900 微米的深处辨认神经元和血管，还可隔着成年小鼠完整颅骨观察树突结构。",
+      "source": "https://www.nature.com/articles/s41467-026-80091-w",
+      "jifSource": "https://www.nature.com/ncomms/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79898-4",
+      "title": "Mapping inter-metabolite relationships in the human brain using multi-site, multi-modal magnetic resonance spectroscopy",
+      "zh": "多中心磁共振波谱揭示人脑代谢物之间的关联",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "哪些代谢物关系能跨越扫描条件和脑区稳定复现？",
+      "method": "先在 54 人中分析 12 种脑代谢物，再用另外四个数据集验证，涉及 78 人和 7 只大鼠、五个脑区和三种磁场强度。",
+      "finding": "多种代谢物间的共变关系在不同测量条件下相对稳定，但部分关系会随热量限制或经颅磁刺激而改变。",
+      "source": "https://www.nature.com/articles/s41467-026-79898-4",
+      "jifSource": "https://www.nature.com/ncomms/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-81241-w",
+      "title": "Chromatin and transcriptomic landscape of POMC neurons in obesity uncover Hdac11 as key regulator of insulin sensitivity and secretion",
+      "zh": "肥胖小鼠的 POMC 神经元图谱揭示 Hdac11 对胰岛素敏感性与分泌的调节",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "肥胖如何改变下丘脑 POMC 神经元的基因调控，并影响全身糖代谢？",
+      "method": "研究者分析分离的神经元细胞核中的染色质开放性与 RNA 表达，再在小鼠 POMC 神经元中特异性删除并恢复 Hdac11。",
+      "finding": "删除 Hdac11 削弱神经元对葡萄糖的反应，并引起高胰岛素血症和胰岛素抵抗。在成年神经元中恢复表达后，这两项异常得到纠正。",
+      "source": "https://www.nature.com/articles/s41467-026-81241-w",
+      "jifSource": "https://www.nature.com/ncomms/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1126/sciadv.aei6521",
+      "title": "Viscous mechanical cytometry reveals calcium-dependent fate divergence in glioblastoma cells",
+      "zh": "单细胞力学测量揭示胶质母细胞瘤细胞受压后的两种命运",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "同样的机械压力为什么会促进部分肿瘤细胞适应，却使另一些细胞死亡？",
+      "method": "向单个胶质母细胞瘤细胞施加可控压应力，跟踪钙信号、转录变化和存活，并用患者来源细胞检验结果。",
+      "finding": "压力触发与 PIEZO1 有关的钙流入。钙水平迅速回落的细胞倾向于出现侵袭相关表型，持续升高则与凋亡增加有关。",
+      "source": "https://doi.org/10.1126/sciadv.aei6521",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1038/s41467-026-81190-4",
+      "title": "Structure of the human KEOPS/tRNA complex and characterization of pathogenic variants causing Galloway Mowat syndrome",
+      "zh": "人 KEOPS 与 tRNA 的复合物结构解释部分 Galloway–Mowat 综合征变异",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "可伴发小头畸形的 Galloway–Mowat 综合征变异如何影响 tRNA 修饰？",
+      "method": "解析完整人 KEOPS 结合 tRNA 的冷冻电镜结构，在体外测定患者相关突变体的酶活性，并以人源化酵母验证修饰系统功能。",
+      "finding": "多数可测突变体仍保留超过野生型 40% 的修饰活性，表明患者的变异可在并未完全丧失酶活的情况下影响发育。",
+      "source": "https://www.nature.com/articles/s41467-026-81190-4",
+      "jifSource": "https://www.nature.com/ncomms/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1161/strokeaha.126.057755",
+      "title": "Safety of Intravenous Alteplase in Children 29 Days to 6 Years of Age With Acute Ischemic Stroke",
+      "zh": "幼儿急性缺血性卒中静脉使用阿替普酶后的出血结局",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "neuro"
+      ],
+      "question": "接受静脉溶栓的低龄卒中患儿中，观察到多少例颅内出血？",
+      "method": "回顾 15 名获得影像学证实且接受阿替普酶治疗的患儿，汇总随访影像、出血事件和 90 天功能结局。",
+      "finding": "15 人均未记录到症状性颅内出血，但比例的 95% 置信区间上限达 21.8%。这组经过筛选的小样本不足以确证安全性或疗效。",
+      "source": "https://doi.org/10.1161/strokeaha.126.057755",
+      "jifSource": "https://www.bioxbio.com/journal/STROKE"
+    },
+    {
+      "doi": "10.1016/j.neuron.2026.11.012",
+      "title": "Human MGE organoids generate parvalbumin fast-spiking cortical interneurons and reveal SLC6A1-associated migration deficits",
+      "zh": "人内侧神经节隆起类器官生成快放电中间神经元，并揭示 SLC6A1 相关迁移缺陷",
+      "journal": "Neuron",
+      "jif": 16.9,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "neuro"
+      ],
+      "question": "与遗传性癫痫有关的 SLC6A1 变异是否会影响抑制性中间神经元进入发育中的皮层？",
+      "method": "研究者培养人内侧神经节隆起类器官，评估小清蛋白阳性中间神经元的快放电特征，并在含皮层组织的类器官模型中观察细胞迁移。",
+      "finding": "类器官产生了具有快放电特征的中间神经元。携带疾病相关变异的模型中，发育中的中间神经元迁入皮层组织受到影响。",
+      "source": "https://doi.org/10.1016/j.neuron.2026.11.012",
+      "jifSource": "https://www.bioxbio.com/journal/NEURON",
+      "backfill": true
+    }
+  ],
+  "updatedAt": "2026-12-19T00:01:27Z"
+}
