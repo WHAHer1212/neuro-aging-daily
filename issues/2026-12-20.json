@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "status": "partial",
-  "coverageNote": "已核实 12 月 19 日首次在线发表的原创研究 6 篇。神经生物学 6 篇、衰老 1 篇，其中多模态脑龄模型研究同时计入两栏。其它主刊生物学暂未核实到合格条目。已检索 PubMed、Crossref 和期刊官网；Cell 等期刊的日期查询受限，当前篇数仅代表已核实记录。",
+  "coverageNote": "09:00 复核补录 3 篇：BRIEF 脑影像分类、艾地苯醌保护视网膜神经节细胞、血清 S100B 与脑损伤预后。12 月 19 日首发研究按 DOI 去重后已核实 9 篇。神经生物学 9 篇、衰老 1 篇，其中多模态脑龄研究同时计入两栏。其它主刊生物学暂未核实到合格条目。部分期刊日期查询受限，覆盖仍待补全。",
   "articles": [
     {
       "doi": "10.1038/s41467-026-81131-1",
@@ -20,6 +20,24 @@
       "finding": "模型在健康对照和阿尔茨海默病患者中均观察到脑龄差的地区差异。生物物理模拟提示，脑区间耦合减弱和抑制增强可能参与其中；队列比较本身不能确定地区差异的成因。",
       "source": "https://www.nature.com/articles/s41467-026-81131-1",
       "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "year": 2025,
+      "date": "2026-12-19",
+      "groups": [
+        "neuro"
+      ],
+      "backfilled": true,
+      "doi": "10.1038/s41746-026-03521-5",
+      "title": "BRIEF: brain-inspired network connection search with extensive temporal feature fusion enhances disease classification",
+      "zh": "BRIEF 通过搜索网络连接并融合时序脑影像特征，提高精神疾病分类准确率",
+      "journal": "npj Digital Medicine",
+      "jif": 18,
+      "source": "https://www.nature.com/articles/s41746-026-03521-5",
+      "jifSource": "https://www.nature.com/npjdigitalmed/journal-impact",
+      "question": "自动选择神经网络连接并整合功能磁共振成像的不同特征，能否提高精神分裂症和孤独症谱系障碍的分类准确率？",
+      "method": "研究者用 Q 学习搜索编码器的层间连接，再用 Transformer 融合脑活动时间序列、静态和动态功能连接及多尺度离散熵。在精神分裂症和孤独症两个数据集上分别评估模型。",
+      "finding": "在论文采用的评估方案下，两个任务的准确率分别为 88.0% 和 74.7%，AUC 分别为 0.915 和 0.784。两项任务的准确率均高于直接比较的 28 种方法。"
     },
     {
       "doi": "10.1038/s41467-026-81149-5",
@@ -105,7 +123,43 @@
       "finding": "在 FSP1 依赖的背景下，ZIP14 稳定还原型辅酶 Q，抑制脂质过氧化。在 GPX4 依赖的背景下，其铁摄取作用占主导，反而促进铁死亡。",
       "source": "https://www.nature.com/articles/s41419-026-09417-2",
       "jifSource": "https://www.nature.com/cddis/journal-information"
+    },
+    {
+      "year": 2025,
+      "date": "2026-12-19",
+      "groups": [
+        "neuro"
+      ],
+      "backfilled": true,
+      "doi": "10.1002/smll.77079",
+      "title": "Targeted Idebenone Nanoparticles Enhance Mitochondrial Functions and Retinal Ganglion Cell Survival in Leber's Hereditary Optic Neuropathy Models In Vitro and In Vivo",
+      "zh": "靶向递送艾地苯醌改善 Leber 遗传性视神经病变模型的线粒体功能和视网膜神经节细胞存活",
+      "journal": "Small",
+      "jif": 11.8,
+      "source": "https://doi.org/10.1002/smll.77079",
+      "jifSource": "https://www.wiley.com/en-cn/journals/Small-p-16136829",
+      "question": "让艾地苯醌更集中地到达线粒体，能否保护遗传性视神经病变模型中的视网膜神经节细胞？",
+      "method": "研究者在患者来源的视网膜类器官和视神经病变小鼠模型中比较游离药物与两种纳米制剂，评估线粒体呼吸、ATP 生成、神经节细胞存活及视觉反应。",
+      "finding": "靶向线粒体的制剂提高了类器官的 ATP 生成和呼吸功能，减少细胞死亡。在小鼠中，该制剂保护了视网膜结构和神经节细胞，并改善了对光刺激的反应。"
+    },
+    {
+      "year": 2025,
+      "date": "2026-12-19",
+      "groups": [
+        "neuro"
+      ],
+      "backfilled": true,
+      "doi": "10.1186/s13054-026-06502-y",
+      "title": "Timing of serum S100B measurement and one-year mortality in acute brain injury: a monocentric retrospective prognosis study",
+      "zh": "急性脑损伤后，血清 S100B 预测一年死亡风险的最佳测量时间随病因而异",
+      "journal": "Critical Care",
+      "jif": 11.4,
+      "source": "https://link.springer.com/article/10.1186/s13054-026-06502-y",
+      "jifSource": "https://link.springer.com/journal/13054",
+      "question": "在外伤或出血所致的急性脑损伤中，哪一天测量星形胶质细胞损伤标志物 S100B 最有助于预测一年死亡风险？",
+      "method": "法国单中心回顾性队列中有 3,352 人进入预测模型。研究者按病因比较 45 种取样时间与指标定义，调整入院临床因素，再用较晚入院的四分之一患者验证。",
+      "finding": "外伤性脑损伤以第 2 天 S100B 均值预测表现最好，动脉瘤性蛛网膜下腔出血和脑内出血均以第 1 天均值表现最好。三组在时间验证集中的 AUC 分别为 0.80、0.91 和 0.80。"
     }
   ],
-  "updatedAt": "2026-12-20T00:01:55Z"
+  "updatedAt": "2026-12-20T01:09:20Z"
 }
