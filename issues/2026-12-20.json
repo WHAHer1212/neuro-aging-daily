@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-20",
+  "status": "partial",
+  "coverageNote": "已核实 12 月 19 日首次在线发表的原创研究 6 篇。神经生物学 6 篇、衰老 1 篇，其中多模态脑龄模型研究同时计入两栏。其它主刊生物学暂未核实到合格条目。已检索 PubMed、Crossref 和期刊官网；Cell 等期刊的日期查询受限，当前篇数仅代表已核实记录。",
+  "articles": [
+    {
+      "doi": "10.1038/s41467-026-81131-1",
+      "title": "Multimodal modelling of the brain age gap reveals geographical disparities in healthy aging and cognitive decline",
+      "zh": "多模态脑龄模型揭示健康衰老与认知衰退中的地区差异",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-19",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "影像估算的脑龄与实际年龄之差，能否反映不同地区的脑衰老及认知衰退？",
+      "method": "研究者用 1,185 名健康成人的两类脑影像数据训练支持向量回归模型，比较拉丁美洲五国与美国的队列，再用生物物理模型分析可能的神经机制。",
+      "finding": "模型在健康对照和阿尔茨海默病患者中均观察到脑龄差的地区差异。生物物理模拟提示，脑区间耦合减弱和抑制增强可能参与其中；队列比较本身不能确定地区差异的成因。",
+      "source": "https://www.nature.com/articles/s41467-026-81131-1",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-81149-5",
+      "title": "Insight into α-synuclein pathogenicity by a human cell model lacking NatB-mediated N-terminal acetylation",
+      "zh": "人细胞模型揭示 N 端乙酰化如何影响 α-突触核蛋白的聚集",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-19",
+      "groups": [
+        "neuro"
+      ],
+      "question": "α-突触核蛋白最常见的 N 端乙酰化修饰，如何影响其成纤维倾向、膜结合与稳定性？",
+      "method": "构建缺乏乙酰转移酶复合物 NatB 的人细胞模型，确认修饰减少后，比较蛋白的纤维生长、膜结合及稳定性。",
+      "finding": "乙酰化减少时，α-突触核蛋白更易形成延长的纤维，但膜结合能力与稳定性下降。至少两种其他酶能部分补偿 NatB 的缺失。",
+      "source": "https://www.nature.com/articles/s41467-026-81149-5",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1186/s12974-026-04177-4",
+      "title": "Microglial CAND1 preserves OPA1 proteostasis in hypertension-associated cognitive impairment",
+      "zh": "小胶质细胞 CAND1 维持 OPA1 蛋白稳态，与高血压相关认知损伤有关",
+      "journal": "Journal of Neuroinflammation",
+      "jif": 11.5,
+      "year": 2025,
+      "date": "2026-12-19",
+      "groups": [
+        "neuro"
+      ],
+      "question": "高血压如何通过小胶质细胞影响海马神经活动和记忆？",
+      "method": "结合两种高血压动物模型、海马 RNA 测序、小胶质细胞特异的 Cand1 功能操控，以及电生理和行为测量。",
+      "finding": "高血压降低海马小胶质细胞中的 CAND1。单独删除 Cand1 即可重现炎症、海马 θ 节律受损和记忆缺陷，并增强 OPA1 的泛素化和降解。",
+      "source": "https://link.springer.com/article/10.1186/s12974-026-04177-4",
+      "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=14647"
+    },
+    {
+      "doi": "10.1186/s12951-026-05364-4",
+      "title": "Lacticaseibacillus paracasei-derived extracellular vesicles alleviate colitis and related cognitive impairment via the gut microbiota-indole-3-propionate-aryl hydrocarbon receptor signaling axis",
+      "zh": "副干酪乳酪杆菌来源囊泡通过肠道菌群代谢物缓解结肠炎相关认知损伤",
+      "journal": "Journal of Nanobiotechnology",
+      "jif": 15,
+      "year": 2025,
+      "date": "2026-12-19",
+      "groups": [
+        "neuro"
+      ],
+      "question": "细菌来源的胞外囊泡能否借助肠道菌群影响结肠炎小鼠的脑炎症和认知表现？",
+      "method": "在结肠炎小鼠中检测肠道损伤、行为和脑炎症，结合菌群移植、吲哚丙酸干预和脑类器官实验检验肠脑联系。",
+      "finding": "胞外囊泡减轻了神经元损伤和行为异常。研究提示，菌群产生的吲哚丙酸增加，并通过激活芳香烃受体参与神经保护。",
+      "source": "https://link.springer.com/article/10.1186/s12951-026-05364-4",
+      "jifSource": "https://link.springer.com/journal/12951"
+    },
+    {
+      "doi": "10.1002/adhm.71854",
+      "title": "Graphene Oxide Nanosheets Mediate Delivery of BET Inhibitor to Promote Neuroprotection and Functional Recovery From Spinal Cord Injury",
+      "zh": "氧化石墨烯纳米片递送 BET 抑制剂，促进脊髓损伤小鼠的功能恢复",
+      "journal": "Advanced Healthcare Materials",
+      "jif": 11,
+      "year": 2025,
+      "date": "2026-12-19",
+      "groups": [
+        "neuro"
+      ],
+      "question": "局部递送 BET 抑制剂能否改善脊髓挫伤后的炎症和运动功能？",
+      "method": "研究者在原代巨噬细胞中测量载药纳米片的摄取，在小鼠脊髓挫伤模型中将载药复合物与游离药物、空载纳米片比较。",
+      "finding": "载药复合物改善了运动恢复、减轻神经病理性疼痛，并保留更多皮质脊髓传导功能。损伤后慢性阶段可见更多组织和神经元存留。",
+      "source": "https://doi.org/10.1002/adhm.71854",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/advanced-healthcare-materials-13115"
+    },
+    {
+      "doi": "10.1038/s41419-026-09417-2",
+      "title": "The ferrous ion transporter ZIP14 inhibits ferroptosis via stabilization of CoQH2 in FSP1-dependent glioblastoma",
+      "zh": "二价铁转运蛋白 ZIP14 通过稳定还原型辅酶 Q 抑制特定胶质母细胞瘤的铁死亡",
+      "journal": "Cell Death & Disease",
+      "jif": 12.1,
+      "year": 2025,
+      "date": "2026-12-19",
+      "groups": [
+        "neuro"
+      ],
+      "question": "为何同一种铁转运蛋白在不同胶质母细胞瘤中会对铁死亡产生相反作用？",
+      "method": "比较依赖 FSP1 或 GPX4 抵御铁死亡的细胞，分析 ZIP14 与还原型辅酶 Q 的相互作用、脂质过氧化及铁摄取。",
+      "finding": "在 FSP1 依赖的背景下，ZIP14 稳定还原型辅酶 Q，抑制脂质过氧化。在 GPX4 依赖的背景下，其铁摄取作用占主导，反而促进铁死亡。",
+      "source": "https://www.nature.com/articles/s41419-026-09417-2",
+      "jifSource": "https://www.nature.com/cddis/journal-information"
+    }
+  ],
+  "updatedAt": "2026-12-20T00:01:55Z"
+}
