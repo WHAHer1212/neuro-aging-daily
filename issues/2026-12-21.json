@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-21",
+  "status": "partial",
+  "coverageNote": "已核实 12 月 20 日首次在线发表的原创研究 7 篇，神经生物学 4 篇、衰老 3 篇。Nature、Science、Cell 主刊的其它生物学研究暂未核实到合格条目。数据库索引可能延迟，篇数仅含已核实记录。Nature Communications 的 2025 年 JIF 采用期刊首页和年度指标表共同列出的 18.1；期刊不同页面所列数值存在差异，均高于收录门槛。",
+  "articles": [
+    {
+      "doi": "10.1038/s41467-026-80275-4",
+      "title": "EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons",
+      "zh": "APOE2 通过 EIF4A1 调控人神经元突触，并减弱与阿尔茨海默病相关的分子通路",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-20",
+      "groups": [
+        "neuro"
+      ],
+      "question": "为什么携带 APOE2 的神经元能避免 APOE4 神经元中出现的突触过度形成？",
+      "method": "研究者将遗传背景相同、APOE 等位基因不同的人 iPSC 分化为谷氨酸能神经元，比较网络放电、突触密度、蛋白质组和核糖体上的转录本。",
+      "finding": "APOE2 神经元中 EIF4A1 水平较高。提高 EIF4A1 表达促进了抑制突触形成的 CTBP1 蛋白翻译，使异常升高的突触密度回到正常范围。",
+      "source": "https://www.nature.com/articles/s41467-026-80275-4",
+      "jifSource": "https://www.nature.com/ncomms/"
+    },
+    {
+      "doi": "10.1038/s41467-026-80964-0",
+      "title": "Longitudinal machine learning and snRNA-seq reveal stroke-specific behavioral and transcriptional signatures in mice",
+      "zh": "机器学习与单核 RNA 测序区分两类小鼠卒中的行为轨迹和转录变化",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-20",
+      "groups": [
+        "neuro"
+      ],
+      "question": "皮质和白质缺血会不会造成不同的长期功能缺陷？",
+      "method": "研究者用无监督机器学习纵向分析不同年龄、性别小鼠的自发动作，并对缺血组织开展单核 RNA 测序。",
+      "finding": "皮质卒中小鼠的运动障碍在慢性期部分恢复，白质卒中小鼠的认知样缺陷逐步加重，老年雌鼠最明显。后者的髓鞘形成通路持续下调。",
+      "source": "https://www.nature.com/articles/s41467-026-80964-0",
+      "jifSource": "https://www.nature.com/ncomms/"
+    },
+    {
+      "doi": "10.1038/s41467-026-81239-4",
+      "title": "Behavioral state dynamically scales innate defense behavior through an antagonistic midbrain circuit",
+      "zh": "一组作用相反的中脑回路随运动状态调节先天防御反应",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-20",
+      "groups": [
+        "neuro"
+      ],
+      "question": "为什么相同的威胁声在小鼠静止和移动时引起不同强度的逃跑反应？",
+      "method": "研究者比较静止与运动小鼠的声音诱发逃跑轨迹，结合脑片和在体记录以及对特定下丘神经元的操控。",
+      "finding": "小鼠移动时，对威胁声的逃跑反应随运动速度增加而减弱。抑制下丘的 Sst 神经元削弱了这种状态依赖效应。",
+      "source": "https://www.nature.com/articles/s41467-026-81239-4",
+      "jifSource": "https://www.nature.com/ncomms/"
+    },
+    {
+      "doi": "10.1038/s41467-026-80807-y",
+      "title": "Caloric restriction extends reproductive lifespan through DUB-associated proteome remodeling in oocytes",
+      "zh": "热量限制通过重塑卵母细胞蛋白质组延长雌鼠生殖寿命",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-20",
+      "groups": [
+        "aging"
+      ],
+      "question": "热量限制如何帮助老龄雌鼠维持卵母细胞质量？",
+      "method": "研究者比较热量限制前后的卵母细胞多组学特征，并检验提高去泛素化酶 USP42 表达的效果。",
+      "finding": "热量限制减缓蛋白质降解，使参与代谢和减数分裂的蛋白积累。提高 USP42 表达可重现部分保护作用。",
+      "source": "https://www.nature.com/articles/s41467-026-80807-y",
+      "jifSource": "https://www.nature.com/ncomms/"
+    },
+    {
+      "doi": "10.1038/s41514-026-00625-w",
+      "title": "Cross-omic genetic architecture of epigenetic, proteomic, and metabolomic aging clocks",
+      "zh": "表观遗传、蛋白质组和代谢组衰老时钟在遗传上有多少共性？",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-20",
+      "groups": [
+        "aging"
+      ],
+      "question": "不同分子层面的衰老时钟是否由同一组遗传因素驱动？",
+      "method": "研究整合 9 种时钟的全基因组关联统计，分析 23 对跨组学时钟的遗传相关性，并结合共定位及 19 种组织的表达数据。",
+      "finding": "仅 4 对时钟的全基因组遗传相关性达到名义显著。蛋白质组和代谢组时钟共享部分位点，但三类时钟整体反映的衰老维度并不相同。",
+      "source": "https://www.nature.com/articles/s41514-026-00625-w",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41514-026-00586-0",
+      "title": "Accelerated biological aging and aortic valve stenosis: shared proteomic signatures and ICAM1-associated immune-valvular interactions",
+      "zh": "生物衰老加速与主动脉瓣狭窄共享蛋白质特征，ICAM1 参与免疫细胞与瓣膜的相互作用",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-20",
+      "groups": [
+        "aging"
+      ],
+      "question": "生物年龄超前的人是否更易发生主动脉瓣狭窄，哪些蛋白可能连接这两个过程？",
+      "method": "研究者分析英国生物银行 465,160 人的随访数据，结合血浆蛋白质组、遗传分析及人瓣膜间质细胞实验。",
+      "finding": "生物衰老加速与新发瓣膜狭窄风险升高相关。141 种蛋白同时关联两者；降低 ICAM1 表达减少了单核细胞黏附和共培养中的炎症反应。",
+      "source": "https://www.nature.com/articles/s41514-026-00586-0",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
+    },
+    {
+      "doi": "10.1186/s12951-026-05374-2",
+      "title": "A biomimetic mineralized nanomedicine disrupting neuroimmune crosstalk locally for enhanced immunotherapy and pain relief in hepatocellular carcinoma",
+      "zh": "局部调节神经与免疫细胞间的信号，在肝癌模型中增强免疫治疗并缓解疼痛",
+      "journal": "Journal of Nanobiotechnology",
+      "jif": 15,
+      "year": 2025,
+      "date": "2026-12-20",
+      "groups": [
+        "neuro"
+      ],
+      "question": "阻断肿瘤内感觉神经传递的免疫抑制信号，能否兼顾控瘤和镇痛？",
+      "method": "研究者在肝癌模型中测试作用于肿瘤细胞和感觉神经末梢的仿生纳米药物，观察免疫细胞、疼痛及联合抗 PD-L1 治疗的效果。",
+      "finding": "处理抑制了依赖 CGRP 的神经源性免疫抑制，并增加细胞毒性 T 细胞浸润。联合治疗减慢了肿瘤生长、延长生存并缓解疼痛。",
+      "source": "https://link.springer.com/article/10.1186/s12951-026-05374-2",
+      "jifSource": "https://link.springer.com/journal/12951"
+    }
+  ],
+  "updatedAt": "2026-12-21T00:04:29Z"
+}
