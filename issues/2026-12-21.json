@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "status": "partial",
-  "coverageNote": "已核实 12 月 20 日首次在线发表的原创研究 7 篇，神经生物学 4 篇、衰老 3 篇。Nature、Science、Cell 主刊的其它生物学研究暂未核实到合格条目。数据库索引可能延迟，篇数仅含已核实记录。Nature Communications 的 2025 年 JIF 采用期刊首页和年度指标表共同列出的 18.1；期刊不同页面所列数值存在差异，均高于收录门槛。",
+  "coverageNote": "北京时间 09:00 复核：12 月 20 日首次在线发表的原创研究已核实 7 篇，神经生物学 4 篇、衰老 3 篇。本次未发现可补录的合格论文。Nature、Science、Cell 主刊的其它生物学研究暂未核实到合格条目。数据库索引可能延迟，本期保留部分覆盖标记。",
   "articles": [
     {
       "doi": "10.1038/s41467-026-80275-4",
@@ -74,7 +74,7 @@
     {
       "doi": "10.1038/s41514-026-00625-w",
       "title": "Cross-omic genetic architecture of epigenetic, proteomic, and metabolomic aging clocks",
-      "zh": "表观遗传、蛋白质组和代谢组衰老时钟在遗传上有多少共性？",
+      "zh": "表观遗传、蛋白质组和代谢组衰老时钟的跨组学遗传架构",
       "journal": "npj Aging",
       "jif": 13,
       "year": 2025,
@@ -123,5 +123,5 @@
       "jifSource": "https://link.springer.com/journal/12951"
     }
   ],
-  "updatedAt": "2026-12-21T00:04:29Z"
+  "updatedAt": "2026-12-21T01:00:13Z"
 }
