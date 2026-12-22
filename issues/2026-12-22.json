@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-22",
+  "status": "partial",
+  "coverageNote": "已核实 12 月 21 日首次在线发表的原创研究 22 篇。神经生物学 21 篇，衰老 2 篇，其中细胞衰老蛋白预测痴呆风险的研究同时计入两栏。其它主刊生物学暂未核实到合格条目。部分 Crossref 查询受限，仍可能有遗漏。另列 1 篇 12 月 18 日首发的 Cell 研究，已补入 12 月 19 日刊。",
+  "articles": [
+    {
+      "doi": "10.1038/s41514-026-00510-6",
+      "title": "Senescence protein signatures predict dementia risk with potentially causal implication for TBCA: a two-cohort study",
+      "zh": "两项队列研究发现细胞衰老蛋白特征可预测痴呆风险，并提示 TBCA 可能参与其中",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "血液中的衰老相关分泌蛋白能否在痴呆发病前提示风险？",
+      "method": "在 ARIC 队列构建并检验蛋白评分，再用独立的 MESA 队列验证，同时利用遗传数据评估候选蛋白。",
+      "finding": "覆盖蛋白最多的评分对未来痴呆风险的预测最稳健。遗传分析提示 TBCA 可能参与发病，因果作用仍待实验验证。",
+      "source": "https://www.nature.com/articles/s41514-026-00510-6",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41514-026-00584-2",
+      "title": "Long-term citalopram treatment mitigates cognitive deficits and hippocampal dysfunction in the Tg4-42 mouse model of Alzheimer’s disease",
+      "zh": "长期西酞普兰治疗减轻阿尔茨海默病模型小鼠的认知缺陷与海马功能障碍",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "长期使用西酞普兰能否改善细胞内积累 Aβ 的小鼠模型的认知和海马病变？",
+      "method": "比较接受和未接受西酞普兰治疗的雌性 Tg4-42 小鼠，并以野生型为对照，检测认知、脑代谢、突触和海马神经元数目。",
+      "finding": "治疗改善了小鼠的认知、代谢和突触指标，但未阻止海马神经元丢失。",
+      "source": "https://www.nature.com/articles/s41514-026-00584-2",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41592-026-03322-4",
+      "title": "An agentic AI spatial molecular foundation model of the brain",
+      "zh": "可通过 AI 智能体探索的脑空间分子基础模型",
+      "journal": "Nature Methods",
+      "jif": 28.3,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "怎样让不同空间转录组图谱中的基因、细胞和脑区可以在同一坐标系中比较？",
+      "method": "研究者用自监督模型 FuseMap 整合多个小鼠脑空间转录组图谱，将组织切片配准到共同解剖坐标，并为生成的分子图谱 molCCF 提供智能体查询接口。",
+      "finding": "整合图谱支持跨数据集对应细胞类型与脑区、推断未直接测量的空间表达，并探索特定脑区中的细胞间相互作用。",
+      "source": "https://www.nature.com/articles/s41592-026-03322-4",
+      "jifSource": "https://www.bioxbio.com/journal/NAT-METHODS"
+    },
+    {
+      "doi": "10.1038/s41467-026-80672-9",
+      "title": "Human gaze-based attention during natural reading enhances language model-brain alignment of sentence-level semantic representations",
+      "zh": "用真实注视分配注意权重，提高语言模型与阅读时大脑句义表征的一致性",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "人阅读时在不同词上停留的差异，能否解释语言模型与大脑之间的表征差距？",
+      "method": "研究者同步记录中文阅读时的眼动和功能磁共振信号，在三个数据集中比较按注视加权与等权重的句子向量。",
+      "finding": "在注意和语言网络中，按注视加权的向量与脑活动更吻合。上下文丰富时旁中央凹信息的优势更明显。",
+      "source": "https://www.nature.com/articles/s41467-026-80672-9",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1161/circresaha.126.329062",
+      "title": "Organ-Confined Macrophage Aging Drives Cardiac Fibrosis and Depends on miR-27",
+      "zh": "心脏局部巨噬细胞的加速衰老依赖 miR-27，并推动心肌纤维化",
+      "journal": "Circulation Research",
+      "jif": 18,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "aging"
+      ],
+      "question": "病变心脏中的巨噬细胞是由血液带入，还是在心脏内加速衰老？",
+      "method": "比较心衰患者配对的血液与心肌样本，整合单细胞转录组和染色质数据，并在压力超负荷小鼠及共培养模型中抑制 miR-27。",
+      "finding": "年轻心衰患者的心肌巨噬细胞也呈现明显衰老特征。抑制 miR-27 减弱了促纤维化信号，在小鼠中减少纤维化并保留射血功能。",
+      "source": "https://doi.org/10.1161/circresaha.126.329062",
+      "jifSource": "https://www.bioxbio.com/journal/CIRC-RES"
+    },
+    {
+      "doi": "10.1038/s41467-026-80518-4",
+      "title": "Enhanced legumain activity links progranulin deficiency to TDP-43 pathology in frontotemporal lobar degeneration",
+      "zh": "额颞叶变性中，升高的天冬酰胺内肽酶活性连接颗粒蛋白前体缺失与 TDP-43 病理",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "GRN 功能缺失怎样导致 TDP-43 的异常加工？",
+      "method": "在 Grn 缺失小鼠、人 iPSC 来源的小胶质细胞及患者脑组织中检测溶酶体蛋白酶 legumain，并在细胞中分析 TDP-43 加工。",
+      "finding": "颗粒蛋白前体限制 legumain 的成熟和活性；其缺失时，多种模型及患者组织的酶活性升高，细胞中 TDP-43 的切割增多。",
+      "source": "https://www.nature.com/articles/s41467-026-80518-4",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-81183-3",
+      "title": "Neural signatures representing threats along the predatory imminence continuum during dynamic predator-prey interaction",
+      "zh": "动态捕食者与猎物互动中，不同威胁接近阶段的脑活动特征",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "人在威胁逼近时，如何决定何时逃跑？",
+      "method": "以动态逃生任务结合功能磁共振和机器学习建立分阶段预测模型，在独立样本及外部数据集检验。",
+      "finding": "逃跑决策尤其受到避难点距离的影响。不同阶段对应不同的皮层与皮层下活动模式，部分模式还可推广至其他负性情绪任务。",
+      "source": "https://www.nature.com/articles/s41467-026-81183-3",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80528-2",
+      "title": "A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites",
+      "zh": "从脑损伤与刺激位点定位言语情景记忆障碍的共同脑网络",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "哪些脑连接能解释不同部位损伤或刺激引起的言语情景记忆变化？",
+      "method": "整合 12 个数据集、1,247 名患者的病灶、深部脑刺激与经颅磁刺激位置，并在留出的数据集中验证。",
+      "finding": "不同作用位点汇聚到同一记忆网络；在三个留出数据集中，该网络的连接强度比单一方法得到的脑图更能解释记忆变化。",
+      "source": "https://www.nature.com/articles/s41467-026-80528-2",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80124-4",
+      "title": "Neuronal activation triggers rapid biphasic FMRP-mediated translational control coupling synaptic and nuclear responses",
+      "zh": "神经元激活触发 FMRP 对翻译的快速双相调控，连接突触与细胞核反应",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "同一次神经活动怎样在不同时间调节突触和细胞核所需的蛋白？",
+      "method": "在海马 CA1 神经元受刺激后的不同时间点，用交联免疫沉淀分析 FMRP 结合的 RNA 及其翻译变化。",
+      "finding": "早期调控涉及突触通信相关 RNA，稍后转向细胞核功能相关 RNA，提示 FMRP 参与协调两类反应的时间顺序。",
+      "source": "https://www.nature.com/articles/s41467-026-80124-4",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-81288-9",
+      "title": "VIP interneurons control hippocampal place cell remapping through transient disinhibition in novel environments",
+      "zh": "VIP 中间神经元通过短暂去抑制调节新环境中的海马位置细胞重映射",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "小鼠进入新环境时，是什么打开了形成新空间表征的时间窗口？",
+      "method": "在小鼠探索虚拟环境时记录位置细胞与 VIP 中间神经元活动，并双向操控 VIP 神经元。",
+      "finding": "进入新环境后 VIP 神经元短暂激活，调节位置场形成速度。活动过低或过高都会损害新环境中的寻奖行为。",
+      "source": "https://www.nature.com/articles/s41467-026-81288-9",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41593-026-02532-5",
+      "title": "Schwann cell PIEZO1 mediates pain from tumor perineural invasion through neuronal FGF receptor signaling",
+      "zh": "施旺细胞 PIEZO1 通过神经元 FGF 受体信号介导肿瘤侵袭神经所致疼痛",
+      "journal": "Nature Neuroscience",
+      "jif": 20.3,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "肿瘤挤压周围神经时，施旺细胞如何把机械压力转换为疼痛信号？",
+      "method": "结合胰腺癌神经侵袭小鼠模型、细胞实验和患者组织，分析施旺细胞机械感受与感觉神经元反应。",
+      "finding": "PIEZO1 激活后，施旺细胞的 FGF9 信号增强，并通过神经元 FGF 受体提高兴奋性。患者组织中的 FGF9 水平与疼痛程度相关。",
+      "source": "https://www.nature.com/articles/s41593-026-02532-5",
+      "jifSource": "https://www.nature.com/neuro/journal-impact"
+    },
+    {
+      "doi": "10.1001/jamaneurol.2026.4835",
+      "title": "Seroreversion of Aquaporin-4 Immunoglobulin G and Relapse Risk in Neuromyelitis Optica Spectrum Disorder",
+      "zh": "视神经脊髓炎谱系病中水通道蛋白 4 抗体转阴与复发风险",
+      "journal": "JAMA Neurology",
+      "jif": 23.6,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "原本 AQP4-IgG 阳性的患者转阴后，复发风险是否改变？",
+      "method": "在韩国 13 家医院纵向随访 465 名患者，按抗体持续阳性、转阴和再次转阳分组比较复发。",
+      "finding": "131 人曾转阴。与持续阳性者相比，转阴者复发风险较低（调整后风险比 0.27），持续阴性者风险最低。",
+      "source": "https://doi.org/10.1001/jamaneurol.2026.4835",
+      "jifSource": "https://www.bioxbio.com/journal/JAMA-NEUROL"
+    },
+    {
+      "doi": "10.1001/jamaneurol.2026.4852",
+      "title": "Refining Cervical and Lumbosacral Dermatomes Using Multimodal Sensory Testing",
+      "zh": "多模态感觉测试细化颈段和腰骶段皮节图谱",
+      "journal": "JAMA Neurology",
+      "jif": 23.6,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "温度、针刺和轻触检查中，哪些更容易识别神经根病的感觉缺损？",
+      "method": "在影像证实神经根病变的患者中绘制受累肢体的感觉图谱，最终分析 96 人。",
+      "finding": "温觉减退最常见，见于 80 人，且分布范围最广。相邻神经根所支配的区域明显重叠，限制了仅凭皮节图定位的准确性。",
+      "source": "https://doi.org/10.1001/jamaneurol.2026.4852",
+      "jifSource": "https://www.bioxbio.com/journal/JAMA-NEUROL"
+    },
+    {
+      "doi": "10.1038/s41467-026-80419-6",
+      "title": "Systemic cardiovascular risk links to white matter lesion topography and cognitive outcomes through arterial territory vulnerability",
+      "zh": "心血管风险、脑白质病灶分布与认知结局的联系随动脉供血区而异",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "心血管风险增加时，脑白质哪些供血区更易出现病灶？",
+      "method": "在两个独立人群队列中比较心血管风险、脑影像病灶位置与认知表现，检验空间分布能否重复。",
+      "finding": "两个队列都出现四种相似的分布模式。低风险人群的病灶较局限，病灶所在的供血区与认知结局相关。",
+      "source": "https://www.nature.com/articles/s41467-026-80419-6",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-81171-7",
+      "title": "Rheb trafficking along the endosome-to-lysosome network mediates Group I mGluR activation of mTORC1 in neuronal dendrites",
+      "zh": "Rheb 沿内体至溶酶体的运输介导神经元树突中Ⅰ组 mGluR 对 mTORC1 的激活",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "树突怎样把谷氨酸受体活动传递给控制局部蛋白合成的 mTORC1？",
+      "method": "在Ⅰ组代谢型谷氨酸受体依赖的突触抑制过程中，追踪 Rheb 的细胞内定位和 mTORC1 活性。",
+      "finding": "受体激活后，Rheb 向溶酶体的运输是调控 mTORC1 的关键步骤，提示突触内吞与局部蛋白合成直接相连。",
+      "source": "https://www.nature.com/articles/s41467-026-81171-7",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80735-x",
+      "title": "Genome-wide profiling of RNA 2’-O-methylation in neurons and identification of putative orphan snoRNA targets",
+      "zh": "绘制神经元 RNA 的 2′-O-甲基化图谱并识别孤儿小核仁 RNA 的候选靶标",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "缺失 SNORD116 是否改变皮质神经元中不同 RNA 的甲基化分布？",
+      "method": "比较两对遗传背景匹配的诱导皮质神经元；每对均有一株携带父源 SNORD116 簇缺失。",
+      "finding": "研究鉴定出数千个修饰位点，大多在四株神经元中共享。孤儿小核仁 RNA 的表达差异未改变核糖体 RNA 的修饰图谱。",
+      "source": "https://www.nature.com/articles/s41467-026-80735-x",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80407-w",
+      "title": "PI(4,5)P2-dependence of GABAA receptor channel function revealed by optogenetic manipulation of a binding site",
+      "zh": "光控结合位点揭示 GABA-A 受体通道功能对膜脂 PI(4,5)P₂ 的依赖",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "与受体 α1 亚基结合的膜脂如何影响抑制性离子通道？",
+      "method": "结合电生理、分子动力学模拟和光控赖氨酸技术，改变 K311 位点并观察电流。",
+      "finding": "屏蔽 K311 后通道激活变慢，且对膜脂耗竭更敏感。解除屏蔽可恢复原有反应。",
+      "source": "https://www.nature.com/articles/s41467-026-80407-w",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80880-3",
+      "title": "Thermoregulatory roles of preoptic area histamine H1 receptor-expressing neurons",
+      "zh": "视前区表达组胺 H1 受体的神经元参与体温调节",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "视前区的 H1 受体阳性神经元是否同时参与生理和行为调温？",
+      "method": "研究者在小鼠中针对这群神经元进行实验，同时监测体温、活动和筑巢行为。",
+      "finding": "这群神经元参与日常体温节律、身体活动和筑巢，提示其作用跨越多种调温方式。",
+      "source": "https://www.nature.com/articles/s41467-026-80880-3",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79436-2",
+      "title": "Developing a sensory representation of an artificial body part",
+      "zh": "人体如何形成对人工肢体的感觉表征",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "额外的机械手指缺少天然感觉神经，大脑能否利用间接反馈为它建立独立表征？",
+      "method": "参与者佩戴额外的机械拇指，完成感觉辨别和训练任务，研究者用功能磁共振观察训练前后的表征。",
+      "finding": "参与者能利用间接反馈完成辨别，感觉皮层中可识别出机械手指的表征，并随训练进一步调整。",
+      "source": "https://www.nature.com/articles/s41467-026-79436-2",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79880-0",
+      "title": "Antigen-resolved remodeling of EBV-specific CD8⁺ T cell immunity in people with multiple sclerosis",
+      "zh": "多发性硬化患者的 EB 病毒特异性 CD8⁺ T 细胞反应随抗原而异",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "与对照相比，多发性硬化患者针对不同 EB 病毒抗原的免疫反应有何差异？",
+      "method": "按识别的抗原区分 CD8⁺ T 细胞，比较患者与对照的细胞特征和基因表达。",
+      "finding": "按抗原分析揭示了患者特有的免疫反应差异，部分细胞的表达模式与已知多发性硬化风险基因相关。",
+      "source": "https://www.nature.com/articles/s41467-026-79880-0",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1002/smll.77256",
+      "title": "Multifunctional CNT‐Based Platform for Enhanced Dopaminergic Differentiation and Electrochemical Dopamine Sensing From Human iPSC‐Derived Neurons",
+      "zh": "碳纳米管平台促进人 iPSC 来源神经元的多巴胺能分化，并可电化学检测多巴胺",
+      "journal": "Small",
+      "jif": 11.8,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "同一培养平台能否兼顾多巴胺能分化和递质释放检测？",
+      "method": "在碳纳米管基底培养人 iPSC 来源神经元，通过标志物染色、钙成像、电生理及电化学检测评估细胞。",
+      "finding": "碳纳米管组酪氨酸羟化酶与神经丝标记的重叠比例较高，平台还检测到了刺激依赖的多巴胺释放。",
+      "source": "https://doi.org/10.1002/smll.77256",
+      "jifSource": "https://www.bioxbio.com/journal/SMALL"
+    },
+    {
+      "doi": "10.1038/s41419-026-09453-y",
+      "title": "CDK4/6 inhibition stabilizes B7-H3 through the HSF1–HSPA8 axis and potentiates enoblituzumab-mediated NK-cell ADCC in diffuse midline gliomas",
+      "zh": "抑制 CDK4/6 通过 HSF1–HSPA8 稳定 B7-H3，增强自然杀伤细胞对弥漫性中线胶质瘤的抗体依赖性杀伤",
+      "journal": "Cell Death & Disease",
+      "jif": 12.1,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "抑制 CDK4/6 能否使弥漫性中线胶质瘤更容易受到针对 B7-H3 的抗体介导的免疫攻击？",
+      "method": "在胶质瘤模型中分析抑制 CDK4/6 后 B7-H3 的稳定性，并检测联合 enoblituzumab 时自然杀伤细胞的细胞毒作用。",
+      "finding": "抑制 CDK4/6 可通过 HSF1–HSPA8 通路稳定 B7-H3，使抗体介导的自然杀伤细胞杀伤作用增强。",
+      "source": "https://www.nature.com/articles/s41419-026-09453-y",
+      "jifSource": "https://www.nature.com/cddis/journal-information"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.032",
+      "title": "First-in-class positron emission tomography tracer for in vivo imaging of senescence",
+      "zh": "用于活体细胞衰老成像的新型 PET 示踪剂",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "aging"
+      ],
+      "backfilled": true,
+      "question": "能否用 PET 无创观察治疗后肿瘤内衰老细胞的空间分布？",
+      "method": "研究者在细胞和动物中评估靶向衰老相关 β-半乳糖苷酶的示踪剂 [¹⁸F]FPyGal，再将早期临床试验中的 PET 信号与组织学指标对照。",
+      "finding": "临床试验中期分析显示，PET 信号与组织学衰老标志相关，并揭示治疗后同一肿瘤内部的衰老程度存在明显差异。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.032",
+      "jifSource": "https://www.bioxbio.com/journal/CELL"
+    }
+  ],
+  "updatedAt": "2026-12-22T00:07:28Z"
+}

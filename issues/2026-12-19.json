@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "status": "partial",
-  "coverageNote": "九点复核补录 6 篇神经生物学原创研究，涉及 Aβ 相关睡眠障碍、LRRK2–APP 通路、术后认知障碍、胶质母细胞瘤及视网膜神经血管损伤。本期已核实 12 月 18 日首发研究 23 篇，其中神经生物学 20 篇、衰老 3 篇。其它主刊生物学尚无已核实条目。部分期刊日期查询仍受限，覆盖尚不完整。另有 1 篇 12 月 14 日首发的 Neuron 论文，已按原日期归档并单列补录。",
+  "coverageNote": "九点复核补录 6 篇神经生物学原创研究，涉及 Aβ 相关睡眠障碍、LRRK2–APP 通路、术后认知障碍、胶质母细胞瘤及视网膜神经血管损伤。本期已核实 12 月 18 日首发研究 24 篇，其中神经生物学 20 篇、衰老 4 篇。其它主刊生物学尚无已核实条目。部分期刊日期查询仍受限，覆盖尚不完整。另有 1 篇 12 月 14 日首发的 Neuron 论文，已按原日期归档并单列补录。12 月 22 日补录 Cell 的细胞衰老 PET 示踪研究。",
   "articles": [
     {
       "doi": "10.1186/s12951-026-05406-x",
@@ -417,7 +417,25 @@
       "source": "https://doi.org/10.1016/j.neuron.2026.11.012",
       "jifSource": "https://www.bioxbio.com/journal/NEURON",
       "backfill": true
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.032",
+      "title": "First-in-class positron emission tomography tracer for in vivo imaging of senescence",
+      "zh": "用于活体细胞衰老成像的新型 PET 示踪剂",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-18",
+      "groups": [
+        "aging"
+      ],
+      "backfilled": true,
+      "question": "能否用 PET 无创观察治疗后肿瘤内衰老细胞的空间分布？",
+      "method": "研究者在细胞和动物中评估靶向衰老相关 β-半乳糖苷酶的示踪剂 [¹⁸F]FPyGal，再将早期临床试验中的 PET 信号与组织学指标对照。",
+      "finding": "临床试验中期分析显示，PET 信号与组织学衰老标志相关，并揭示治疗后同一肿瘤内部的衰老程度存在明显差异。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.032",
+      "jifSource": "https://www.bioxbio.com/journal/CELL"
     }
   ],
-  "updatedAt": "2026-12-19T01:02:15Z"
+  "updatedAt": "2026-12-22T00:07:28Z"
 }
