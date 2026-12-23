@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "status": "partial",
-  "coverageNote": "已核实 12 月 21 日首次在线发表的原创研究 22 篇。神经生物学 21 篇，衰老 2 篇，其中细胞衰老蛋白预测痴呆风险的研究同时计入两栏。其它主刊生物学暂未核实到合格条目。部分 Crossref 查询受限，仍可能有遗漏。另列 1 篇 12 月 18 日首发的 Cell 研究，已补入 12 月 19 日刊。",
+  "coverageNote": "已核实 12 月 21 日首次在线发表的原创研究 26 篇。神经生物学 25 篇，衰老 4 篇，3 篇跨栏。12 月 23 日补录 4 篇。其它主刊生物学暂未核实到合格条目。部分 Crossref 查询受限，仍可能有遗漏。另列 1 篇 12 月 18 日首发的 Cell 研究，已补入 12 月 19 日刊。",
   "articles": [
     {
       "doi": "10.1038/s41514-026-00510-6",
@@ -54,6 +54,80 @@
       "finding": "整合图谱支持跨数据集对应细胞类型与脑区、推断未直接测量的空间表达，并探索特定脑区中的细胞间相互作用。",
       "source": "https://www.nature.com/articles/s41592-026-03322-4",
       "jifSource": "https://www.bioxbio.com/journal/NAT-METHODS"
+    },
+    {
+      "doi": "10.1186/s13024-026-01034-z",
+      "title": "Large-scale head-to-head comparison of on- and off-target profiles of [18F]Tauvid and [18F]MK6240 tau-PET in aging and Alzheimer’s disease",
+      "zh": "衰老与阿尔茨海默病中两种 tau PET 示踪剂的头对头比较",
+      "journal": "Molecular Neurodegeneration",
+      "jif": 19.6,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "两种示踪剂在正常老化和 AD 的哪些脑区读数一致，哪些部位容易受脱靶摄取影响？",
+      "method": "681 名参与者均接受两种 tau PET、Aβ PET 和 MRI，研究者在同一受试者内比较各脑区摄取。",
+      "finding": "两种示踪剂在 AD 相关脑区信号高度相关。Tauvid 在白质等区域摄取更高，MK6240 则在脑膜等区域更高，解读局部信号需考虑示踪剂差异。",
+      "source": "https://doi.org/10.1186/s13024-026-01034-z",
+      "jifSource": "https://link.springer.com/journal/13024",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1038/s41562-026-02581-7",
+      "title": "Population-specific brain charts reveal differences between Chinese and predominantly white participants from Europe, North America and Oceania",
+      "zh": "覆盖 0 至 100 岁的中国人群脑结构参照图谱揭示人群间轨迹差异",
+      "journal": "Nature Human Behaviour",
+      "jif": 18.8,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "现有脑结构参考曲线能多准确地描述中国人群不同年龄的脑形态？",
+      "method": "用中国 384 个中心、43,037 人的结构影像建立 296 项脑结构指标参照曲线，与欧美及大洋洲以白人为主的队列比较。",
+      "finding": "中国队列的联合皮层发育期较长，初级视觉皮层生长较快。采用本土常模提高了中国样本中典型表型预测和病理偏离识别的表现。",
+      "source": "https://www.nature.com/articles/s41562-026-02581-7",
+      "jifSource": "https://www.nature.com/nathumbehav/journal-impact",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1038/s41588-026-02878-3",
+      "title": "Polygenic risk for schizophrenia is associated with alternative polyadenylation as a molecular mechanism contributing to synaptic impairment",
+      "zh": "精神分裂症多基因风险与突触基因的可变多聚腺苷酸化有关",
+      "journal": "Nature Genetics",
+      "jif": 25.5,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "分散的遗传风险是否汇聚到一种影响突触功能的 RNA 调控过程？",
+      "method": "对患者及对照来源的诱导多能干细胞分化的皮层谷氨酸能神经元进行多组学分析，并在模型中改变 RNA 结合蛋白或 GRIA1 的转录本末端选择。",
+      "finding": "与风险相关的可变多聚腺苷酸化集中在一组突触基因中。调节 PTBP2 或改变 GRIA1 的末端选择会改变神经元网络活动。",
+      "source": "https://www.nature.com/articles/s41588-026-02878-3",
+      "jifSource": "https://www.nature.com/ng/journal-impact",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1186/s12974-026-04175-6",
+      "title": "Reduced tyrosine hydroxylase expression and sustained gliosis in the macaque substantia nigra following SARS-CoV-2 infection",
+      "zh": "猕猴感染新冠病毒后黑质酪氨酸羟化酶表达下降并伴持续胶质反应",
+      "journal": "Journal of Neuroinflammation",
+      "jif": 11.5,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "感染后的猕猴黑质是否存在持续的组织学改变？",
+      "method": "比较感染后不同时点与对照动物的黑质组织切片，测量多巴胺能神经元标志及胶质细胞反应。",
+      "finding": "黑质酪氨酸羟化酶免疫信号下降，并伴持续胶质反应。研究未直接测量多巴胺传递或运动功能。",
+      "source": "https://doi.org/10.1186/s12974-026-04175-6",
+      "jifSource": "https://link.springer.com/journal/12974",
+      "backfilled": true
     },
     {
       "doi": "10.1038/s41467-026-80672-9",
@@ -397,5 +471,5 @@
       "jifSource": "https://www.bioxbio.com/journal/CELL"
     }
   ],
-  "updatedAt": "2026-12-22T00:07:28Z"
+  "updatedAt": "2026-12-23T00:00:25Z"
 }

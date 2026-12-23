@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-23",
+  "status": "partial",
+  "coverageNote": "已核实 12 月 22 日首发原创研究 9 篇，其中神经生物学 8 篇、衰老 1 篇。其它主刊生物学暂未核实到合格条目。部分 Crossref 查询和 PubMed 批次受限，覆盖不全。另列 4 篇 12 月 21 日首发研究，已补入 12 月 22 日刊。",
+  "articles": [
+    {
+      "doi": "10.1186/s13024-026-01011-6",
+      "title": "Alpha-synuclein co-pathology in Alzheimer’s disease drives tau accumulation",
+      "zh": "阿尔茨海默病合并 α-突触核蛋白病理与 tau 积累有关",
+      "journal": "Molecular Neurodegeneration",
+      "jif": 19.6,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "α-突触核蛋白病理能否解释部分 AD 患者较重的 tau 负担？",
+      "method": "结合人脑尸检、遗传与转录组分析、人源神经元和类器官实验，并与 ADNI 队列的脑脊液和 tau PET 对照。",
+      "finding": "共病理组织中 tau 增多，部分兴奋性神经元的 MAPT 转录本升高。模型中提高 SNCA 表达也使 MAPT 增多；人群中种子扩增检测阳性与较高的 tau PET 负担相关。",
+      "source": "https://doi.org/10.1186/s13024-026-01011-6",
+      "jifSource": "https://link.springer.com/journal/13024"
+    },
+    {
+      "doi": "10.1038/s41467-026-81356-0",
+      "title": "Biphasic plasma p-tau217 and eMTBR-tau243 framework for tau PET topography and prognosis in alzheimer’s disease",
+      "zh": "联合两种血浆 tau 标志物评估阿尔茨海默病脑内 tau 分布和认知预后",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "当脑内 tau 负担较高时，第二种血液指标能否补充 p-tau217 的预后信息？",
+      "method": "在 1,769 人的主队列和 2,870 人的验证队列中，用血浆标志物划分状态，并在有相应数据的参与者中比较 tau PET 和认知随访。",
+      "finding": "在较高 tau 负担下，eMTBR-tau243 升高更陡。聚集相关状态与新皮层 tau PET 阳性和更快的认知下降相关。这两类状态来自横断面分组。",
+      "source": "https://www.nature.com/articles/s41467-026-81356-0",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41514-026-00626-9",
+      "title": "Spatially resolved proteomics reveals zonally structured transcriptome–proteome decoupling in the aging human adrenal cortex",
+      "zh": "空间蛋白质组揭示人肾上腺皮质衰老时分区特异的转录与蛋白变化",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "aging"
+      ],
+      "question": "为什么肾上腺产生雄激素的能力随年龄降低，而不同皮质层受影响的程度各异？",
+      "method": "比较年轻与年长男性供体各一例的肾上腺分区蛋白图谱，并与人群转录组及猕猴样本对照。",
+      "finding": "年长供体皮质内层的多种类固醇合成和胆固醇摄取蛋白较少。部分变化未见于 RNA 水平。人组织空间图谱每组仅一例，年龄效应仍需更大样本验证。",
+      "source": "https://www.nature.com/articles/s41514-026-00626-9",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41421-026-00944-y",
+      "title": "Cav3.1-mediated long-lasting low-threshold spiking in laterodorsal tegmental glutamatergic neurons drives anxiety hyperarousal",
+      "zh": "背外侧被盖核谷氨酸能神经元的 Cav3.1 依赖性放电参与焦虑性过度觉醒",
+      "journal": "Cell Discovery",
+      "jif": 16.9,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "慢性应激如何改变脑干放电，使小鼠持续处于过度觉醒状态？",
+      "method": "研究者记录应激小鼠背外侧被盖核的细胞电活动，并用光遗传学及 Cav3.1 敲低检验放电与行为的联系。",
+      "finding": "发生持续低阈值放电的谷氨酸能神经元比例由 44% 增至 76%；降低 Cav3.1 表达减弱了持续去极化和过度觉醒表现。",
+      "source": "https://www.nature.com/articles/s41421-026-00944-y",
+      "jifSource": "https://www.nature.com/celldisc/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80637-y",
+      "title": "Decoding autosomal random monoallelic expression in mouse olfactory sensory neurons by allele-specific single-cell multi-omic sequencing",
+      "zh": "单细胞多组学解析小鼠嗅觉神经元的随机单等位基因表达",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "嗅觉感觉神经元中，有多少常染色体基因只表达随机选中的一个等位基因？",
+      "method": "研究者以单细胞多组学数据区分两个亲本来源的等位基因，分析小鼠嗅觉感觉神经元。",
+      "finding": "研究将约 2.8% 的基因识别为随机单等位基因表达基因，揭示了这些神经元之间的一项分子差异。",
+      "source": "https://www.nature.com/articles/s41467-026-80637-y",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80539-z",
+      "title": "Posterior cingulate cortex-centered default mode network dynamics encode shared affective appraisal during narrative comprehension",
+      "zh": "理解同一段叙事时，后扣带皮层网络的同步与共同情感体验相关",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "观众对同一段叙事形成相似感受时，哪些脑网络会同步变化？",
+      "method": "两项独立研究比较观看叙事时的情感评价、默认模式网络的跨个体同步性和后扣带皮层的功能连接。",
+      "finding": "情感评价越趋同，默认模式网络的活动同步性也相应变化；个人评价与群体典型轨迹的吻合度还与后扣带皮层连接模式有关。",
+      "source": "https://www.nature.com/articles/s41467-026-80539-z",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1021/acsnano.6c17012",
+      "title": "Respiration-Synchronized Bioelectronic System Restores Hypoglossal Neuromuscular Function under Chronic Intermittent Hypoxia",
+      "zh": "呼吸同步的生物电子装置改善慢性间歇性缺氧后的舌下神经肌肉功能",
+      "journal": "ACS Nano",
+      "jif": 17.3,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否利用胸廓运动供能，使舌下神经刺激随呼吸同步，改善缺氧后的功能损伤？",
+      "method": "在施旺细胞和慢性间歇性缺氧大鼠中，研究者评估自供能刺激装置对细胞反应、神经功能和颏舌肌收缩的影响。",
+      "finding": "刺激促进施旺细胞迁移及神经营养因子分泌；在大鼠中部分恢复神经和肌肉功能，并减少呼吸间隔过长的发生。",
+      "source": "https://doi.org/10.1021/acsnano.6c17012",
+      "jifSource": "https://pubs.acs.org/journal/acsnano"
+    },
+    {
+      "doi": "10.1038/s41467-026-79343-6",
+      "title": "Morphological, molecular, and behavioral characterization of a ganglion-like oral nerve ring in the sea anemone Nematostella vectensis",
+      "zh": "海葵口部具有类似神经节的神经环，参与吞咽启动",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "海葵的弥散神经系统中，是否存在协调进食的局部结构？",
+      "method": "研究者结合口部形态观察、神经标志物定位及 GABA 受体亚基缺失后的进食行为测量。",
+      "finding": "海葵口部有神经细胞集中的环状结构。缺失一个 GABA 受体亚基的个体仍能抓住食物，但开始吞咽的时间推迟。",
+      "source": "https://www.nature.com/articles/s41467-026-79343-6",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-80272-7",
+      "title": "Native morphology and composition of large-dense-core-vesicles in adrenergic and noradrenergic neuroendocrine cells by cryo-electron tomography",
+      "zh": "冷冻电子断层成像揭示两类神经内分泌细胞分泌囊泡的天然结构",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "肾上腺素和去甲肾上腺素分泌细胞的囊泡结构与释放速度有何联系？",
+      "method": "研究者对小鼠肾上腺嗜铬细胞进行冷冻电子断层成像，并用电化学记录测量单个囊泡释放儿茶酚胺的过程。",
+      "finding": "两类细胞的囊泡内部密度和分布不同。单次释放量和释放频率相近，但去甲肾上腺素细胞的释放信号上升较慢、持续较久。",
+      "source": "https://www.nature.com/articles/s41467-026-80272-7",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1186/s13024-026-01034-z",
+      "title": "Large-scale head-to-head comparison of on- and off-target profiles of [18F]Tauvid and [18F]MK6240 tau-PET in aging and Alzheimer’s disease",
+      "zh": "衰老与阿尔茨海默病中两种 tau PET 示踪剂的头对头比较",
+      "journal": "Molecular Neurodegeneration",
+      "jif": 19.6,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "两种示踪剂在正常老化和 AD 的哪些脑区读数一致，哪些部位容易受脱靶摄取影响？",
+      "method": "681 名参与者均接受两种 tau PET、Aβ PET 和 MRI，研究者在同一受试者内比较各脑区摄取。",
+      "finding": "两种示踪剂在 AD 相关脑区信号高度相关。Tauvid 在白质等区域摄取更高，MK6240 则在脑膜等区域更高，解读局部信号需考虑示踪剂差异。",
+      "source": "https://doi.org/10.1186/s13024-026-01034-z",
+      "jifSource": "https://link.springer.com/journal/13024",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1038/s41562-026-02581-7",
+      "title": "Population-specific brain charts reveal differences between Chinese and predominantly white participants from Europe, North America and Oceania",
+      "zh": "覆盖 0 至 100 岁的中国人群脑结构参照图谱揭示人群间轨迹差异",
+      "journal": "Nature Human Behaviour",
+      "jif": 18.8,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "现有脑结构参考曲线能多准确地描述中国人群不同年龄的脑形态？",
+      "method": "用中国 384 个中心、43,037 人的结构影像建立 296 项脑结构指标参照曲线，与欧美及大洋洲以白人为主的队列比较。",
+      "finding": "中国队列的联合皮层发育期较长，初级视觉皮层生长较快。采用本土常模提高了中国样本中典型表型预测和病理偏离识别的表现。",
+      "source": "https://www.nature.com/articles/s41562-026-02581-7",
+      "jifSource": "https://www.nature.com/nathumbehav/journal-impact",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1038/s41588-026-02878-3",
+      "title": "Polygenic risk for schizophrenia is associated with alternative polyadenylation as a molecular mechanism contributing to synaptic impairment",
+      "zh": "精神分裂症多基因风险与突触基因的可变多聚腺苷酸化有关",
+      "journal": "Nature Genetics",
+      "jif": 25.5,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "分散的遗传风险是否汇聚到一种影响突触功能的 RNA 调控过程？",
+      "method": "对患者及对照来源的诱导多能干细胞分化的皮层谷氨酸能神经元进行多组学分析，并在模型中改变 RNA 结合蛋白或 GRIA1 的转录本末端选择。",
+      "finding": "与风险相关的可变多聚腺苷酸化集中在一组突触基因中。调节 PTBP2 或改变 GRIA1 的末端选择会改变神经元网络活动。",
+      "source": "https://www.nature.com/articles/s41588-026-02878-3",
+      "jifSource": "https://www.nature.com/ng/journal-impact",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1186/s12974-026-04175-6",
+      "title": "Reduced tyrosine hydroxylase expression and sustained gliosis in the macaque substantia nigra following SARS-CoV-2 infection",
+      "zh": "猕猴感染新冠病毒后黑质酪氨酸羟化酶表达下降并伴持续胶质反应",
+      "journal": "Journal of Neuroinflammation",
+      "jif": 11.5,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "感染后的猕猴黑质是否存在持续的组织学改变？",
+      "method": "比较感染后不同时点与对照动物的黑质组织切片，测量多巴胺能神经元标志及胶质细胞反应。",
+      "finding": "黑质酪氨酸羟化酶免疫信号下降，并伴持续胶质反应。研究未直接测量多巴胺传递或运动功能。",
+      "source": "https://doi.org/10.1186/s12974-026-04175-6",
+      "jifSource": "https://link.springer.com/journal/12974",
+      "backfilled": true
+    }
+  ],
+  "updatedAt": "2026-12-23T00:00:25Z"
+}
