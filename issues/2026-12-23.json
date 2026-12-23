@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "status": "partial",
-  "coverageNote": "已核实 12 月 22 日首发原创研究 9 篇，其中神经生物学 8 篇、衰老 1 篇。其它主刊生物学暂未核实到合格条目。部分 Crossref 查询和 PubMed 批次受限，覆盖不全。另列 4 篇 12 月 21 日首发研究，已补入 12 月 22 日刊。",
+  "coverageNote": "已核实 12 月 22 日首次在线发表的原创研究 13 篇，其中神经生物学 12 篇、衰老 1 篇。早间复核补录 4 篇，涉及戒断期间的缰核连接、视神经脊髓炎中的 FKBP51、缺血性卒中中的线粒体保护及乙型脑炎模型中的 CD73。其它主刊生物学暂未核实到合格条目。部分 Crossref 查询仍受限，覆盖不全。往日补录另列 4 篇，均于 12 月 21 日首发，已归入 12 月 22 日刊。",
   "articles": [
     {
       "doi": "10.1186/s13024-026-01011-6",
@@ -157,6 +157,78 @@
       "jifSource": "https://www.nature.com/ncomms/journal-impact"
     },
     {
+      "doi": "10.1093/brain/awag454",
+      "title": "Habenular functional connectivity plasticity during abstinence in substance use disorders",
+      "zh": "戒断期间缰核功能连接的变化与物质渴求有关",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "戒断八个月后，物质使用障碍患者的缰核连接是否改变？这些变化是否与渴求减轻有关？",
+      "method": "用静息态功能磁共振比较患者与健康对照，并随访 45 名甲基苯丙胺使用障碍患者和 36 名海洛因使用障碍患者。",
+      "finding": "两组均有缰核与纹状体、丘脑的连接异常。戒断后部分连接趋近对照水平，缰核与尾状核连接的变化与渴求变化相关。",
+      "source": "https://doi.org/10.1093/brain/awag454",
+      "jifSource": "https://academic.oup.com/brain/pages/About",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1186/s12974-026-04178-3",
+      "title": "FKBP51 is a druggable checkpoint of neutrophil–driven neuroinflammation in neuromyelitis optica spectrum disorder",
+      "zh": "中性粒细胞 FKBP51 放大视神经脊髓炎谱系病的神经炎症",
+      "journal": "Journal of Neuroinflammation",
+      "jif": 11.5,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "抑制 FKBP51 能否减轻中性粒细胞引起的中枢神经组织损伤？",
+      "method": "分析患者骨髓、血液和脑脊液的单细胞数据及流式细胞数据，并在小鼠模型中比较药物抑制与中性粒细胞特异性基因敲除的作用。",
+      "finding": "患者中性粒细胞的 FKBP51 表达升高。在小鼠中，抑制 FKBP51 减轻了炎症、脱髓鞘和 MRI 可见病灶，细胞特异性敲除也缩小了病灶。",
+      "source": "https://link.springer.com/article/10.1186/s12974-026-04178-3",
+      "jifSource": "https://link.springer.com/journal/12974",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1186/s12951-026-05397-9",
+      "title": "Pathogen-inspired brain-targeted ellagic acid nanotherapy enables OPA1-dependent mitochondrial rescue in ischemic stroke",
+      "zh": "脑靶向鞣花酸纳米制剂在缺血性卒中模型中改善线粒体功能",
+      "journal": "Journal of Nanobiotechnology",
+      "jif": 15,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "鞣花酸能否到达缺血脑组织并通过线粒体蛋白 OPA1 减轻损伤？",
+      "method": "研究者在血脑屏障模型和卒中动物模型中评估药物分布、线粒体结构和神经功能，并用蛋白靶点分析检验 OPA1 的作用。",
+      "finding": "制剂提高了鞣花酸在缺血脑区的蓄积，改善线粒体结构，并减轻梗死、水肿和神经功能损伤。多种靶点分析提示 OPA1 参与其中。",
+      "source": "https://link.springer.com/article/10.1186/s12951-026-05397-9",
+      "jifSource": "https://link.springer.com/journal/12951",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1186/s12964-026-03449-z",
+      "title": "Engineered CD73-extracellular vesicles restore purinergic homeostasis and suppress NLRP3 inflammasome activation in Japanese encephalitis virus neuroinflammation",
+      "zh": "富含 CD73 的细胞外囊泡减轻乙型脑炎模型中的神经炎症",
+      "journal": "Cell Communication and Signaling",
+      "jif": 11.6,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "恢复细胞外嘌呤代谢平衡能否减轻乙型脑炎中的神经元损伤？",
+      "method": "在神经细胞和动物模型中比较治疗前后细胞外 ATP、小胶质细胞反应、炎症小体活性和神经元损伤。",
+      "finding": "富含 CD73 的囊泡降低了细胞外 ATP 水平，减弱了 NLRP3 炎症小体及小胶质细胞反应，并减轻了模型中的神经毒性。",
+      "source": "https://link.springer.com/article/10.1186/s12964-026-03449-z",
+      "jifSource": "https://link.springer.com/journal/12964",
+      "backfilled": true
+    },
+    {
       "doi": "10.1186/s13024-026-01034-z",
       "title": "Large-scale head-to-head comparison of on- and off-target profiles of [18F]Tauvid and [18F]MK6240 tau-PET in aging and Alzheimer’s disease",
       "zh": "衰老与阿尔茨海默病中两种 tau PET 示踪剂的头对头比较",
@@ -231,5 +303,5 @@
       "backfilled": true
     }
   ],
-  "updatedAt": "2026-12-23T00:00:25Z"
+  "updatedAt": "2026-12-23T01:03:19Z"
 }
