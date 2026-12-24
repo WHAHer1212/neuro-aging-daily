@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "status": "partial",
-  "coverageNote": "已核实 12 月 23 日首次在线发表的原创研究 22 篇，其中神经生物学 14 篇、衰老 3 篇，其它生物学 5 篇均来自 Nature 主刊。部分 Crossref 查询受限，且期刊官网与数据库的收录存在时差；本期仅统计已核实条目。",
+  "coverageNote": "已核实 12 月 23 日首次在线发表的原创研究 29 篇，其中神经生物学 21 篇、衰老 3 篇、其它生物学 5 篇（均来自 Nature 主刊）。今晨复核补录 7 篇：SNCA-AS1 与突触功能、成年鱼脑图谱、AI 睡眠分期、仿生膝感觉与控制、光控膈神经刺激、硬脑膜动静脉瘘分级、视网膜移植细胞追踪。部分 Crossref 查询受限，数据库收录仍可能滞后，本期标记为 partial。",
   "articles": [
     {
       "doi": "10.1038/s41586-026-11451-1",
@@ -293,6 +293,132 @@
       "jifSource": "https://www.bioxbio.com/journal/STROKE"
     },
     {
+      "doi": "10.1038/s41419-026-09511-5",
+      "title": "SNCA-AS1: a multi-layered regulator of α-synuclein and synaptic integrity with implications for synucleinopathies",
+      "zh": "长链非编码 RNA SNCA-AS1 如何调控 α-突触核蛋白及突触功能",
+      "journal": "Cell Death & Disease",
+      "jif": 12.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "SNCA-AS1 能否同时影响 α-突触核蛋白的水平和多巴胺能神经元的突触功能？",
+      "method": "研究者检测 RNA 稳定性、蛋白释放和突触囊泡功能，并将过表达 SNCA-AS1 或 SNCA 后的转录变化与帕金森病患者死后脑组织数据比较。",
+      "finding": "SNCA-AS1 稳定了 SNCA mRNA，增加了 α-突触核蛋白的含量和释放。它也降低了包括 CPLX2 在内的部分突触前转录本的稳定性，并改变囊泡停靠与回收。部分转录变化与患者脑组织方向一致。",
+      "source": "https://www.nature.com/articles/s41419-026-09511-5",
+      "jifSource": "https://www.nature.com/cddis/journal-information",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1038/s41592-026-03351-z",
+      "title": "Multimodal reference brain atlas of adult Danionella cerebrum",
+      "zh": "成年透明小型鱼 Danionella cerebrum 的多模态参考脑图谱",
+      "journal": "Nature Methods",
+      "jif": 28.2,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "怎样在不同个体间对齐成年鱼的神经解剖、基因表达与脑活动？",
+      "method": "研究者用 21 条成年鱼构建平均脑模板，结合神经纤维束成像、29 个标记基因的表达，以及视觉和听觉刺激诱发的神经活动进行配准。",
+      "finding": "团队划分出 203 个脑区，并发现雌雄鱼在部分前脑、小脑和后脑区域的体积上存在明显差异。公开图谱可用于将活体活动信号定位到具体脑区。",
+      "source": "https://www.nature.com/articles/s41592-026-03351-z",
+      "jifSource": "https://www.nature.com/nmeth/journal-impact",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1002/adma.76231",
+      "title": "Dendritic Structured Pressure Sensor Network for Sleep Health Management",
+      "zh": "用树枝状压力传感网络监测睡眠并判读睡眠分期",
+      "journal": "Advanced Materials",
+      "jif": 29.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "床单采集的压力信号能否用于识别睡眠阶段？",
+      "method": "研究者将 120 个自供能压力传感器织入床单，采集整夜体位、活动和心肺信号，用 AI 进行睡眠分期，并与脑电分期对照。",
+      "finding": "床单可同时记录多种生理信号。与脑电参照相比，模型的睡眠分期准确率约为 78%。",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76231",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/15214095",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1126/scitranslmed.aed4502",
+      "title": "Neuromuscular revision and training facilitate control and embodiment of a bionic knee prosthesis",
+      "zh": "神经肌肉重建与训练改善仿生膝关节的控制和身体归属感",
+      "journal": "Science Translational Medicine",
+      "jif": 15.6,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "重建残肢肌肉间的拮抗关系，能否改善对仿生膝关节的感觉和控制？",
+      "method": "两位大腿截肢者在神经肌肉重建术前后使用同一类仿生膝开展训练。研究者记录感觉传入、皮层活动、动作表现及主观体验。",
+      "finding": "两人术后均表现出更强的本体感觉传入和感觉运动相关皮层反应，起立、上楼时的控制也有改善。样本只有两人，训练反应存在个体差异。",
+      "source": "https://www.science.org/doi/10.1126/scitranslmed.aed4502",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-translational-medicine-14113",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1038/s41467-026-81314-w",
+      "title": "Bioresorbable bioelectronic stimulation systems that use light for power and control",
+      "zh": "以光供能并控制的可吸收生物电子刺激器",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "同一个可吸收光伏元件能否为植入式刺激器供电，并控制外周神经刺激波形？",
+      "method": "研究者制作硅光伏刺激器，测量近红外光下的输出和温升，并在动物模型中测试膈神经刺激及心脏起搏。",
+      "finding": "通过调节光照即可控制输出波形。动物实验中，刺激膈神经可驱动膈肌收缩，验证了对外周运动神经的无线控制。",
+      "source": "https://www.nature.com/articles/s41467-026-81314-w",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1161/STROKEAHA.126.057894",
+      "title": "CAVE Classification Predicts Risk of Aggressive Natural History in Cranial Dural Arteriovenous Fistulas: A CONDOR Study",
+      "zh": "CAVE 分级预测颅内硬脑膜动静脉瘘治疗前的出血或神经功能缺损风险",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "结合静脉引流、静脉扩张和初诊表现，能否区分颅内硬脑膜动静脉瘘患者的自然病程风险？",
+      "method": "研究者回顾多中心 CONDOR 登记中的 1,599 名患者，按 CAVE 分级比较治疗前发生颅内出血或非出血性神经功能缺损的风险。",
+      "finding": "58 人发生结局事件。CAVE 每升一级，危险比为 1.43；初诊时已有出血或缺损者的风险更集中在早期，伴静脉扩张者的风险持续较久。",
+      "source": "https://www.ahajournals.org/doi/10.1161/STROKEAHA.126.057894",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/stroke-404",
+      "backfilled": true
+    },
+    {
+      "doi": "10.1002/adma.76191",
+      "title": "Nuclear‐Targeting Gold Nanochains Enable Year‐Long Multimodal Tracking of Stem Cells",
+      "zh": "靶向细胞核的金纳米链支持长期追踪视网膜移植细胞",
+      "journal": "Advanced Materials",
+      "jif": 29.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "在视网膜退行性病变中，能否长期追踪移植的视网膜色素上皮细胞？",
+      "method": "研究者用带核定位肽的金纳米链标记人诱导多能干细胞来源的视网膜色素上皮细胞，移植到视网膜退变兔模型，并用多种成像方法随访。",
+      "finding": "光声显微成像在 12 个月时仍能检出标记信号。细胞实验中，标记后仍保有部分上皮屏障和分泌功能。",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76191",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/15214095",
+      "backfilled": true
+    },
+    {
       "doi": "10.1038/s41586-026-11564-7",
       "title": "Defective human somitogenesis in the absence of HOX genes",
       "zh": "缺失全部 HOX 基因后，人源体节模型无法形成上皮性体节",
@@ -378,5 +504,5 @@
       "jifSource": "https://www.nature.com/nature/journal-impact"
     }
   ],
-  "updatedAt": "2026-12-24T00:03:10Z"
+  "updatedAt": "2026-12-24T01:10:16Z"
 }
