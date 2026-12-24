@@ -1,0 +1,382 @@
+{
+  "date": "2026-12-24",
+  "status": "partial",
+  "coverageNote": "已核实 12 月 23 日首次在线发表的原创研究 22 篇，其中神经生物学 14 篇、衰老 3 篇，其它生物学 5 篇均来自 Nature 主刊。部分 Crossref 查询受限，且期刊官网与数据库的收录存在时差；本期仅统计已核实条目。",
+  "articles": [
+    {
+      "doi": "10.1038/s41586-026-11451-1",
+      "title": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis",
+      "zh": "ZIP-3 将内体回收与 ATFS-1 调控的细胞外蛋白质稳态联系起来",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "细胞如何感知 Aβ 等细胞外蛋白的聚集，并启动清除反应？",
+      "method": "研究者在线虫中分析 Aβ 聚集、内体运输与应激转录的联系，并检验哺乳动物细胞中相应的线粒体应激通路。",
+      "finding": "Aβ 聚集干扰内体回收，促使 ZIP-3 降解，从而解除对 ATFS-1 的抑制。应答涉及内体回收基因和帮助清除细胞外聚集物的分泌蛋白。",
+      "source": "https://www.nature.com/articles/s41586-026-11451-1",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1186/s12974-026-04167-6",
+      "title": "Chronic aeroallergen exposure exacerbates Alzheimer’s-like pathology in a sex-dependent manner",
+      "zh": "长期接触空气过敏原加重雌性 5xFAD 小鼠的淀粉样病理",
+      "journal": "Journal of Neuroinflammation",
+      "jif": 11.5,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "过敏性气道炎症是否影响阿尔茨海默病模型的脑病理？",
+      "method": "比较接触常见空气过敏原的雌雄 5xFAD 及野生型小鼠，测量气道炎症、额叶斑块和胶质细胞反应。",
+      "finding": "雌雄小鼠均出现气道炎症，但斑块负担、斑块周围 BACE1 积累和胶质反应的加重主要出现在雌性 5xFAD 小鼠。",
+      "source": "https://doi.org/10.1186/s12974-026-04167-6",
+      "jifSource": "https://link.springer.com/journal/12974"
+    },
+    {
+      "doi": "10.1038/s41467-026-81030-5",
+      "title": "Tau-PET identifies clinical progression trajectories in patients with suspected progressive supranuclear palsy",
+      "zh": "tau PET 有助于判断疑似进行性核上性麻痹患者后续的诊断走向",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "基线 tau PET 能否帮助区分临床表现相似、诊断尚不确定的患者？",
+      "method": "德国三家医院对 232 名患者进行临床检查和动态 tau PET，并于 12 至 24 个月后重新评估诊断。",
+      "finding": "基线 PET 阳性者中有 72% 在随访时达到更高的诊断确定度，阴性者中为 10%。这反映诊断分类的变化，不能直接换算为疾病恶化速度。",
+      "source": "https://www.nature.com/articles/s41467-026-81030-5",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11327-4",
+      "title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
+      "zh": "树突平台电位驱动新皮层的快速可塑性与学习",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "一次树突平台电位能否改变感觉表征并影响联结学习？",
+      "method": "研究者记录并操控初级视觉皮层第五层锥体神经元的树突活动，观察视觉表征及刺激与奖励的联结学习。",
+      "finding": "平台电位可在单次事件后改变感觉表征，并参与刺激与奖励之间联结的形成。",
+      "source": "https://www.nature.com/articles/s41586-026-11327-4",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s43587-026-01293-x",
+      "title": "Adipose mitochondrial functional enhancement via DsbA-L rewires systemic aging through an adipokine-mediated longevity pathway",
+      "zh": "增强脂肪组织线粒体功能通过脂肪因子通路改善小鼠健康并延长寿命",
+      "journal": "Nature Aging",
+      "jif": 25,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "aging"
+      ],
+      "question": "单独改善脂肪组织线粒体功能，能否影响全身衰老？",
+      "method": "在小鼠脂肪组织中提高 DsbA-L 表达，测量代谢、认知与寿命，并结合脂肪因子分析和果蝇遗传实验。",
+      "finding": "小鼠的代谢与认知功能改善、寿命延长，循环 Serpina3m 升高。人类百岁老人中的相关观察尚不能证明同样的干预可延长人的寿命。",
+      "source": "https://www.nature.com/articles/s43587-026-01293-x",
+      "jifSource": "https://www.nature.com/nataging/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41514-026-00601-4",
+      "title": "Inferring accumulation times of mitochondrial DNA deletion mutants from cross-sectional single-cell data: Application to Tabula Muris Senis",
+      "zh": "利用单细胞图谱估算衰老小鼠肌细胞中线粒体 DNA 缺失突变的扩增时间",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "aging"
+      ],
+      "question": "一个新出现的线粒体 DNA 缺失突变需要多久才能在单个细胞内占优势？",
+      "method": "从不同年龄小鼠的肢体肌肉单细胞转录组提取缺失信号，并以随机出生–死亡模型拟合突变扩增过程。",
+      "finding": "ND5 和 ND6 区域的缺失与更高的异质性比例相关。模型估计，从突变出现到接近占据整个细胞内线粒体 DNA 群体，平均约需三个月。",
+      "source": "https://www.nature.com/articles/s41514-026-00601-4",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41514-026-00609-w",
+      "title": "Functional and metabolic burden in cardiovascular disease and mortality across four ageing cohorts",
+      "zh": "四个衰老队列中，活动功能与代谢负担共同提示心血管病和死亡风险",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "aging"
+      ],
+      "question": "日常活动或行动受限能否提供代谢指标之外的风险信息？",
+      "method": "合并四个队列中 149,723 名至少 45 岁的成人，按基线代谢问题及活动功能受限情况分组随访。",
+      "finding": "与两类负担均低者相比，两类负担均高者首次报告心血管病的校正风险比为 2.09，在观察到心血管病前死亡的风险比为 1.55。",
+      "source": "https://www.nature.com/articles/s41514-026-00609-w",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11435-1",
+      "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+      "zh": "树突平台电位诱发可塑性，快速改变新皮层网络活动",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "高阶视觉皮层中的神经元能在多短的时间内改变对刺激的反应？",
+      "method": "在小鼠高阶视觉皮层中诱发树突平台电位，并比较诱发前后神经元对感觉输入的反应。",
+      "finding": "树突平台电位快速改变了感觉反应，支持这类可塑性在行为时间尺度上重塑皮层表征。",
+      "source": "https://www.nature.com/articles/s41586-026-11435-1",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11469-5",
+      "title": "A neural clock underlying an auditory memory",
+      "zh": "鸣禽听觉记忆背后的神经时钟",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "鸣禽如何记住并按正确节奏重现听过的歌？",
+      "method": "幼鸟聆听示范歌声时，研究者短暂冷却 HVC，记录其神经活动，并用计算模型检验记忆形成机制。",
+      "finding": "聆听时冷却 HVC 的幼鸟后来模仿得更快。神经记录显示，HVC 对示范歌声的选择性随学习增强，支持它参与听觉记忆的计时。",
+      "source": "https://www.nature.com/articles/s41586-026-11469-5",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41467-026-79766-1",
+      "title": "Strong excitatory-inhibitory connectivity enables dynamic functional interactions in modular cortex",
+      "zh": "强抑制连接使视觉皮层能随输入强度切换放大和抑制",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "同一对功能相关的皮层神经元为什么能在不同条件下表现出相反的相互作用？",
+      "method": "在雪貂视觉皮层逐个光刺激神经元并记录邻近细胞群，再通过网络模型和抑制性细胞刺激检验机制。",
+      "finding": "在功能耦合的神经元之间，弱输入时刺激增强伙伴细胞活动，强输入时转为抑制；较强的抑制性连接可以解释这一反转。",
+      "source": "https://www.nature.com/articles/s41467-026-79766-1",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1093/brain/awag458",
+      "title": "Transient parabrachial-lateral hypothalamic signalling contributes to persistent cold-selective allodynia",
+      "zh": "短暂激活臂旁核至外侧下丘脑通路可产生持续冷痛觉超敏",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "短暂的中枢神经活动如何使无害的凉刺激长期引起疼痛？",
+      "method": "在小鼠中操控臂旁核至外侧下丘脑投射，同时测量冷、热和机械刺激反应，并检验 CGRP 信号的作用。",
+      "finding": "短暂激活该通路可产生持续超过一个月的冷痛觉超敏，热和机械敏感性未同步改变。阻断局部 CGRP 受体可预防该表型。",
+      "source": "https://doi.org/10.1093/brain/awag458",
+      "jifSource": "https://academic.oup.com/brain/pages/About"
+    },
+    {
+      "doi": "10.1093/brain/awag452",
+      "title": "Pre-diagnostic Epstein-Barr virus DNA detection and risk of multiple sclerosis",
+      "zh": "确诊前血中检出 EB 病毒 DNA 与随后发生多发性硬化相关",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "多发性硬化确诊前数年，患者血中是否已更常检出 EB 病毒 DNA？",
+      "method": "在英国生物样本库开展匹配病例对照分析，并在约 40 万人的队列中检验基线检测结果与随后确诊的关系。",
+      "finding": "后来确诊者在诊断前的检出率为 20.0%，匹配对照为 13.5%；全队列校正后的风险比为 1.37。",
+      "source": "https://doi.org/10.1093/brain/awag452",
+      "jifSource": "https://academic.oup.com/brain/pages/About"
+    },
+    {
+      "doi": "10.1186/s12974-026-04163-w",
+      "title": "NMU exacerbates subarachnoid hemorrhage-induced acute lung injury by activating ILC2",
+      "zh": "神经肽 NMU 通过激活 ILC2 加重蛛网膜下腔出血后的急性肺损伤",
+      "journal": "Journal of Neuroinflammation",
+      "jif": 11.5,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "脑出血如何通过神经与免疫信号引起肺损伤？",
+      "method": "分析患者血浆和脑脊液，结合小鼠肺单细胞转录组、受体阻断及基因敲除，检验 NMU 与肺部免疫反应。",
+      "finding": "患者 NMU 水平升高。小鼠中 NMU 激活肺部第二类固有淋巴细胞并加重组织损伤，敲除 NMUR1 改善了氧合。",
+      "source": "https://doi.org/10.1186/s12974-026-04163-w",
+      "jifSource": "https://link.springer.com/journal/12974"
+    },
+    {
+      "doi": "10.1126/scitranslmed.aea9782",
+      "title": "A subtype of endothelial cells promotes tertiary lymphoid structure formation and pathogenesis in cerebral cavernous malformations",
+      "zh": "一类内皮细胞促进脑海绵状血管畸形内的淋巴样结构形成",
+      "journal": "Science Translational Medicine",
+      "jif": 15.6,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "脑海绵状血管畸形中的异常内皮细胞如何影响局部免疫环境？",
+      "method": "结合患者病灶单细胞测序、组织学和内皮细胞特异性基因敲除小鼠，并在 105 名患者中分析病理与临床特征。",
+      "finding": "含三级淋巴样结构的病灶与更高病灶负担及亚急性脑出血相关。在小鼠中抑制淋巴毒素 β 受体减缓了病灶进展。",
+      "source": "https://doi.org/10.1126/scitranslmed.aea9782",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-translational-medicine-14113"
+    },
+    {
+      "doi": "10.1021/acsnano.6c16901",
+      "title": "Loosely Packed Molecular Rotor toward Optimized NIR-II Metal Nanotheranostics for Full-Course Glioblastoma Management",
+      "zh": "以松散堆积的分子转子实现胶质母细胞瘤成像和术后治疗",
+      "journal": "ACS Nano",
+      "jif": 17.3,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否用同一平台辅助脑肿瘤切除，并控制术后残留病灶？",
+      "method": "在原位胶质母细胞瘤模型中评估近红外二区荧光引导切除、光热治疗和局部免疫反应。",
+      "finding": "平台支持实时肿瘤成像，同时减轻术后复发。接受该组合治疗的模型小鼠在第 100 天均存活，疗效仍需临床验证。",
+      "source": "https://doi.org/10.1021/acsnano.6c16901",
+      "jifSource": "https://pubs.acs.org/journal/acsnano"
+    },
+    {
+      "doi": "10.1161/STROKEAHA.126.057499",
+      "title": "Determination of Brain Tissue Fate and Lesion Reversibility Using Quantitative Diffusion and Perfusion Imaging",
+      "zh": "联合定量扩散与灌注成像判断缺血脑组织的可逆性",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "基线扩散受限的脑组织在血流恢复后是否都将成为梗死灶？",
+      "method": "研究者对 76 名成功再灌注的患者逐体素比较术前扩散及灌注成像与 24 小时后的病灶。",
+      "finding": "67% 的患者可见部分弥散病灶逆转；联合表观扩散系数和相对脑血流量的区分能力优于两项指标各自单用。",
+      "source": "https://doi.org/10.1161/STROKEAHA.126.057499",
+      "jifSource": "https://www.bioxbio.com/journal/STROKE"
+    },
+    {
+      "doi": "10.1161/STROKEAHA.126.057565",
+      "title": "Net Water Uptake and Hypoperfusion Intensity Ratio for Hemorrhagic Risk in Postthrombectomy Hyperdense Lesions",
+      "zh": "净水摄取和低灌注强度比可评估取栓后高密度病灶的出血风险",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "neuro"
+      ],
+      "question": "哪些取栓后高密度病灶更可能随后发生出血转化？",
+      "method": "三中心回顾性研究纳入 343 名患者，利用术前 CT 指标建模，并在两个独立中心验证。",
+      "finding": "较高的净水摄取和低灌注强度比均与延迟出血转化相关。联合模型在外部验证中的曲线下面积为 0.83。",
+      "source": "https://doi.org/10.1161/STROKEAHA.126.057565",
+      "jifSource": "https://www.bioxbio.com/journal/STROKE"
+    },
+    {
+      "doi": "10.1038/s41586-026-11564-7",
+      "title": "Defective human somitogenesis in the absence of HOX genes",
+      "zh": "缺失全部 HOX 基因后，人源体节模型无法形成上皮性体节",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "other"
+      ],
+      "question": "HOX 家族的功能冗余是否掩盖了其在体节形成中的共同作用？",
+      "method": "用人多能干细胞建立缺失不同 HOX 基因簇的体节模型，比较全部缺失、单基因回补和视黄酸处理的效果。",
+      "finding": "完全缺失时仍可形成前体节中胚层，分节时钟也能运转，但上皮性体节无法形成。恢复单个 HOX 基因或补充视黄酸均可挽救这一缺陷。",
+      "source": "https://www.nature.com/articles/s41586-026-11564-7",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11460-0",
+      "title": "T cell responses distinguish oral dysplasia cases that progressed to cancer",
+      "zh": "口腔异型增生中的 T 细胞反应可区分后来进展为癌症的病变",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "other"
+      ],
+      "question": "口腔病变在发展为浸润癌之前，是否已出现不同的免疫特征？",
+      "method": "回顾患者癌前病变和进展后的样本，比较免疫细胞的位置、克隆扩增及转录特征。",
+      "finding": "进展病灶较早出现克隆扩增的 CXCL13 阳性 CD8 T 细胞和干扰素相关信号；进入浸润期后，这些细胞由上皮转移到下方间质。",
+      "source": "https://www.nature.com/articles/s41586-026-11460-0",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11429-z",
+      "title": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
+      "zh": "瓶霉素将 EF-Tu 与甘氨酰 tRNA 困在核糖体上，从而抑制翻译",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "other"
+      ],
+      "question": "瓶霉素 A2 在细菌合成蛋白质的哪一步发挥作用？",
+      "method": "结合生化、微生物学、遗传学和结构分析，研究抗生素作用时的核糖体复合物。",
+      "finding": "瓶霉素将延伸因子 EF-Tu 和甘氨酰 tRNA 稳定在核糖体上，使翻译在甘氨酸密码子处停滞。",
+      "source": "https://www.nature.com/articles/s41586-026-11429-z",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11442-2",
+      "title": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
+      "zh": "揭示催化甲烷生成的甲基辅酶 M 还原酶活性结构",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "other"
+      ],
+      "question": "处于活性状态的酶如何重排辅因子，参与甲烷生成？",
+      "method": "研究者解析含一价镍的活性酶结构，比较催化过程中辅因子和周围蛋白质的构象。",
+      "finding": "观察到由水参与的辅因子重排及随之发生的蛋白构象变化，为解释碳氢键的形成与断裂提供了结构依据。",
+      "source": "https://www.nature.com/articles/s41586-026-11442-2",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1038/s41586-026-11420-8",
+      "title": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
+      "zh": "新冠病毒颗粒成熟过程中核衣壳蛋白与 RNA 凝聚体的力学作用",
+      "journal": "Nature",
+      "jif": 56.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "other"
+      ],
+      "question": "病毒颗粒内部核心的形态如何在成熟过程中形成？",
+      "method": "研究者从结构和生物物理角度比较核衣壳蛋白与 RNA 凝聚体的形态和力学性质。",
+      "finding": "结果显示这种凝聚体能够影响颗粒内部核心的形态，为理解病毒成熟提供了物理层面的解释。",
+      "source": "https://www.nature.com/articles/s41586-026-11420-8",
+      "jifSource": "https://www.nature.com/nature/journal-impact"
+    }
+  ],
+  "updatedAt": "2026-12-24T00:03:10Z"
+}
