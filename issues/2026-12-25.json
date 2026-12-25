@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-25",
+  "status": "partial",
+  "coverageNote": "本期已核实 12 月 24 日首次在线发表的原创研究 17 篇。神经生物学 13 篇，衰老 1 篇（老年癫痫队列，与神经栏目重叠），其它生物学 4 篇，均来自 Science 主刊。部分 Crossref 查询受限，部分期刊目录暂时无法完整读取，数据库也可能延迟收录。篇数仅反映已核实条目。",
+  "updatedAt": "2026-12-25T00:05:34Z",
+  "articles": [
+    {
+      "doi": "10.1038/s41514-026-00581-5",
+      "title": "Cholesterol and ether phospholipid metabolism as axes of vulnerability in ALS and FTLD",
+      "zh": "肌萎缩侧索硬化与额颞叶退变中的脂质代谢弱点：胆固醇与醚磷脂",
+      "journal": "npj Aging",
+      "jif": 13,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "TDP-43 功能异常怎样影响神经细胞的膜脂？",
+      "method": "比较 51 例患者与 20 名对照的死后额叶皮层脂质组，并在细胞系及人诱导多能干细胞来源的运动神经元中检验机制。",
+      "finding": "TDP-43 功能异常与胆固醇降低、特定醚磷脂重塑相关。细胞结果提示，醚磷脂代谢与角鲨烯环氧化酶之间的联系受到扰动，可能影响胆固醇合成。",
+      "source": "https://www.nature.com/articles/s41514-026-00581-5",
+      "jifSource": "https://www.nature.com/npjamd/journal-impact"
+    },
+    {
+      "doi": "10.1126/science.aee0655",
+      "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+      "zh": "用高分辨率神经接口监测和调控盆腔器官功能",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否从阴部神经信号识别排尿活动，并在脊髓损伤后闭环控制膀胱？",
+      "method": "研究者在麻醉及自由活动大鼠中记录阴部神经信号，用机器学习解码活动，再在慢性脊髓损伤模型中测试刺激反馈。",
+      "finding": "与膀胱和肠道有关的信号在空间上可区分。损伤后仍可记录并选择性刺激神经，实现了大鼠膀胱功能闭环控制的概念验证。",
+      "source": "https://doi.org/10.1126/science.aee0655",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1161/STROKEAHA.126.056762",
+      "title": "Astrocytic MEGF10/CCNB1 Limits White Matter Repair by Driving Myelin Phagocytosis and Gliosis in Chronic Hypoperfusion",
+      "zh": "慢性脑低灌注时，星形胶质细胞通过 MEGF10/CCNB1 限制白质修复",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "星形胶质细胞吞噬髓鞘如何影响认知恢复？",
+      "method": "研究者在慢性脑低灌注小鼠中选择性敲除星形胶质细胞的 MEGF10，结合转录组、电镜、组织学和行为测验评估修复。",
+      "finding": "敲除 MEGF10 减少了髓鞘吞噬和胶质细胞增生，促进再髓鞘化及认知恢复。提高 CCNB1 表达使这些改善消失。",
+      "source": "https://doi.org/10.1161/STROKEAHA.126.056762",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/stroke-404"
+    },
+    {
+      "doi": "10.1038/s41593-026-02531-6",
+      "title": "Electrophysiologically defined neural excitability subtypes in males with idiopathic autism",
+      "zh": "脑电信号揭示男性特发性孤独症患者的两种神经兴奋性亚型",
+      "journal": "Nature Neuroscience",
+      "jif": 20.3,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "哪些脑电特征可以区分神经网络兴奋性的不同来源？",
+      "method": "研究者结合计算模型与动物实验解释 Hurst 指数和伽马振荡，再分析特发性孤独症男童的脑电和行为数据。",
+      "finding": "两项指标分别反映网络输入和局部兴奋性与抑制性突触相互作用。研究在男童中重复识别出两种亚型，其脑电特征与语言、认知的关系不同。",
+      "source": "https://www.nature.com/articles/s41593-026-02531-6",
+      "jifSource": "https://www.nature.com/neuro/journal-impact"
+    },
+    {
+      "doi": "10.1212/WNL.0000000000218921",
+      "title": "Associations of Interleukin-18 and Interleukin-6 With Epilepsy in the ARIC Study",
+      "zh": "老年人血浆 IL-18、IL-6 与癫痫的关系：ARIC 队列研究",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "在老年人群中，哪些炎症指标与既有癫痫或此后新发癫痫相关？",
+      "method": "分析 5,671 名平均年龄 75 岁的社区居民，测定血浆细胞因子，分别比较现患病例并随访新发病例。",
+      "finding": "IL-6 最高四分位与现患癫痫相关，但未预测新发癫痫。IL-18 仅第二四分位的新发风险显著高于最低组，未呈现明确剂量关系。",
+      "source": "https://doi.org/10.1212/WNL.0000000000218921",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288"
+    },
+    {
+      "doi": "10.1038/s41467-026-80809-w",
+      "title": "Cell-autonomous immunity targets mitochondria in moyamoya disease",
+      "zh": "烟雾病中，细胞自主免疫反应错误地靶向线粒体",
+      "journal": "Nature Communications",
+      "jif": 18.1,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "烟雾病相关 RNF213 变异如何影响血管细胞的线粒体？",
+      "method": "研究者比较携带 R4810K 的患者与健康对照来源的诱导多能干细胞，将其分化为血管内皮和平滑肌细胞，观察 RNF213 定位和线粒体形态。",
+      "finding": "患者来源的血管细胞中可见 RNF213 与线粒体共定位，部分线粒体肿胀或呈结节状。结果支持细胞防御机制误伤线粒体的解释。",
+      "source": "https://www.nature.com/articles/s41467-026-80809-w",
+      "jifSource": "https://www.nature.com/ncomms/journal-impact"
+    },
+    {
+      "doi": "10.1093/neuonc/noag329",
+      "title": "Mapping multiregional image-localized biopsies to MRI habitats reveals biologically significant glioma tissue states and patterns of cellular subpopulations",
+      "zh": "把多区域活检定位到 MRI 图像，揭示胶质瘤不同区域的细胞状态",
+      "journal": "Neuro-Oncology",
+      "jif": 13.2,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "同一胶质瘤中，不同 MRI 区域对应哪些组织状态？",
+      "method": "将 58 名患者的 202 份活检与多参数 MRI 配准，再将转录组状态与影像区域比较。",
+      "finding": "研究识别出浸润脑组织、免疫炎症及增殖三类主要状态。浸润状态偏向肿瘤边缘，增殖或炎症状态更常见于核心。",
+      "source": "https://doi.org/10.1093/neuonc/noag329",
+      "jifSource": "https://academic.oup.com/neuro-oncology/pages/About"
+    },
+    {
+      "doi": "10.1093/neuonc/noag327",
+      "title": "Gliomatosis cerebri-like glioma, IDH-wildtype: Copy number variation patterns and contrast enhancement as key prognostic factors",
+      "zh": "脑胶质瘤病样 IDH 野生型胶质瘤：拷贝数改变和影像强化提示预后",
+      "journal": "Neuro-Oncology",
+      "jif": 13.2,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "怎样识别这组弥漫性胶质瘤中病程较缓和的患者？",
+      "method": "分析拷贝数改变、MRI 强化、组织学与生存资料，并与其他胶质瘤亚型比较。",
+      "finding": "按拷贝数特征划分的低级别组与高级别组中位总生存期分别为 71 和 15 个月。影像强化也与预后独立相关。",
+      "source": "https://doi.org/10.1093/neuonc/noag327",
+      "jifSource": "https://academic.oup.com/neuro-oncology/pages/About"
+    },
+    {
+      "doi": "10.1093/neuonc/noag325",
+      "title": "How We Arrived at the Nimotuzumab-Vinorelbine Combination for Pontine Diffuse Midline Glioma: A Journey Leading to AIFA Inclusion under Italian Law 648/1996",
+      "zh": "尼妥珠单抗联合长春瑞滨治疗脑桥弥漫性中线胶质瘤：近四十年队列分析",
+      "journal": "Neuro-Oncology",
+      "jif": 13.2,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "不同治疗时期的脑桥弥漫性中线胶质瘤生存情况有何变化？",
+      "method": "回顾米兰 191 例连续病例，并与另一个登记队列的 151 例比较。",
+      "finding": "联合方案组的中位总生存期为 13.4 个月。再照射和治疗年代的差异使研究无法单独确定药物的贡献。",
+      "source": "https://doi.org/10.1093/neuonc/noag325",
+      "jifSource": "https://academic.oup.com/neuro-oncology/pages/About"
+    },
+    {
+      "doi": "10.1093/neuonc/noag330",
+      "title": "A Phase 1 Study of Savolitinib in Relapsed Medulloblastoma, High-Grade Glioma, DIPG, and Central Nervous System Tumors with MET Aberrations: PBTC-049",
+      "zh": "赛沃替尼治疗复发性儿童中枢神经系统肿瘤的Ⅰ期试验",
+      "journal": "Neuro-Oncology",
+      "jif": 13.2,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "MET 抑制剂在复发性儿童脑肿瘤中耐受性与初步抗肿瘤活性如何？",
+      "method": "试验纳入复发或难治性髓母细胞瘤、高级别胶质瘤等患者，并另设携带 MET 异常的扩展队列。",
+      "finding": "剂量探索阶段有一例高级别胶质瘤出现客观缓解。扩展队列 7 人中有 2 人疾病稳定，无人达到客观缓解。",
+      "source": "https://doi.org/10.1093/neuonc/noag330",
+      "jifSource": "https://academic.oup.com/neuro-oncology/pages/About"
+    },
+    {
+      "doi": "10.1212/WNL.0000000000218374",
+      "title": "Association of Insulin Resistance Measures With Cryptogenic Axonal Polyneuropathy in Adults Without Type 2 Diabetes Mellitus",
+      "zh": "无 2 型糖尿病成人的胰岛素抵抗指标与隐源性轴索性多发神经病",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "胰岛素抵抗是否与隐源性轴索性多发神经病有关？",
+      "method": "比较 252 名患者与 276 名对照的空腹胰岛素及多项抵抗指标，并校正代谢和心血管因素。",
+      "finding": "患者的空腹胰岛素更高。胰岛素和两种稳态模型指标均与患病相关，甘油三酯葡萄糖指数未显示显著关联。",
+      "source": "https://doi.org/10.1212/WNL.0000000000218374",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288"
+    },
+    {
+      "doi": "10.1212/WNL.0000000000218873",
+      "title": "Two-Year Neurologic Recovery Trajectory Following Pediatric Arterial Ischemic Stroke",
+      "zh": "儿童动脉缺血性卒中后两年的神经功能恢复轨迹",
+      "journal": "Neurology",
+      "jif": 10.8,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "儿童卒中后，运动与认知行为功能是否以相同速度恢复？",
+      "method": "利用瑞士登记队列，在出院、6 个月和 2 年评估 167 名儿童及青少年。",
+      "finding": "前 6 个月感觉运动功能与总评分改善，但认知行为评分恶化。之后至两年时，各项评分的组平均变化均未达显著。",
+      "source": "https://doi.org/10.1212/WNL.0000000000218873",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/neurology-288"
+    },
+    {
+      "doi": "10.1161/STROKEAHA.126.057660",
+      "title": "Outcomes of Witnessed Versus Wake-Up Stroke After Tenecteplase Thrombolysis in the Extended Time Window: A Post Hoc Analysis of the TRACE-III Randomized Clinical Trial",
+      "zh": "延长时间窗内目击发作与醒后卒中的替奈普酶溶栓结局",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "发作方式是否影响延长时间窗内替奈普酶的治疗效应？",
+      "method": "对 TRACE-III 随机试验进行事后分析，比较 185 名醒后卒中与 292 名目击发作患者的 90 天功能结局。",
+      "finding": "治疗与发作方式的交互作用未达显著（P＝0.76）。亚组估计存在不确定性。",
+      "source": "https://doi.org/10.1161/STROKEAHA.126.057660",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/stroke-404"
+    },
+    {
+      "doi": "10.1126/science.aeg3532",
+      "title": "Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense",
+      "zh": "源自甲基化 DNA 的信号触发细菌抗噬菌体防御",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "other"
+      ],
+      "question": "细菌怎样把 DNA 降解释放的代谢信号转为防御反应？",
+      "method": "研究者结合冷冻电镜与生化功能分析，比较信号出现前后的蛋白复合物。",
+      "finding": "一种甲基化核苷酸信号促使防御蛋白组装成长丝，改变细胞内核苷酸供给。",
+      "source": "https://doi.org/10.1126/science.aeg3532",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aef2946",
+      "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
+      "zh": "设计蛋白组装体引导并限制磷酸钙矿化",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "other"
+      ],
+      "question": "蛋白质的空间排列能否决定羟基磷灰石形成的位置和形态？",
+      "method": "研究者构建不同几何形状的蛋白组装体，以电镜和动力学测量跟踪晶体形成。",
+      "finding": "矿物形态随蛋白结构而变，蛋白与矿物的接触面促进无定形前体转化为有序晶体。",
+      "source": "https://doi.org/10.1126/science.aef2946",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aef4193",
+      "title": "Programmed mineralization of metal oxides by de novo-designed protein templates",
+      "zh": "从头设计的蛋白模板引导金属氧化物矿化",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "other"
+      ],
+      "question": "能否用设计蛋白选择性地引导特定金属氧化物成核？",
+      "method": "研究者设计并筛选蛋白界面，以矿化实验和冷冻电镜评估产物。",
+      "finding": "部分界面促进赤铁矿形成，另一些促进氧化锌成核。显微结构支持成核发生在预定蛋白界面附近。",
+      "source": "https://doi.org/10.1126/science.aef4193",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1126/science.aej3009",
+      "title": "Zero-shot de novo design of a metalloenzyme",
+      "zh": "零样本从头设计金属酶",
+      "journal": "Science",
+      "jif": 47.3,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "other"
+      ],
+      "question": "不预先指定天然活性位点，能否设计出有催化活性的金属酶？",
+      "method": "研究者以多目标进化算法设计双锌活性中心，再用酶学测定、晶体学和吸收光谱验证。",
+      "finding": "所得蛋白能水解磷酸单酯与二酯，最高速率增益达未催化反应的 3×10¹³ 倍。",
+      "source": "https://doi.org/10.1126/science.aej3009",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    }
+  ]
+}
