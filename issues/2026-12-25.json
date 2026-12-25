@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
   "status": "partial",
-  "coverageNote": "本期已核实 12 月 24 日首次在线发表的原创研究 17 篇。神经生物学 13 篇，衰老 1 篇（老年癫痫队列，与神经栏目重叠），其它生物学 4 篇，均来自 Science 主刊。部分 Crossref 查询受限，部分期刊目录暂时无法完整读取，数据库也可能延迟收录。篇数仅反映已核实条目。",
-  "updatedAt": "2026-12-25T00:05:34Z",
+  "coverageNote": "本期已核实 12 月 24 日首次在线发表的原创研究 18 篇。神经生物学 14 篇，衰老 1 篇，其它生物学 4 篇（均来自 Science 主刊）。老年癫痫队列研究同时归入神经和衰老栏目，总数按 DOI 去重。09:00 复核补录 1 篇：Small 的低剂量 X 射线光动力治疗胶质瘤模型研究。部分 Crossref 查询受限，部分期刊目录暂时无法完整读取，本期标记为 partial。",
+  "updatedAt": "2026-12-25T01:01:14Z",
   "articles": [
     {
       "doi": "10.1038/s41514-026-00581-5",
@@ -225,6 +225,24 @@
       "finding": "治疗与发作方式的交互作用未达显著（P＝0.76）。亚组估计存在不确定性。",
       "source": "https://doi.org/10.1161/STROKEAHA.126.057660",
       "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/stroke-404"
+    },
+    {
+      "doi": "10.1002/smll.77331",
+      "title": "High-Z Hafnium Coordinated With Radioluminescent Organic Ligands for Enhanced Low-Dose X-Ray-Induced Photodynamic Therapy",
+      "zh": "铪与辐射发光有机配体形成的材料增强低剂量 X 射线对胶质瘤模型的光动力效应",
+      "journal": "Small",
+      "jif": 11.8,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "将 X 射线转为局部光信号，能否在低辐射剂量下抑制胶质瘤模型的生长？",
+      "method": "研究者比较含铪配位材料与对照材料的发光性能，并在细胞及 U87 MG 胶质瘤模型中测量辐照后的活性氧、DNA 损伤和肿瘤生长。",
+      "finding": "含铪材料增强了 X 射线激发的发光。接受该材料及单次 2 Gy 照射的模型出现更多活性氧和 DNA 双链断裂，U87 MG 胶质瘤生长受到抑制。",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/smll.77331",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/16136829",
+      "backfilled": true
     },
     {
       "doi": "10.1126/science.aeg3532",
