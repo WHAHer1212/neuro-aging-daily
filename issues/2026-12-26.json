@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-26",
+  "status": "partial",
+  "coverageNote": "已核实 12 月 25 日首次在线发表的神经生物学原创研究 4 篇，首页精选 3 篇。衰老栏目及 Nature、Science、Cell 主刊的其它生物学栏目暂未核实到符合条件的论文。部分 Crossref 查询受限，数据库可能延迟收录，各栏仅统计已核实条目。",
+  "articles": [
+    {
+      "doi": "10.1080/19490976.2026.2777051",
+      "title": "Gut microbiota dysbiosis in adrenoleukodystrophy: a new piece in the puzzle?",
+      "zh": "肾上腺脑白质营养不良的不同临床表型是否伴随不同的肠道菌群和代谢变化？",
+      "journal": "Gut Microbes",
+      "jif": 15.3,
+      "year": 2025,
+      "date": "2026-12-25",
+      "groups": [
+        "neuro"
+      ],
+      "question": "同为 X 连锁肾上腺脑白质营养不良，脊髓周围神经型与儿童脑型患者的肠道菌群有何差异？这些差异与哪些代谢指标相伴？",
+      "method": "研究者对患者粪便进行宏基因组测序，结合血浆靶向代谢组、血清叶酸和神经丝轻链指标，比较不同临床表型。",
+      "finding": "两种表型之间有两种肠道细菌的丰度存在显著差异。患者菌群的叶酸合成潜力下降，血清叶酸也较低。在脑型患者中，血浆甲硫氨酸与神经丝轻链浓度呈负相关。这些关联尚不能确定菌群是否推动了脱髓鞘。",
+      "source": "https://www.tandfonline.com/doi/full/10.1080/19490976.2026.2777051",
+      "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=9909"
+    },
+    {
+      "doi": "10.1021/acs.est.6c12364",
+      "title": "Residual Mulching Film Leachate Triggers Dopaminergic Degeneration and Parkinson-like Symptoms in C. elegans",
+      "zh": "农用残留地膜浸出液引起线虫多巴胺能神经元损伤及帕金森样运动障碍",
+      "journal": "Environmental Science & Technology",
+      "jif": 12.2,
+      "year": 2025,
+      "date": "2026-12-25",
+      "groups": [
+        "neuro"
+      ],
+      "question": "地膜使用后残留在土壤中，其浸出液是否具有更强的神经毒性？氧化应激是否参与这一过程？",
+      "method": "研究者比较新地膜与残留地膜浸出液对秀丽隐杆线虫运动的影响，并检测多巴胺、神经元完整性、活性氧和 ATP，随后测试抗氧化干预。",
+      "finding": "残留地膜浸出液造成更明显的运动障碍，并伴随多巴胺减少、多巴胺能神经元损伤及 ATP 下降。N-乙酰半胱氨酸干预减轻了氧化应激，也改善了神经元完整性和运动表现。",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.est.6c12364",
+      "jifSource": "https://pubs.acs.org/journal/esthag"
+    },
+    {
+      "doi": "10.1002/adfm.79288",
+      "title": "An Automated Robotic System for Geometric Control of Flexible Neural Probe Implantation",
+      "zh": "机器人辅助植入柔性神经探针，在脑内保持电极阵列的形状",
+      "journal": "Advanced Functional Materials",
+      "jif": 19.9,
+      "year": 2025,
+      "date": "2026-12-25",
+      "groups": [
+        "neuro"
+      ],
+      "question": "宽而柔软的探针植入深部脑组织时，怎样避免探针弯折，并保留多位点记录能力？",
+      "method": "研究者将三轴机械臂与可重复使用的不锈钢导入片结合，在小鼠脑内植入柔性探针，用组织染色检查探针形状，并记录神经元放电。",
+      "finding": "探针植入后基本保持平展。研究者在术后 10 天内获得多个位点的神经元放电信号，验证了该方法在活体小鼠中的记录能力。",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79288",
+      "jifSource": "https://advanced.onlinelibrary.wiley.com/journal/16163028/"
+    },
+    {
+      "doi": "10.1002/adfm.80438",
+      "title": "De Novo–Designed Tubulin Nanostructures (TNSs) for Blood–Brain Barrier Transport and Targeted Glioblastoma Therapy",
+      "zh": "用微管蛋白构建跨血脑屏障的纳米载体，向胶质母细胞瘤递送药物",
+      "journal": "Advanced Functional Materials",
+      "jif": 19.9,
+      "year": 2025,
+      "date": "2026-12-25",
+      "groups": [
+        "neuro"
+      ],
+      "question": "微管蛋白能否组装成载体，将药物送过血脑屏障并深入胶质母细胞瘤组织？",
+      "method": "研究者用载脂蛋白 E 的一段肽引导受体识别，将微管抑制剂 MMAE 装入微管蛋白纳米环和纳米管，并在细胞与原位胶质母细胞瘤模型中评估转运和抑瘤作用。",
+      "finding": "纳米载体通过 LRP1–Rab17 通路跨越血脑屏障，诱导胶质母细胞瘤细胞凋亡。在原位模型中，载体富集于肿瘤并向组织深处渗透，同时抑制了肿瘤生长。",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80438",
+      "jifSource": "https://advanced.onlinelibrary.wiley.com/journal/16163028/"
+    }
+  ],
+  "updatedAt": "2026-12-26T00:04:48Z"
+}
