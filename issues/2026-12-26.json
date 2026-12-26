@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "status": "partial",
-  "coverageNote": "已核实 12 月 25 日首次在线发表的神经生物学原创研究 4 篇，首页精选 3 篇。衰老栏目及 Nature、Science、Cell 主刊的其它生物学栏目暂未核实到符合条件的论文。部分 Crossref 查询受限，数据库可能延迟收录，各栏仅统计已核实条目。",
+  "coverageNote": "北京时间 09:05 复核。本期已核实 12 月 25 日首次在线发表的神经生物学原创研究 4 篇，首页精选 3 篇。本次检索未发现需要补录的合格论文。衰老栏目及 Nature、Science、Cell 主刊的其它生物学栏目暂未核实到合格条目。部分 Crossref 查询受限，数据库收录可能滞后。",
   "articles": [
     {
       "doi": "10.1080/19490976.2026.2777051",
@@ -72,5 +72,5 @@
       "jifSource": "https://advanced.onlinelibrary.wiley.com/journal/16163028/"
     }
   ],
-  "updatedAt": "2026-12-26T00:04:48Z"
+  "updatedAt": "2026-12-26T01:05:46Z"
 }
