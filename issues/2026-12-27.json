@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-27",
+  "status": "partial",
+  "coverageNote": "本期已核实 12 月 26 日首次在线发表的原创研究 3 篇。神经生物学 3 篇，衰老 1 篇，其中多发性硬化脑龄研究同时计入两栏。Nature、Science、Cell 主刊的其它生物学研究暂未核实到合格条目。部分 Crossref 查询受到限流，数据库收录也可能滞后。",
+  "articles": [
+    {
+      "doi": "10.1093/brain/awag462",
+      "title": "Multimodal ageing signatures identify prediagnostic brain ageing and proteomic biomarkers in multiple sclerosis",
+      "zh": "多模态衰老指标揭示多发性硬化确诊前的脑老化及蛋白质组标志物",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-26",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "多发性硬化患者的脑龄是否高于同龄人？这种差异在确诊前多久出现？",
+      "method": "研究者用英国生物样本库中 40,467 名无多发性硬化参与者的 2,919 种血浆蛋白建立生物年龄模型，再对比 451 名患者与 4,510 名匹配对照的蛋白质组及 MRI 脑龄。研究还利用确诊前采样估计变化轨迹，并在独立血清队列复核。",
+      "finding": "患者的蛋白质组脑龄平均偏高 2.54 年，MRI 脑龄平均偏高 3.51 年。蛋白质组脑龄的组间差异在确诊前约 11 年已可观察到，独立队列也显示确诊前已有差异。该时间是群体轨迹的估计值。",
+      "source": "https://doi.org/10.1093/brain/awag462",
+      "jifSource": "https://academic.oup.com/brain/pages/About"
+    },
+    {
+      "doi": "10.1093/brain/awag444",
+      "title": "The cognitive–behavioural architecture of amyotrophic lateral sclerosis",
+      "zh": "肌萎缩侧索硬化患者认知与行为障碍的表型结构",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-26",
+      "groups": [
+        "neuro"
+      ],
+      "question": "患者的认知与行为障碍是否沿同一条严重程度轴发展？",
+      "method": "研究者分析意大利人群登记队列的 777 名患者，将 7 项认知与行为指标纳入潜在类别模型，并用另一套神经心理测验和既有临床分类检验所得表型。",
+      "finding": "认知与行为两个维度仅弱相关（Spearman ρ＝0.21）。两者均相对保留者占 33.2%，仅认知受损者占 29.5%，仅行为受损者占 24.6%，重度受损或额颞叶痴呆表型占 12.7%。单独评估行为有助于识别认知表现仍较好的受损患者。",
+      "source": "https://doi.org/10.1093/brain/awag444",
+      "jifSource": "https://academic.oup.com/brain/pages/About"
+    },
+    {
+      "doi": "10.1093/brain/awag453",
+      "title": "Cumulative neuropsychiatric disorders in HIV: a case-control study",
+      "zh": "HIV 感染者多种神经精神障碍的累积发生：一项病例对照研究",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-26",
+      "groups": [
+        "neuro"
+      ],
+      "question": "在可获得抗逆转录病毒治疗的人群中，HIV 感染者是否更早出现痴呆等神经精神障碍，也更容易同时发生多种障碍？",
+      "method": "研究者利用 2004—2023 年的医疗记录，将 6,301 名 HIV 感染者与 25,134 名未感染者按年龄、性别、入组时间及合并症等因素匹配，比较新发诊断，并统计每人出现的不同障碍类别。",
+      "finding": "感染者新诊断痴呆及出现至少两类神经精神障碍时的年龄更低。在感染者中，既往 CD4 T 细胞计数最低值较低、血浆病毒未受抑制，均与累积出现多类障碍的风险较高有关。",
+      "source": "https://doi.org/10.1093/brain/awag453",
+      "jifSource": "https://academic.oup.com/brain/pages/About"
+    }
+  ],
+  "updatedAt": "2026-12-27T00:05:41Z"
+}
