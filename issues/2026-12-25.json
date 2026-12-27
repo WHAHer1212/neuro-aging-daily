@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
   "status": "partial",
-  "coverageNote": "本期已核实 12 月 24 日首次在线发表的原创研究 18 篇。神经生物学 14 篇，衰老 1 篇，其它生物学 4 篇（均来自 Science 主刊）。老年癫痫队列研究同时归入神经和衰老栏目，总数按 DOI 去重。09:00 复核补录 1 篇：Small 的低剂量 X 射线光动力治疗胶质瘤模型研究。部分 Crossref 查询受限，部分期刊目录暂时无法完整读取，本期标记为 partial。",
-  "updatedAt": "2026-12-25T01:01:14Z",
+  "coverageNote": "本期已核实 12 月 24 日首次在线发表的原创研究 19 篇。神经生物学 14 篇，衰老 2 篇，其它生物学 4 篇（均来自 Science 主刊）。老年癫痫队列研究同时归入神经和衰老栏目，总数按 DOI 去重。09:00 复核补录 1 篇：Small 的低剂量 X 射线光动力治疗胶质瘤模型研究。部分 Crossref 查询受限，部分期刊目录暂时无法完整读取，本期标记为 partial。 12 月 27 日补录 AHSG 研究 1 篇，电子发表日期依据 PubMed（PMID 43240566）。",
+  "updatedAt": "2026-12-27T01:04:45Z",
   "articles": [
     {
       "doi": "10.1038/s41514-026-00581-5",
@@ -311,6 +311,25 @@
       "finding": "所得蛋白能水解磷酸单酯与二酯，最高速率增益达未催化反应的 3×10¹³ 倍。",
       "source": "https://doi.org/10.1126/science.aej3009",
       "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-1250"
+    },
+    {
+      "doi": "10.1016/j.cmet.2026.11.022",
+      "title": "Caloric restriction in primates identifies AHSG as an endogenous geroprotective mimetic",
+      "zh": "灵长类动物热量限制研究发现，内源性蛋白 AHSG 可模拟部分抗衰老效应",
+      "journal": "Cell Metabolism",
+      "jif": 37,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "aging"
+      ],
+      "question": "长期热量限制如何改变老年灵长类动物的组织衰老？肝脏分泌的蛋白能否模拟其中部分效应？",
+      "method": "老年食蟹猴接受 40 个月、幅度为 30% 的热量限制。研究者结合生理指标、组织病理和多组学分析，再在人肝细胞和老年小鼠中检验候选蛋白 AHSG 的作用。",
+      "finding": "热量限制减缓了多种生物年龄指标的变化，并提高了循环 AHSG 水平。AHSG 在人肝细胞中恢复核内 FOXO3、减轻细胞衰老。在老年小鼠肝脏表达 AHSG 可减轻炎症和虚弱，并改善认知表现。",
+      "source": "https://doi.org/10.1016/j.cmet.2026.11.022",
+      "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=5228",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43240566/",
+      "backfilledOn": "2026-12-27"
     }
   ]
 }

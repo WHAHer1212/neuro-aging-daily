@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "status": "partial",
-  "coverageNote": "本期已核实 12 月 26 日首次在线发表的原创研究 3 篇。神经生物学 3 篇，衰老 1 篇，其中多发性硬化脑龄研究同时计入两栏。Nature、Science、Cell 主刊的其它生物学研究暂未核实到合格条目。部分 Crossref 查询受到限流，数据库收录也可能滞后。",
+  "coverageNote": "北京时间 09:04 复核。本期已核实 12 月 26 日首次在线发表的原创研究 3 篇。神经生物学 3 篇，衰老 1 篇，其中多发性硬化脑龄研究同时计入两栏。Nature、Science、Cell 主刊的其它生物学研究暂未核实到合格条目。部分 Crossref 查询受到限流，数据库收录也可能滞后。 另补录 1 篇往日研究：灵长类动物热量限制与 AHSG，按 PubMed 电子发表日期归入 12 月 25 日刊，单列于「往日补录」。",
   "articles": [
     {
       "doi": "10.1093/brain/awag462",
@@ -54,7 +54,26 @@
       "finding": "感染者新诊断痴呆及出现至少两类神经精神障碍时的年龄更低。在感染者中，既往 CD4 T 细胞计数最低值较低、血浆病毒未受抑制，均与累积出现多类障碍的风险较高有关。",
       "source": "https://doi.org/10.1093/brain/awag453",
       "jifSource": "https://academic.oup.com/brain/pages/About"
+    },
+    {
+      "doi": "10.1016/j.cmet.2026.11.022",
+      "title": "Caloric restriction in primates identifies AHSG as an endogenous geroprotective mimetic",
+      "zh": "灵长类动物热量限制研究发现，内源性蛋白 AHSG 可模拟部分抗衰老效应",
+      "journal": "Cell Metabolism",
+      "jif": 37,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "aging"
+      ],
+      "question": "长期热量限制如何改变老年灵长类动物的组织衰老？肝脏分泌的蛋白能否模拟其中部分效应？",
+      "method": "老年食蟹猴接受 40 个月、幅度为 30% 的热量限制。研究者结合生理指标、组织病理和多组学分析，再在人肝细胞和老年小鼠中检验候选蛋白 AHSG 的作用。",
+      "finding": "热量限制减缓了多种生物年龄指标的变化，并提高了循环 AHSG 水平。AHSG 在人肝细胞中恢复核内 FOXO3、减轻细胞衰老。在老年小鼠肝脏表达 AHSG 可减轻炎症和虚弱，并改善认知表现。",
+      "source": "https://doi.org/10.1016/j.cmet.2026.11.022",
+      "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=5228",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43240566/",
+      "backfilledOn": "2026-12-27"
     }
   ],
-  "updatedAt": "2026-12-27T00:05:41Z"
+  "updatedAt": "2026-12-27T01:04:45Z"
 }
