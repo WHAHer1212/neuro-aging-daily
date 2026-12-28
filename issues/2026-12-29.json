@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-29",
+  "status": "partial",
+  "coverageNote": "本期核实 12 月 28 日首发原创研究 7 篇。神经生物学 6 篇，衰老 2 篇，其中颅内动脉瘤的细胞衰老研究跨两栏。Cell 主刊的人体多组织蛋白质图谱归入衰老栏。其它生物学栏目暂未核实到合格条目。已筛查 PubMed 当日电子发表记录并与 Crossref、出版社目录交叉核查；部分 Crossref 分页受限，数据库收录仍可能延迟。",
+  "articles": [
+    {
+      "doi": "10.1001/jamaneurol.2026.4884",
+      "title": "Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology",
+      "zh": "用于检测脑内淀粉样蛋白病理的新型血液检测的临床验证",
+      "journal": "JAMA Neurology",
+      "jif": 23.6,
+      "year": 2025,
+      "date": "2026-12-28",
+      "groups": [
+        "neuro"
+      ],
+      "question": "在已经出现认知症状的人群中，血液检测能否准确识别脑内淀粉样蛋白病理？",
+      "method": "研究以淀粉样蛋白 PET 或脑脊液检测为参照，在 2,950 人的主要验证队列中评估 PrecivityAD2 的两个预设阈值，并在另一个 395 人队列中复核。",
+      "finding": "主要队列中，阳性结果的阳性预测值为 94.3%，阴性结果的阴性预测值为 92.0%。另有 18.5% 的人属于“可能阳性”区间，其中 72.2% 经参照检测证实存在病理。",
+      "source": "https://doi.org/10.1001/jamaneurol.2026.4884",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/jama-neurology-262"
+    },
+    {
+      "doi": "10.34133/cbsystems.0746",
+      "title": "Incorporation of a Coding Scheme Based on Neuronal Firing Patterns and Distributions Advances Noninvasive Brain Control of Robotic Devices",
+      "zh": "模拟神经元群体方向编码，改善非侵入式脑机接口的连续控制",
+      "journal": "Cyborg and Bionic Systems",
+      "jif": 20.9,
+      "year": 2025,
+      "date": "2026-12-28",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否从头皮脑电中连续读出使用者希望移动的方向？",
+      "method": "研究者记录不同视觉方向调制的单通道和多通道脑电，建立方向解码模型，并在 26 名参与者中用光标追踪等任务检验表现。",
+      "finding": "脑电呈现类似神经元方向调谐的群体模式。连续追踪的相关系数平方中位数达到 0.51，为通过头皮脑电读取方向意图提供了实验依据。",
+      "source": "https://doi.org/10.34133/cbsystems.0746",
+      "jifSource": "https://spj.science.org/page/cbsystems/abstracting-indexing"
+    },
+    {
+      "doi": "10.1002/advs.79533",
+      "title": "IGF2BP2 Promotes Intracranial Aneurysm Formation Through Driving Glycolysis to Regulate Histone H3 Lysine 18 Lactylation-Induced Senescence",
+      "zh": "IGF2BP2 通过糖酵解和组蛋白乳酰化促进血管平滑肌细胞衰老与颅内动脉瘤形成",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-28",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "颅内动脉瘤中，血管平滑肌细胞的代谢变化如何维持衰老状态？",
+      "method": "研究者结合人动脉瘤样本、细胞实验及小鼠模型，测量乳酸、H3K18 乳酰化与衰老相关分泌表型，并检验平滑肌细胞特异性敲除 Igf2bp2 的作用。",
+      "finding": "IGF2BP2 增强糖酵解，乳酸积累伴随 H3K18 乳酰化和衰老相关基因转录增强。敲除小鼠平滑肌细胞中的 Igf2bp2 减少了血管壁损伤和动脉瘤形成；人组织中也观察到相应标志物之间的关联。",
+      "source": "https://doi.org/10.1002/advs.79533",
+      "jifSource": "https://advanced.onlinelibrary.wiley.com/journal/21983844"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.12.001",
+      "title": "A multi-tissue map reveals shared and context-dependent associations with human protein abundance",
+      "zh": "多组织图谱揭示人类蛋白质丰度与年龄、性别及遗传差异的关联",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-28",
+      "groups": [
+        "aging"
+      ],
+      "question": "随年龄不同而变化的蛋白质，在人体不同组织中是否呈现相似模式？",
+      "method": "研究者在五种组织的 720 份人体标本中测量超过一万种蛋白质，比较蛋白质丰度与年龄、性别和遗传变异的关联。",
+      "finding": "与年龄相关的蛋白质变化比与性别相关的变化更常跨组织共享。研究还定位到近两千个与邻近基因蛋白质丰度相关的遗传位点。这些横断面关联不能直接说明同一个体随年龄增长的变化轨迹。",
+      "source": "https://doi.org/10.1016/j.cell.2026.12.001",
+      "jifSource": "https://www.bioxbio.com/journal/CELL"
+    },
+    {
+      "doi": "10.1093/brain/awag466",
+      "title": "Association between prenatal exposure to antiseizure medications and DNA methylation in cord blood",
+      "zh": "产前抗癫痫发作药物暴露与新生儿脐血 DNA 甲基化的关联",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-28",
+      "groups": [
+        "neuro"
+      ],
+      "question": "不同抗癫痫发作药物的产前暴露是否与神经发育相关基因的甲基化有关？",
+      "method": "研究分析挪威队列中 1,062 名新生儿的脐血，比较母亲患癫痫且用药、患癫痫但未用药和健康对照三组，并按具体药物分层。",
+      "finding": "合并所有药物时未发现显著位点；丙戊酸单药暴露组与患癫痫但未用药组相比，有 2,468 个 CpG 位点存在差异，涉及神经发育相关基因。测量对象为脐血，尚不能据此确定脑内变化。",
+      "source": "https://doi.org/10.1093/brain/awag466",
+      "jifSource": "https://academic.oup.com/brain/pages/About"
+    },
+    {
+      "doi": "10.1161/STROKEAHA.126.057587",
+      "title": "Endothelial Extracellular Vesicles Reprogram Astrocytes and Improve Recovery in Mouse Focal Cerebral Ischemia",
+      "zh": "内皮细胞来源的细胞外囊泡改变星形胶质细胞状态并改善小鼠局灶性脑缺血后的恢复",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-28",
+      "groups": [
+        "neuro"
+      ],
+      "question": "内皮细胞释放的囊泡能否调节缺血后的星形胶质细胞反应？",
+      "method": "研究在小鼠局灶性脑缺血模型中，考察内皮细胞来源的细胞外囊泡对星形胶质细胞及缺血后恢复的影响。",
+      "finding": "作者报告，内皮来源囊泡改变了星形胶质细胞状态，并改善模型小鼠的恢复。当前可核实的期刊记录未给出效应量。",
+      "source": "https://doi.org/10.1161/STROKEAHA.126.057587",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/stroke-404"
+    },
+    {
+      "doi": "10.1001/jamaneurol.2026.4996",
+      "title": "Disease Spectrum of New-Onset Myopathy Following Glucagon-Like Peptide-1 Receptor Agonist Exposure",
+      "zh": "GLP-1 受体激动剂暴露后新发肌病的临床谱",
+      "journal": "JAMA Neurology",
+      "jif": 23.6,
+      "year": 2025,
+      "date": "2026-12-28",
+      "groups": [
+        "neuro"
+      ],
+      "question": "使用 GLP-1 受体激动剂后出现肌病的患者有哪些神经肌肉疾病表型？",
+      "method": "研究团队回顾梅奥诊所用药人群的临床记录，识别新发肌病病例，分析症状与用药时间及其它药物、代谢因素的关系。",
+      "finding": "研究识别出 14 例患者，其中 8 例为脂肪酸 β 氧化障碍，5 例为他汀相关肌病，1 例为血清阴性炎性肌病。病例系列揭示了表型差异，无法单凭时间先后确定药物因果关系。",
+      "source": "https://doi.org/10.1001/jamaneurol.2026.4996",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/jama-neurology-262"
+    }
+  ],
+  "updatedAt": "2026-12-28T23:59:46Z"
+}
