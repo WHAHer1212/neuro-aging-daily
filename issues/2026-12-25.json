@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
   "status": "partial",
-  "coverageNote": "本期已核实 12 月 24 日首次在线发表的原创研究 19 篇。神经生物学 14 篇，衰老 2 篇，其它生物学 4 篇（均来自 Science 主刊）。老年癫痫队列研究同时归入神经和衰老栏目，总数按 DOI 去重。09:00 复核补录 1 篇：Small 的低剂量 X 射线光动力治疗胶质瘤模型研究。部分 Crossref 查询受限，部分期刊目录暂时无法完整读取，本期标记为 partial。 12 月 27 日补录 AHSG 研究 1 篇，电子发表日期依据 PubMed（PMID 43240566）。",
-  "updatedAt": "2026-12-27T01:04:45Z",
+  "coverageNote": "12 月 28 日补录 Cell 主刊研究 1 篇。按 DOI 去重后，本期首发研究共 20 篇，其中神经生物学 15 篇，衰老 2 篇，其它生物学 4 篇。跨栏研究分别计入对应栏目。此前核查记录：本期已核实 12 月 24 日首次在线发表的原创研究 19 篇。神经生物学 14 篇，衰老 2 篇，其它生物学 4 篇（均来自 Science 主刊）。老年癫痫队列研究同时归入神经和衰老栏目，总数按 DOI 去重。09:00 复核补录 1 篇：Small 的低剂量 X 射线光动力治疗胶质瘤模型研究。部分 Crossref 查询受限，部分期刊目录暂时无法完整读取，本期标记为 partial。 12 月 27 日补录 AHSG 研究 1 篇，电子发表日期依据 PubMed（PMID 43240566）。",
+  "updatedAt": "2026-12-28T00:58:08Z",
   "articles": [
     {
       "doi": "10.1038/s41514-026-00581-5",
@@ -330,6 +330,25 @@
       "jifSource": "https://referencecitationanalysis.com/InCiteJournalInfo?id=5228",
       "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43240566/",
       "backfilledOn": "2026-12-27"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.037",
+      "title": "Molecular dissection of protein complexes isolated from sections of human brain",
+      "zh": "人脑切片中天然蛋白质复合物的分子组成",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "天然脑组织中的谷氨酸受体如何组装，不同脑区是否相同？",
+      "method": "用纳米抗体富集小鼠和人脑组织中的突触蛋白，再以天然质谱区分受体二聚体及其结合伙伴。",
+      "finding": "人眶额皮层和膝下前扣带皮层中，mGluR2/3 异二聚体的比例分别约为 58% 和 44%，两地富集的突触结合蛋白也有差异。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.037",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43240565/",
+      "backfilledOn": "2026-12-28"
     }
   ]
 }

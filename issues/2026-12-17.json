@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "coverageNote": "九点复核累计补录 27 篇。最新补录的一项研究整合了 372 名参与者的认知与脑影像数据，以评估阿尔茨海默病分期。本期共核实 12 月 16 日首次在线发表的原创研究 61 篇，神经生物学 47 篇、衰老 6 篇、其它主刊生物学 13 篇。其中 5 篇同时计入神经与衰老两栏。其它主刊生物学条目均来自 Nature。部分专业期刊的日期检索仍受限，后续仍可能补录。",
+  "coverageNote": "12 月 28 日补录 Cell 主刊研究 2 篇。按 DOI 去重后，本期首发研究共 63 篇，其中神经生物学 47 篇，衰老 6 篇，其它生物学 15 篇。跨栏研究分别计入对应栏目。膜与细胞皮层连接蛋白研究按 PubMed 电子首发日 12 月 16 日归档，出版社校样目录列为 12 月 18 日。此前核查记录：九点复核累计补录 27 篇。最新补录的一项研究整合了 372 名参与者的认知与脑影像数据，以评估阿尔茨海默病分期。本期共核实 12 月 16 日首次在线发表的原创研究 61 篇，神经生物学 47 篇、衰老 6 篇、其它主刊生物学 13 篇。其中 5 篇同时计入神经与衰老两栏。其它主刊生物学条目均来自 Nature。部分专业期刊的日期检索仍受限，后续仍可能补录。",
   "articles": [
     {
       "doi": "10.1038/s43587-026-01284-y",
@@ -1071,7 +1071,45 @@
       "source": "https://doi.org/10.1002/alz.71992",
       "jifSource": "https://alz-journals.onlinelibrary.wiley.com/journal/15525279",
       "backfill": true
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.031",
+      "title": "Complete biosynthesis of paclitaxel guided by its biosynthetic network",
+      "zh": "依据生物合成网络重建紫杉醇的完整合成过程",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "红豆杉如何合成紫杉醇，这一过程能否在其它植物中重建？",
+      "method": "研究者绘制紫杉醇合成网络，确定反应次序，并在烟草中重建关键酶促反应。",
+      "finding": "研究将 32 个基因涉及的反应网络划为四个模块，在烟草中实现紫杉醇从头合成，产量达到与红豆杉针叶相近的水平。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.031",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43198520/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.030",
+      "title": "Caging of membrane-to-cortex attachment proteins can trigger cellular symmetry breaking",
+      "zh": "膜与细胞皮层连接蛋白的局部受限可触发细胞对称性破缺",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "细胞周边微小的物理变化如何发展为定向铺展？",
+      "method": "结合计算模拟、体外重构和细胞实验，改变膜黏度与膜－皮层连接蛋白长度，观察皮层动力学。",
+      "finding": "肌动蛋白皮层限制连接蛋白运动，可放大局部变化，引起收缩性不对称，并影响细胞铺展方向。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.030",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43211632/",
+      "backfilledOn": "2026-12-28"
     }
   ],
-  "updatedAt": "2026-12-17T01:06:17Z"
+  "updatedAt": "2026-12-28T00:58:08Z"
 }

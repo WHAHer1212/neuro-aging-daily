@@ -1,7 +1,217 @@
 {
   "date": "2026-12-28",
   "status": "partial",
-  "coverageNote": "截至本次备刊，已筛查 PubMed 中电子发表日期为 12 月 27 日的 41 条记录，并核查 Crossref 的在线发表记录。神经生物学、衰老和三本主刊的其它生物学栏目均暂未核实到符合条件的原创研究。Crossref 对 Nature、Science 主刊的当日查询均返回 0 条；Cell 主刊的专项查询受限，部分期刊官网目录也未能完整读取。数据库可能延迟收录，本期覆盖仍不完整。",
-  "articles": [],
-  "updatedAt": "2026-12-28T00:04:41Z"
+  "coverageNote": "已复查 PubMed 中电子发表日期为 12 月 27 日的 41 条记录，并核对 Crossref 和期刊目录。神经生物学、衰老及其它生物学三栏暂未核实到当日首发的合格论文。Cell 主刊的出版社在线待刊目录已可读取，最近列出的研究发表于 12 月 24 日。部分数据库专项查询仍受限，本期保留部分覆盖标记。另有 11 篇往日 Cell 主刊研究已补入原期，并在「往日补录」中单列。",
+  "articles": [
+    {
+      "doi": "10.1016/j.cell.2026.11.037",
+      "title": "Molecular dissection of protein complexes isolated from sections of human brain",
+      "zh": "人脑切片中天然蛋白质复合物的分子组成",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-24",
+      "groups": [
+        "neuro"
+      ],
+      "question": "天然脑组织中的谷氨酸受体如何组装，不同脑区是否相同？",
+      "method": "用纳米抗体富集小鼠和人脑组织中的突触蛋白，再以天然质谱区分受体二聚体及其结合伙伴。",
+      "finding": "人眶额皮层和膝下前扣带皮层中，mGluR2/3 异二聚体的比例分别约为 58% 和 44%，两地富集的突触结合蛋白也有差异。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.037",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43240565/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.012",
+      "title": "Cryo-EM structures of brain-derived metabotropic glutamate receptors",
+      "zh": "脑组织来源的代谢型谷氨酸受体的冷冻电镜结构",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "天然突触前谷氨酸受体有哪些组装方式和构象？",
+      "method": "研究者在小鼠中标记内源 mGluR2，用快速免疫纯化分离复合物，再结合蛋白质组学与冷冻电镜分析。",
+      "finding": "观察到同源和异源二聚体、活化和非活化构象，以及结合和未结合 G 蛋白的复合物。天然三元复合物呈现出与先前重组体系不同的结构特征。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.012",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43160209/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.036",
+      "title": "Exhaustion-proof TCR-T cells for solid tumors through recalibration of TCR signaling",
+      "zh": "调节 TCR 信号以提高实体瘤治疗中 TCR-T 细胞的抗耗竭能力",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "other"
+      ],
+      "question": "能否在持续抗原刺激下保留 T 细胞的抗肿瘤作用？",
+      "method": "研究者在原代 TCR-T 细胞中比较多种受体信号变体，测量增殖、杀伤和耗竭，并在多个实体瘤模型中评价疗效。",
+      "finding": "筛选出的受体变体在持续刺激下保持较强的增殖和杀伤能力，耗竭表型减轻，在所测模型中的抗肿瘤效果优于常规 TCR-T 细胞。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.036",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43233977/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.035",
+      "title": "Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses",
+      "zh": "Synapse-seq 揭示细胞毒性 CD4⁺ T 细胞对人抗体应答的抑制作用",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "other"
+      ],
+      "question": "人 CD4⁺ T 细胞如何通过与 B 细胞接触调节抗体产生？",
+      "method": "研究者在人脾类器官中用成像分选结合转录组测序分析相互接触的 T、B 细胞，再通过敲除细胞毒性相关基因检验其作用。",
+      "finding": "与 B 细胞接触的一群调节性 T 细胞高表达穿孔素和颗粒酶。敲除相关基因后，类器官对核自身抗原及病毒抗原的抗体应答均增强。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.035",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43233976/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.034",
+      "title": "RNA-templated gene synthesis converges on membrane depolarization for antiviral defense",
+      "zh": "RNA 模板指导的基因合成通过膜去极化参与细菌抗噬菌体防御",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "other"
+      ],
+      "question": "不同细菌从 RNA 模板生成的防御产物是否具有共同作用？",
+      "method": "比较多个细菌类群的防御系统，并测量代表性产物对细胞生长、膜电位和噬菌体防御的影响。",
+      "finding": "尽管产物的序列差异很大，多种产物均能引起膜去极化，伴随细胞能量储备下降。研究将这些共同的生理变化与抗噬菌体作用联系起来。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.034",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43233975/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.031",
+      "title": "Complete biosynthesis of paclitaxel guided by its biosynthetic network",
+      "zh": "依据生物合成网络重建紫杉醇的完整合成过程",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "红豆杉如何合成紫杉醇，这一过程能否在其它植物中重建？",
+      "method": "研究者绘制紫杉醇合成网络，确定反应次序，并在烟草中重建关键酶促反应。",
+      "finding": "研究将 32 个基因涉及的反应网络划为四个模块，在烟草中实现紫杉醇从头合成，产量达到与红豆杉针叶相近的水平。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.031",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43198520/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.030",
+      "title": "Caging of membrane-to-cortex attachment proteins can trigger cellular symmetry breaking",
+      "zh": "膜与细胞皮层连接蛋白的局部受限可触发细胞对称性破缺",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-16",
+      "groups": [
+        "other"
+      ],
+      "question": "细胞周边微小的物理变化如何发展为定向铺展？",
+      "method": "结合计算模拟、体外重构和细胞实验，改变膜黏度与膜－皮层连接蛋白长度，观察皮层动力学。",
+      "finding": "肌动蛋白皮层限制连接蛋白运动，可放大局部变化，引起收缩性不对称，并影响细胞铺展方向。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.030",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43211632/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.026",
+      "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction",
+      "zh": "酮体受体 HCAR2 的常见错义变异与人类代谢异常有关",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "other"
+      ],
+      "question": "HCAR2 的常见变异如何影响脂肪细胞功能和代谢健康？",
+      "method": "结合欧洲人群遗传关联分析、携带同源变异的小鼠和脂肪组织实验，考察受体表达与脂解功能。",
+      "finding": "p.R311C 变异降低受体表面表达。人群中携带者的腰臀比及多项代谢综合征指标偏高，同源变异小鼠出现胰岛素抵抗和肝脂增加。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.026",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43186661/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.024",
+      "title": "Catecholamines confer cuproptosis susceptibility for cancer therapy",
+      "zh": "儿茶酚胺提高肿瘤对铜死亡的敏感性",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "other"
+      ],
+      "question": "儿茶酚胺代谢是否影响肿瘤细胞发生铜依赖性死亡的阈值？",
+      "method": "研究者在肿瘤细胞和肿瘤模型中调节儿茶酚胺代谢，测量一价铜水平，比较铜死亡与放疗反应。",
+      "finding": "左旋多巴和多巴胺提高了细胞内一价铜水平，并增强模型对铜死亡的敏感性。在耐放疗肿瘤模型中，增强铜死亡伴随放疗效果改善。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.024",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43166480/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.017",
+      "title": "Learning patient similarity from tumor genomics for precision oncology",
+      "zh": "利用肿瘤基因组学习患者相似性以辅助精准肿瘤学",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "other"
+      ],
+      "question": "缺乏可用生物标志物时，基因组相近患者的临床结局能否提供治疗线索？",
+      "method": "研究者以乳腺癌及泛癌种真实世界临床基因组数据训练深度学习模型，按肿瘤基因组相似性比较患者亚群的治疗结局。",
+      "finding": "模型识别出具有相似治疗结局的亚群，包括部分缺少可操作标志物的患者。这些回顾性关联可为后续验证提供依据。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.017",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43166479/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.011",
+      "title": "Transposable element co-option drives transcription factor neofunctionalization",
+      "zh": "转座元件被利用后可赋予转录因子新功能",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "转座元件来源的序列能否改变转录因子的组装和调控功能？",
+      "method": "研究者追溯部分 KRAB 锌指蛋白中 DUF3669 结构域的起源，并在人胚胎干细胞中分析蛋白组装、基因组定位和谱系调控。",
+      "finding": "DUF3669 来源于 LINE-1 的片段，可促进锌指蛋白形成三聚体及聚集体，同时改变其基因组募集与细胞谱系调控活性。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.011",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43160208/",
+      "backfilledOn": "2026-12-28"
+    }
+  ],
+  "updatedAt": "2026-12-28T00:58:08Z"
 }

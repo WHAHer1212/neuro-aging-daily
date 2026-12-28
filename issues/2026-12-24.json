@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "status": "partial",
-  "coverageNote": "已核实 12 月 23 日首次在线发表的原创研究 29 篇，其中神经生物学 21 篇、衰老 3 篇、其它生物学 5 篇（均来自 Nature 主刊）。今晨复核补录 7 篇：SNCA-AS1 与突触功能、成年鱼脑图谱、AI 睡眠分期、仿生膝感觉与控制、光控膈神经刺激、硬脑膜动静脉瘘分级、视网膜移植细胞追踪。部分 Crossref 查询受限，数据库收录仍可能滞后，本期标记为 partial。",
+  "coverageNote": "12 月 28 日补录 Cell 主刊研究 3 篇。按 DOI 去重后，本期首发研究共 32 篇，其中神经生物学 21 篇，衰老 3 篇，其它生物学 8 篇。跨栏研究分别计入对应栏目。此前核查记录：已核实 12 月 23 日首次在线发表的原创研究 29 篇，其中神经生物学 21 篇、衰老 3 篇、其它生物学 5 篇（均来自 Nature 主刊）。今晨复核补录 7 篇：SNCA-AS1 与突触功能、成年鱼脑图谱、AI 睡眠分期、仿生膝感觉与控制、光控膈神经刺激、硬脑膜动静脉瘘分级、视网膜移植细胞追踪。部分 Crossref 查询受限，数据库收录仍可能滞后，本期标记为 partial。",
   "articles": [
     {
       "doi": "10.1038/s41586-026-11451-1",
@@ -502,7 +502,64 @@
       "finding": "结果显示这种凝聚体能够影响颗粒内部核心的形态，为理解病毒成熟提供了物理层面的解释。",
       "source": "https://www.nature.com/articles/s41586-026-11420-8",
       "jifSource": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.036",
+      "title": "Exhaustion-proof TCR-T cells for solid tumors through recalibration of TCR signaling",
+      "zh": "调节 TCR 信号以提高实体瘤治疗中 TCR-T 细胞的抗耗竭能力",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "other"
+      ],
+      "question": "能否在持续抗原刺激下保留 T 细胞的抗肿瘤作用？",
+      "method": "研究者在原代 TCR-T 细胞中比较多种受体信号变体，测量增殖、杀伤和耗竭，并在多个实体瘤模型中评价疗效。",
+      "finding": "筛选出的受体变体在持续刺激下保持较强的增殖和杀伤能力，耗竭表型减轻，在所测模型中的抗肿瘤效果优于常规 TCR-T 细胞。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.036",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43233977/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.035",
+      "title": "Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses",
+      "zh": "Synapse-seq 揭示细胞毒性 CD4⁺ T 细胞对人抗体应答的抑制作用",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "other"
+      ],
+      "question": "人 CD4⁺ T 细胞如何通过与 B 细胞接触调节抗体产生？",
+      "method": "研究者在人脾类器官中用成像分选结合转录组测序分析相互接触的 T、B 细胞，再通过敲除细胞毒性相关基因检验其作用。",
+      "finding": "与 B 细胞接触的一群调节性 T 细胞高表达穿孔素和颗粒酶。敲除相关基因后，类器官对核自身抗原及病毒抗原的抗体应答均增强。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.035",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43233976/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.034",
+      "title": "RNA-templated gene synthesis converges on membrane depolarization for antiviral defense",
+      "zh": "RNA 模板指导的基因合成通过膜去极化参与细菌抗噬菌体防御",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-23",
+      "groups": [
+        "other"
+      ],
+      "question": "不同细菌从 RNA 模板生成的防御产物是否具有共同作用？",
+      "method": "比较多个细菌类群的防御系统，并测量代表性产物对细胞生长、膜电位和噬菌体防御的影响。",
+      "finding": "尽管产物的序列差异很大，多种产物均能引起膜去极化，伴随细胞能量储备下降。研究将这些共同的生理变化与抗噬菌体作用联系起来。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.034",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43233975/",
+      "backfilledOn": "2026-12-28"
     }
   ],
-  "updatedAt": "2026-12-24T01:10:16Z"
+  "updatedAt": "2026-12-28T00:58:08Z"
 }

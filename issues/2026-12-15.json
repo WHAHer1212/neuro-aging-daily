@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "status": "partial",
-  "coverageNote": "09:00 复核补录 4 篇神经生物学研究，涉及卒中后运动皮层刺激、脊髓硬膜动静脉瘘、轻链淀粉样变性周围神经病和脑震荡恢复。此前已核实 20 篇；神经生物学 18 篇，衰老 3 篇，肠道微生物代谢物与脑老化研究在两栏均收录。三本主刊暂未核实到当日首发的其它生物学原创研究。部分期刊索引和候选原文未能完整核查。 12 月 19 日补录 SLC6A1 相关中间神经元迁移研究 1 篇。本期累计核实 21 篇，神经生物学 19 篇、衰老 3 篇，其中 1 篇跨栏。",
+  "coverageNote": "12 月 28 日补录 Cell 主刊研究 1 篇。按 DOI 去重后，本期首发研究共 22 篇，其中神经生物学 19 篇，衰老 3 篇，其它生物学 1 篇。跨栏研究分别计入对应栏目。此前核查记录：09:00 复核补录 4 篇神经生物学研究，涉及卒中后运动皮层刺激、脊髓硬膜动静脉瘘、轻链淀粉样变性周围神经病和脑震荡恢复。此前已核实 20 篇；神经生物学 18 篇，衰老 3 篇，肠道微生物代谢物与脑老化研究在两栏均收录。三本主刊暂未核实到当日首发的其它生物学原创研究。部分期刊索引和候选原文未能完整核查。 12 月 19 日补录 SLC6A1 相关中间神经元迁移研究 1 篇。本期累计核实 21 篇，神经生物学 19 篇、衰老 3 篇，其中 1 篇跨栏。",
   "articles": [
     {
       "doi": "10.1038/s41564-026-02532-y",
@@ -365,7 +365,26 @@
       "source": "https://doi.org/10.1016/j.neuron.2026.11.012",
       "jifSource": "https://www.bioxbio.com/journal/NEURON",
       "backfill": true
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.026",
+      "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction",
+      "zh": "酮体受体 HCAR2 的常见错义变异与人类代谢异常有关",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-14",
+      "groups": [
+        "other"
+      ],
+      "question": "HCAR2 的常见变异如何影响脂肪细胞功能和代谢健康？",
+      "method": "结合欧洲人群遗传关联分析、携带同源变异的小鼠和脂肪组织实验，考察受体表达与脂解功能。",
+      "finding": "p.R311C 变异降低受体表面表达。人群中携带者的腰臀比及多项代谢综合征指标偏高，同源变异小鼠出现胰岛素抵抗和肝脂增加。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.026",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43186661/",
+      "backfilledOn": "2026-12-28"
     }
   ],
-  "updatedAt": "2026-12-19T00:01:27Z"
+  "updatedAt": "2026-12-28T00:58:08Z"
 }

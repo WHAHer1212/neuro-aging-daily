@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "status": "partial",
-  "coverageNote": "已按 DOI 去重。09:00 复核补录《中老年人的衰弱轨迹与睡眠、认知和抑郁症状的关联》。数字为目前已核实篇数，跨栏研究分别计数。部分期刊的在线首发索引仍不完整，Science 和 Cell 主刊的其它生物学研究仍待补全核查。",
+  "coverageNote": "12 月 28 日补录 Cell 主刊研究 2 篇。按 DOI 去重后，本期首发研究共 37 篇，其中神经生物学 18 篇，衰老 8 篇，其它生物学 13 篇。跨栏研究分别计入对应栏目。此前核查记录：已按 DOI 去重。09:00 复核补录《中老年人的衰弱轨迹与睡眠、认知和抑郁症状的关联》。数字为目前已核实篇数，跨栏研究分别计数。部分期刊的在线首发索引仍不完整，Science 和 Cell 主刊的其它生物学研究仍待补全核查。",
   "articles": [
     {
       "doi": "10.1038/s41586-026-11362-1",
@@ -600,7 +600,45 @@
       "source": "https://www.nature.com/articles/s41514-026-00576-2",
       "jifSource": "https://www.nature.com/npjamd/journal-impact",
       "supplemental": true
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.012",
+      "title": "Cryo-EM structures of brain-derived metabotropic glutamate receptors",
+      "zh": "脑组织来源的代谢型谷氨酸受体的冷冻电镜结构",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "neuro"
+      ],
+      "question": "天然突触前谷氨酸受体有哪些组装方式和构象？",
+      "method": "研究者在小鼠中标记内源 mGluR2，用快速免疫纯化分离复合物，再结合蛋白质组学与冷冻电镜分析。",
+      "finding": "观察到同源和异源二聚体、活化和非活化构象，以及结合和未结合 G 蛋白的复合物。天然三元复合物呈现出与先前重组体系不同的结构特征。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.012",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43160209/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.011",
+      "title": "Transposable element co-option drives transcription factor neofunctionalization",
+      "zh": "转座元件被利用后可赋予转录因子新功能",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-09",
+      "groups": [
+        "other"
+      ],
+      "question": "转座元件来源的序列能否改变转录因子的组装和调控功能？",
+      "method": "研究者追溯部分 KRAB 锌指蛋白中 DUF3669 结构域的起源，并在人胚胎干细胞中分析蛋白组装、基因组定位和谱系调控。",
+      "finding": "DUF3669 来源于 LINE-1 的片段，可促进锌指蛋白形成三聚体及聚集体，同时改变其基因组募集与细胞谱系调控活性。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.011",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43160208/",
+      "backfilledOn": "2026-12-28"
     }
   ],
-  "updatedAt": "2026-12-10T01:06:33Z"
+  "updatedAt": "2026-12-28T00:58:08Z"
 }

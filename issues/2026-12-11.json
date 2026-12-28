@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "status": "partial",
-  "coverageNote": "09:00 复核补录《六个老龄队列中，身体功能与认知变化如何区分五年死亡风险》。篇数为已核实的 12 月 10 日首发原创研究，同一 DOI 去重，跨栏研究分别计数。部分期刊索引覆盖仍不完整。",
+  "coverageNote": "12 月 28 日补录 Cell 主刊研究 2 篇。按 DOI 去重后，本期首发研究共 35 篇，其中神经生物学 22 篇，衰老 7 篇，其它生物学 10 篇。跨栏研究分别计入对应栏目。此前核查记录：09:00 复核补录《六个老龄队列中，身体功能与认知变化如何区分五年死亡风险》。篇数为已核实的 12 月 10 日首发原创研究，同一 DOI 去重，跨栏研究分别计数。部分期刊索引覆盖仍不完整。",
   "articles": [
     {
       "doi": "10.1109/TMI.2026.3762346",
@@ -568,7 +568,45 @@
       "source": "https://www.nature.com/articles/s41514-026-00607-y",
       "jifSource": "https://www.nature.com/npjamd/journal-impact",
       "supplemental": true
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.024",
+      "title": "Catecholamines confer cuproptosis susceptibility for cancer therapy",
+      "zh": "儿茶酚胺提高肿瘤对铜死亡的敏感性",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "other"
+      ],
+      "question": "儿茶酚胺代谢是否影响肿瘤细胞发生铜依赖性死亡的阈值？",
+      "method": "研究者在肿瘤细胞和肿瘤模型中调节儿茶酚胺代谢，测量一价铜水平，比较铜死亡与放疗反应。",
+      "finding": "左旋多巴和多巴胺提高了细胞内一价铜水平，并增强模型对铜死亡的敏感性。在耐放疗肿瘤模型中，增强铜死亡伴随放疗效果改善。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.024",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43166480/",
+      "backfilledOn": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.017",
+      "title": "Learning patient similarity from tumor genomics for precision oncology",
+      "zh": "利用肿瘤基因组学习患者相似性以辅助精准肿瘤学",
+      "journal": "Cell",
+      "jif": 45.1,
+      "year": 2025,
+      "date": "2026-12-10",
+      "groups": [
+        "other"
+      ],
+      "question": "缺乏可用生物标志物时，基因组相近患者的临床结局能否提供治疗线索？",
+      "method": "研究者以乳腺癌及泛癌种真实世界临床基因组数据训练深度学习模型，按肿瘤基因组相似性比较患者亚群的治疗结局。",
+      "finding": "模型识别出具有相似治疗结局的亚群，包括部分缺少可操作标志物的患者。这些回顾性关联可为后续验证提供依据。",
+      "source": "https://doi.org/10.1016/j.cell.2026.11.017",
+      "jifSource": "https://www.bioxbio.com/journal/CELL",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43166479/",
+      "backfilledOn": "2026-12-28"
     }
   ],
-  "updatedAt": "2026-12-11T01:01:52Z"
+  "updatedAt": "2026-12-28T00:58:08Z"
 }
