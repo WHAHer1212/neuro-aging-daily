@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "status": "partial",
-  "coverageNote": "已核实 12 月 22 日首次在线发表的原创研究 13 篇，其中神经生物学 12 篇、衰老 1 篇。早间复核补录 4 篇，涉及戒断期间的缰核连接、视神经脊髓炎中的 FKBP51、缺血性卒中中的线粒体保护及乙型脑炎模型中的 CD73。其它主刊生物学暂未核实到合格条目。部分 Crossref 查询仍受限，覆盖不全。往日补录另列 4 篇，均于 12 月 21 日首发，已归入 12 月 22 日刊。",
+  "coverageNote": "已核实 12 月 22 日首次在线发表的原创研究 14 篇，其中神经生物学 13 篇、衰老 1 篇。早间复核补录 4 篇，涉及戒断期间的缰核连接、视神经脊髓炎中的 FKBP51、缺血性卒中中的线粒体保护及乙型脑炎模型中的 CD73。其它主刊生物学暂未核实到合格条目。部分 Crossref 查询仍受限，覆盖不全。往日补录另列 4 篇，均于 12 月 21 日首发，已归入 12 月 22 日刊。 12 月 29 日补录 Neuron 论文《局部突触可塑性与预测编码如何产生网格细胞样活动》。",
   "articles": [
     {
       "doi": "10.1186/s13024-026-01011-6",
@@ -301,7 +301,26 @@
       "source": "https://doi.org/10.1186/s12974-026-04175-6",
       "jifSource": "https://link.springer.com/journal/12974",
       "backfilled": true
+    },
+    {
+      "doi": "10.1016/j.neuron.2026.11.021",
+      "title": "Grid cells emerge from predictive coding with local synaptic plasticity",
+      "zh": "局部突触可塑性与预测编码如何产生网格细胞样活动",
+      "journal": "Neuron",
+      "jif": 16.9,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "内嗅皮层网格细胞规则的六角形空间放电模式，能否由局部学习规则逐步形成？",
+      "method": "研究者训练时序预测编码网络进行路径积分，追踪采用局部赫布学习规则的模型单元在训练期间的空间响应，并考察改变环境形状后的表现。",
+      "finding": "模型单元先形成稀疏的多峰空间响应，随后逐步形成六角格。既往学习还会影响模型转入梯形环境后的网格变形。这些结果提出了可用生理实验检验的学习机制。",
+      "source": "https://doi.org/10.1016/j.neuron.2026.11.021",
+      "jifSource": "https://www.bioxbio.com/journal/NEURON",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43227946/",
+      "backfilledOn": "2026-12-29"
     }
   ],
-  "updatedAt": "2026-12-23T01:03:19Z"
+  "updatedAt": "2026-12-29T01:00:12Z"
 }

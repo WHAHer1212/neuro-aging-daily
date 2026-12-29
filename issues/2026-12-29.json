@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "status": "partial",
-  "coverageNote": "本期核实 12 月 28 日首发原创研究 7 篇。神经生物学 6 篇，衰老 2 篇，其中颅内动脉瘤的细胞衰老研究跨两栏。Cell 主刊的人体多组织蛋白质图谱归入衰老栏。其它生物学栏目暂未核实到合格条目。已筛查 PubMed 当日电子发表记录并与 Crossref、出版社目录交叉核查；部分 Crossref 分页受限，数据库收录仍可能延迟。",
+  "coverageNote": "复核 PubMed、Crossref 和出版社目录后，12 月 28 日首发研究共核实 7 篇。神经生物学 6 篇，衰老 2 篇，颅内动脉瘤的细胞衰老研究同时计入两栏。Cell 主刊的多组织蛋白质图谱归入衰老栏。其它生物学栏目暂未核实到合格条目。另补录 Neuron 原创研究 2 篇，分别归入 12 月 22 日刊和 23 日刊，详见「往日补录」。部分 Crossref 查询仍受限，晚收录论文可能尚未出现。",
   "articles": [
     {
       "doi": "10.1001/jamaneurol.2026.4884",
@@ -122,7 +122,45 @@
       "finding": "研究识别出 14 例患者，其中 8 例为脂肪酸 β 氧化障碍，5 例为他汀相关肌病，1 例为血清阴性炎性肌病。病例系列揭示了表型差异，无法单凭时间先后确定药物因果关系。",
       "source": "https://doi.org/10.1001/jamaneurol.2026.4996",
       "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/jama-neurology-262"
+    },
+    {
+      "doi": "10.1016/j.neuron.2026.11.021",
+      "title": "Grid cells emerge from predictive coding with local synaptic plasticity",
+      "zh": "局部突触可塑性与预测编码如何产生网格细胞样活动",
+      "journal": "Neuron",
+      "jif": 16.9,
+      "year": 2025,
+      "date": "2026-12-22",
+      "groups": [
+        "neuro"
+      ],
+      "question": "内嗅皮层网格细胞规则的六角形空间放电模式，能否由局部学习规则逐步形成？",
+      "method": "研究者训练时序预测编码网络进行路径积分，追踪采用局部赫布学习规则的模型单元在训练期间的空间响应，并考察改变环境形状后的表现。",
+      "finding": "模型单元先形成稀疏的多峰空间响应，随后逐步形成六角格。既往学习还会影响模型转入梯形环境后的网格变形。这些结果提出了可用生理实验检验的学习机制。",
+      "source": "https://doi.org/10.1016/j.neuron.2026.11.021",
+      "jifSource": "https://www.bioxbio.com/journal/NEURON",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43227946/",
+      "backfilledOn": "2026-12-29"
+    },
+    {
+      "doi": "10.1016/j.neuron.2026.11.020",
+      "title": "Stimulus novelty uncovers coding diversity in survey of visual cortex",
+      "zh": "新奇视觉刺激揭示小鼠视觉皮层神经元的编码差异",
+      "journal": "Neuron",
+      "jif": 16.9,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "面对熟悉和新出现的图像，同一遗传类型的神经元是否执行相同功能？",
+      "method": "小鼠在熟悉与新奇图像之间执行视觉变化检测任务。研究者跨场次追踪数以万计的兴奋性神经元及 Sst、Vip 抑制性神经元，按编码特征聚类。",
+      "finding": "研究识别出约十二个功能亚群。不同 Vip 亚群分别编码新奇图像、预期图像的缺失或行为特征；部分 Sst 亚群偏好熟悉刺激，或在遇到新奇刺激时受到抑制。",
+      "source": "https://doi.org/10.1016/j.neuron.2026.11.020",
+      "jifSource": "https://www.bioxbio.com/journal/NEURON",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43223196/",
+      "backfilledOn": "2026-12-29"
     }
   ],
-  "updatedAt": "2026-12-28T23:59:46Z"
+  "updatedAt": "2026-12-29T01:00:12Z"
 }

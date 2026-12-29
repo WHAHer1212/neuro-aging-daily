@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "status": "partial",
-  "coverageNote": "已核实 12 月 21 日首次在线发表的原创研究 26 篇。神经生物学 25 篇，衰老 4 篇，3 篇跨栏。12 月 23 日补录 4 篇。其它主刊生物学暂未核实到合格条目。部分 Crossref 查询受限，仍可能有遗漏。另列 1 篇 12 月 18 日首发的 Cell 研究，已补入 12 月 19 日刊。",
+  "coverageNote": "已核实 12 月 21 日首次在线发表的原创研究 27 篇。神经生物学 26 篇，衰老 4 篇，3 篇跨栏。12 月 23 日补录 4 篇。其它主刊生物学暂未核实到合格条目。部分 Crossref 查询受限，仍可能有遗漏。另列 1 篇 12 月 18 日首发的 Cell 研究，已补入 12 月 19 日刊。 12 月 29 日补录 Neuron 论文《新奇视觉刺激揭示小鼠视觉皮层神经元的编码差异》。",
   "articles": [
     {
       "doi": "10.1038/s41514-026-00510-6",
@@ -469,7 +469,26 @@
       "finding": "临床试验中期分析显示，PET 信号与组织学衰老标志相关，并揭示治疗后同一肿瘤内部的衰老程度存在明显差异。",
       "source": "https://doi.org/10.1016/j.cell.2026.11.032",
       "jifSource": "https://www.bioxbio.com/journal/CELL"
+    },
+    {
+      "doi": "10.1016/j.neuron.2026.11.020",
+      "title": "Stimulus novelty uncovers coding diversity in survey of visual cortex",
+      "zh": "新奇视觉刺激揭示小鼠视觉皮层神经元的编码差异",
+      "journal": "Neuron",
+      "jif": 16.9,
+      "year": 2025,
+      "date": "2026-12-21",
+      "groups": [
+        "neuro"
+      ],
+      "question": "面对熟悉和新出现的图像，同一遗传类型的神经元是否执行相同功能？",
+      "method": "小鼠在熟悉与新奇图像之间执行视觉变化检测任务。研究者跨场次追踪数以万计的兴奋性神经元及 Sst、Vip 抑制性神经元，按编码特征聚类。",
+      "finding": "研究识别出约十二个功能亚群。不同 Vip 亚群分别编码新奇图像、预期图像的缺失或行为特征；部分 Sst 亚群偏好熟悉刺激，或在遇到新奇刺激时受到抑制。",
+      "source": "https://doi.org/10.1016/j.neuron.2026.11.020",
+      "jifSource": "https://www.bioxbio.com/journal/NEURON",
+      "publicationDateSource": "https://pubmed.ncbi.nlm.nih.gov/43223196/",
+      "backfilledOn": "2026-12-29"
     }
   ],
-  "updatedAt": "2026-12-23T00:00:25Z"
+  "updatedAt": "2026-12-29T01:00:12Z"
 }
