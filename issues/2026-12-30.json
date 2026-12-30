@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "status": "partial",
-  "coverageNote": "已核实 12 月 29 日首发原创研究 4 篇。神经生物学 4 篇，衰老 1 篇，其中绝经年龄与 APOE ε4 的研究同时计入两栏。其它生物学栏目暂未核实到 Nature、Science 或 Cell 主刊的合格条目。已检索 PubMed、Crossref 和期刊目录；部分 Crossref 查询受到限流，数据库也可能延迟收录。",
+  "coverageNote": "09:00 复核补录两篇：小胶质细胞衰老与化疗后神经痛、机器学习辅助超声镇痛。12 月 29 日首发研究共核实 6 篇，神经生物学 6 篇、衰老 2 篇，其中 2 篇跨栏。其它生物学暂未核实到三本主刊的合格条目。部分 Crossref 查询受限，Science 和 Cell 的在线目录未能完整核查。",
   "articles": [
     {
       "doi": "10.1001/jamanetworkopen.2026.50783",
@@ -20,6 +20,43 @@
       "finding": "两个数据集均显示，绝经较早时，携带 APOE ε4 与记忆下降、脑萎缩之间的关联更强。这项观察性研究提示生殖衰老时间可能影响遗传易感性的表现，尚不能据此推断改变绝经时间的效果。",
       "source": "https://doi.org/10.1001/jamanetworkopen.2026.50783",
       "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/jama-network-open-14871"
+    },
+    {
+      "doi": "10.1002/advs.79467",
+      "title": "Ginseng-Derived Carbon Dot-Based Cerium Nanozymes Alleviate Chemotherapy-Induced Neuropathic Pain by Targeting the Microglial Senescence-Ferroptosis Positive Feedback Loop",
+      "zh": "靶向小胶质细胞衰老与铁死亡的正反馈循环，缓解化疗诱导的神经病理性疼痛",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-29",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "奥沙利铂引起的痛觉过敏为何持续？阻断脊髓小胶质细胞衰老和铁死亡之间的相互作用能否缓解疼痛？",
+      "method": "研究者在奥沙利铂诱导的神经病理性疼痛小鼠中分析小胶质细胞的变化，并利用靶向小胶质细胞的人参碳点铈纳米酶，检测自由基、衰老及铁死亡相关指标和痛觉反应。",
+      "finding": "小胶质细胞衰老与铁死亡相互促进。纳米酶降低了 p16 和 ACSL4 的表达并清除自由基，处理后小鼠的痛觉过敏持续减轻。",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/21983844",
+      "source": "https://doi.org/10.1002/advs.79467",
+      "supplemental": true
+    },
+    {
+      "doi": "10.1021/jacs.6c21877",
+      "title": "Machine-Learning-Guided Design of Host-Guest Nanotherapeutics for Ultrasound-Programmable Drug Delivery in Pain Management",
+      "zh": "机器学习指导载药材料设计，实现超声按需镇痛",
+      "journal": "Journal of the American Chemical Society",
+      "jif": 16.6,
+      "year": 2025,
+      "date": "2026-12-29",
+      "groups": [
+        "neuro"
+      ],
+      "question": "能否预测哪些药物适合装入氢键有机框架，并用聚焦超声反复触发局部镇痛？",
+      "method": "研究者用 45 条实测载药记录训练模型，从约 250 个候选药物中筛选组合，在体外记录神经元钙活动，并在大鼠中评估神经周围给药后的镇痛效果。",
+      "finding": "部分组合实测载药量达到约 30%（质量分数）。超声触发释药后，体外神经元钙活动迅速下降。大鼠单次给药后，连续七天每天施加超声均可触发镇痛。",
+      "jifSource": "https://pubs.acs.org/journal/jacsat/",
+      "source": "https://doi.org/10.1021/jacs.6c21877",
+      "supplemental": true
     },
     {
       "doi": "10.1093/brain/awag463",
@@ -73,5 +110,5 @@
       "jifSource": "https://www.bioxbio.com/journal/ADV-FUNCT-MATER"
     }
   ],
-  "updatedAt": "2026-12-29T23:59:55Z"
+  "updatedAt": "2026-12-30T01:02:01Z"
 }
