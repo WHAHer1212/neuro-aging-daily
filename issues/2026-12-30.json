@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-30",
+  "status": "partial",
+  "coverageNote": "已核实 12 月 29 日首发原创研究 4 篇。神经生物学 4 篇，衰老 1 篇，其中绝经年龄与 APOE ε4 的研究同时计入两栏。其它生物学栏目暂未核实到 Nature、Science 或 Cell 主刊的合格条目。已检索 PubMed、Crossref 和期刊目录；部分 Crossref 查询受到限流，数据库也可能延迟收录。",
+  "articles": [
+    {
+      "doi": "10.1001/jamanetworkopen.2026.50783",
+      "title": "Age at Menopause and Apolipoprotein E ε4 in Alzheimer Disease",
+      "zh": "绝经年龄与 APOE ε4 对阿尔茨海默病相关变化的共同影响",
+      "journal": "JAMA Network Open",
+      "jif": 11.7,
+      "year": 2025,
+      "date": "2026-12-29",
+      "groups": [
+        "neuro",
+        "aging"
+      ],
+      "question": "较早绝经是否会改变 APOE ε4 携带者随年龄增长出现记忆下降和脑萎缩的风险？",
+      "method": "研究整合 ROS/MAP/MARS 和 WRAP 两组独立数据，共纳入 3,137 名绝经后女性。研究者结合自报绝经年龄、APOE 分型、重复记忆测验和脑 MRI，检验绝经年龄与基因型的交互作用。",
+      "finding": "两个数据集均显示，绝经较早时，携带 APOE ε4 与记忆下降、脑萎缩之间的关联更强。这项观察性研究提示生殖衰老时间可能影响遗传易感性的表现，尚不能据此推断改变绝经时间的效果。",
+      "source": "https://doi.org/10.1001/jamanetworkopen.2026.50783",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/jama-network-open-14871"
+    },
+    {
+      "doi": "10.1093/brain/awag463",
+      "title": "Intra-CSF gene therapy encoding covalently linked HEXA enzyme reverses Sandhoff disease",
+      "zh": "编码共价连接型 HEXA 酶的脑脊液基因治疗逆转 Sandhoff 病小鼠的病理改变",
+      "journal": "Brain",
+      "jif": 12.7,
+      "year": 2025,
+      "date": "2026-12-29",
+      "groups": [
+        "neuro"
+      ],
+      "question": "恢复缺失的 HEXA 酶活性，能否减轻 Sandhoff 病小鼠脑内脂质蓄积并改善运动功能？",
+      "method": "研究者在患病小鼠中评估一种表达连接型 HEXA 酶的基因治疗，比较脑内 GM2 神经节苷脂、溶酶体功能、运动表现和生存期。",
+      "finding": "治疗后，小鼠脑内 GM2 和继发性胆固醇蓄积消退，运动协调与平衡改善。治疗组中位生存期约为两年，未治疗组约为四个月。该结果来自疾病模型，尚缺少人体疗效证据。",
+      "source": "https://doi.org/10.1093/brain/awag463",
+      "jifSource": "https://academic.oup.com/brain/pages/About"
+    },
+    {
+      "doi": "10.1093/neuonc/noag318",
+      "title": "Neurocognitive Outcomes in the Context of Reduced Radiotherapy Exposure in Children with Medulloblastoma: A Report from the Children's Oncology Group (COG)",
+      "zh": "减少放疗暴露后儿童髓母细胞瘤患者的长期认知结局",
+      "journal": "Neuro-Oncology",
+      "jif": 13.1,
+      "year": 2025,
+      "date": "2026-12-29",
+      "groups": [
+        "neuro"
+      ],
+      "question": "对标准风险髓母细胞瘤患儿，缩小局部追加照射范围或降低全脑全脊髓照射剂量，能否改善长期认知结局？",
+      "method": "在 ACNS0331 试验纳入的 464 名患儿中，353 人提供了认知资料。研究者分析诊断后 4 至 72 个月的测验，用混合效应模型比较不同放疗方案下的认知变化。",
+      "finding": "多数认知领域的平均得分保持稳定。缩小追加照射范围未显著改变认知表现。8 岁以下儿童接受较低剂量全脑全脊髓照射时，智商得分的变化趋势较好，但该组的生存结局较差，解释认知获益时须一并考虑。",
+      "source": "https://doi.org/10.1093/neuonc/noag318",
+      "jifSource": "https://academic.oup.com/neuro-oncology/pages/about"
+    },
+    {
+      "doi": "10.1002/adfm.80605",
+      "title": "Sequential Neurovascular-Ionic Signaling Drives Coupled Bone Regeneration",
+      "zh": "按时间先后调节神经血管信号与离子信号促进骨再生",
+      "journal": "Advanced Functional Materials",
+      "jif": 19.9,
+      "year": 2025,
+      "date": "2026-12-29",
+      "groups": [
+        "neuro"
+      ],
+      "question": "骨缺损修复过程中，先募集感觉神经和血管，再提供促成骨信号，能否改善修复？",
+      "method": "研究者构建分阶段释放信号的多孔支架，检测感觉神经元、血管内皮细胞及成骨细胞的响应，并在体内骨缺损模型中评估神经血管网络和骨修复。",
+      "finding": "早期刺激增强了感觉神经元的 MAPK–ERK 信号与 CGRP 分泌，促进神经和血管网络形成。随后释放的离子促进基质沉积和矿化，体内模型中的骨缺损修复加快。",
+      "source": "https://doi.org/10.1002/adfm.80605",
+      "jifSource": "https://www.bioxbio.com/journal/ADV-FUNCT-MATER"
+    }
+  ],
+  "updatedAt": "2026-12-29T23:59:55Z"
+}
