@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-31",
+  "status": "partial",
+  "coverageNote": "已核实 12 月 30 日首次在线发表的脑血管研究 6 篇。衰老及三本主刊其它生物学栏目目前尚无已核实条目。部分 Crossref 记录的在线日期晚于期刊标示的首次发表日，已排除核实为早期发表的候选；索引和期刊目录的覆盖仍不完整。",
+  "articles": [
+    {
+      "doi": "10.1161/strokeaha.126.058000",
+      "title": "Bodyweight Loss Is a Key Long-Term Predictor of Stroke Lesion Volume and Behavioral Deficits Among SPAN Mouse Models",
+      "zh": "卒中小鼠的体重下降与长期行为缺陷和脑损伤体积相关",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-30",
+      "groups": [
+        "neuro"
+      ],
+      "question": "卒中后体重变化能否比常用行为评分更好地反映脑损伤？",
+      "method": "研究分析了 SPAN 研究一个中心的 202 只年轻、肥胖或老龄小鼠，比较第 3 天 MRI 病灶体积与第 30 天体重、神经功能评分及转角试验表现。",
+      "finding": "第 30 天体重下降与早期病灶体积的相关性强于两项行为指标。将体重变化纳入模型后，病灶体积的解释率从约 23% 升至 41%。",
+      "source": "https://doi.org/10.1161/strokeaha.126.058000",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/stroke-404"
+    },
+    {
+      "doi": "10.1148/radiol.253647",
+      "title": "Thrombectomy Versus Best Medical Management in Childhood Posterior Circulation Stroke",
+      "zh": "儿童后循环缺血性卒中：血管内取栓与最佳药物治疗的比较",
+      "journal": "Radiology",
+      "jif": 17.6,
+      "year": 2025,
+      "date": "2026-12-30",
+      "groups": [
+        "neuro"
+      ],
+      "question": "后循环动脉闭塞患儿接受取栓后，神经功能恢复情况如何？",
+      "method": "研究者分析前瞻性登记队列中的 50 名患儿，其中 35 人接受取栓、15 人单用药物，比较血管再通、出院时神经功能和 90 天残疾程度。",
+      "finding": "可评估的 34 名取栓患儿中有 31 人成功再通。两组 90 天残疾评分的直接比较未见显著差异；校正基线严重程度后，取栓与较好的功能结局相关。",
+      "source": "https://doi.org/10.1148/radiol.253647",
+      "jifSource": "https://www.rsna.org/journals"
+    },
+    {
+      "doi": "10.1161/strokeaha.126.057062",
+      "title": "Recombinant Factor VIIa in Participants With a Spot Sign on CT Angiography: A Prespecified Analysis of the FASTEST Trial",
+      "zh": "CT 血管造影有点征的脑出血患者：FASTEST 试验的预设亚组分析",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-30",
+      "groups": [
+        "neuro"
+      ],
+      "question": "活动性出血的影像标志能否识别更可能从早期止血治疗获益的患者？",
+      "method": "研究分析随机试验中 CT 血管造影有点征的 148 人，比较重组活化凝血因子 VII 与安慰剂组的血肿扩大和功能结局。",
+      "finding": "24 小时内两组脑内血肿平均分别增大 4.2 和 13.6 毫升。治疗组 90 天功能结局较好，但预设的 180 天主要结局未达统计学显著。",
+      "source": "https://doi.org/10.1161/strokeaha.126.057062",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/stroke-404"
+    },
+    {
+      "doi": "10.1161/strokeaha.126.057061",
+      "title": "Exploring the Time Window for Treatment With rFVIIa (Recombinant Activated Factor VII) in Patients With Intracerebral Hemorrhage",
+      "zh": "脑出血后重组活化凝血因子 VII 的潜在治疗时间窗",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-30",
+      "groups": [
+        "neuro"
+      ],
+      "question": "更早给药是否与更少的血肿扩大及更好的功能恢复有关？",
+      "method": "研究者按治疗时间重新分析 FASTEST 随机试验，考察发病后 90 分钟内接受治疗的 174 人，并以连续时间模型检验时间窗。",
+      "finding": "在早期治疗亚组中，给药组血肿扩大较少，90 天功能结局较好。这是同一试验的探索性分析，时间窗仍需独立验证。",
+      "source": "https://doi.org/10.1161/strokeaha.126.057061",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/stroke-404"
+    },
+    {
+      "doi": "10.1161/strokeaha.126.057989",
+      "title": "Time to Treatment With Tirofiban and Outcomes in Acute Ischemic Stroke Withovnut Large or Medium-Sized Vessel Occlusion",
+      "zh": "无大中血管闭塞的急性缺血性卒中：替罗非班给药时间与功能结局",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-30",
+      "groups": [
+        "neuro"
+      ],
+      "question": "替罗非班相对于阿司匹林的效果是否随治疗延迟而变化？",
+      "method": "研究者分析中国 117 个卒中中心随机试验中 1,177 名患者的资料，按发病或症状进展至治疗的间隔，比较 90 天功能结局。",
+      "finding": "模型估计的相对获益随延迟而减小。按每小时分段分析时，治疗与时间的交互作用未达显著，无法由此确定临床截止时间。",
+      "source": "https://doi.org/10.1161/strokeaha.126.057989",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/stroke-404"
+    },
+    {
+      "doi": "10.1161/strokeaha.126.058156",
+      "title": "Early Intensive Blood Pressure Lowering in Intracerebral Hemorrhage by Hypertension History",
+      "zh": "既往高血压史与脑出血后早期强化降压综合管理的效果",
+      "journal": "Stroke",
+      "jif": 11.1,
+      "year": 2025,
+      "date": "2026-12-30",
+      "groups": [
+        "neuro"
+      ],
+      "question": "既往高血压史是否影响脑出血患者对早期综合管理的反应？",
+      "method": "研究者对 INTERACT3 试验中 6,320 名患者进行事后分析，比较以早期降压为核心的综合管理与常规管理，并检验高血压史与治疗之间的交互作用。",
+      "finding": "有高血压史者接受综合管理后，6 个月死亡或残疾比例更低。两组死亡率或完整残疾等级分布的分析未显示同样明确的交互作用。",
+      "source": "https://doi.org/10.1161/strokeaha.126.058156",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/stroke-404"
+    }
+  ],
+  "updatedAt": "2026-12-31T00:00:33Z"
+}
