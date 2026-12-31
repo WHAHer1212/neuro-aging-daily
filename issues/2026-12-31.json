@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "status": "partial",
-  "coverageNote": "已核实 12 月 30 日首次在线发表的脑血管研究 6 篇。衰老及三本主刊其它生物学栏目目前尚无已核实条目。部分 Crossref 记录的在线日期晚于期刊标示的首次发表日，已排除核实为早期发表的候选；索引和期刊目录的覆盖仍不完整。",
+  "coverageNote": "上午复核补录 1 篇：可在周围神经损伤模型中按局部炎症变化启动的植入式电源。12 月 30 日首发研究已核实 7 篇，均列入神经生物学。衰老及三本主刊其它生物学栏目尚无已核实条目。部分 Crossref 查询受限，Science 与 Cell 的在线目录未能完整核查。",
   "articles": [
     {
       "doi": "10.1161/strokeaha.126.058000",
@@ -104,7 +104,25 @@
       "finding": "有高血压史者接受综合管理后，6 个月死亡或残疾比例更低。两组死亡率或完整残疾等级分布的分析未显示同样明确的交互作用。",
       "source": "https://doi.org/10.1161/strokeaha.126.058156",
       "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/stroke-404"
+    },
+    {
+      "doi": "10.1002/adma.76323",
+      "title": "Dual-Gated Injectable Biofuel Cells Enabled by Stereoselective Nanozymes and Enzyme-Responsive Hydrogels",
+      "zh": "利用立体选择性纳米酶和酶响应水凝胶构建双重门控可注射生物燃料电池",
+      "journal": "Advanced Materials",
+      "jif": 29.1,
+      "year": 2025,
+      "date": "2026-12-30",
+      "groups": [
+        "neuro"
+      ],
+      "question": "在周围神经损伤等组织环境中，可注射电源能否随局部炎症变化启动，同时在正常组织中保持低输出？",
+      "method": "研究者组合酯酶响应水凝胶和优先氧化 D-乳酸的纳米酶，测量装置的电输出，并在皮肤创伤及周围神经损伤动物模型中测试运行时间和再次启动能力。",
+      "finding": "在生理性 L-乳酸丰富的环境中，电池保持低输出。局部酯酶释放 D-乳酸后，装置可随炎症程度产生电输出，在损伤模型中持续工作达 120 小时，并可再次启动。研究验证了神经损伤部位供电的可行性，神经功能恢复效果仍待验证。",
+      "source": "https://doi.org/10.1002/adma.76323",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/15214095",
+      "supplemental": true
     }
   ],
-  "updatedAt": "2026-12-31T00:00:33Z"
+  "updatedAt": "2026-12-31T00:59:50Z"
 }
