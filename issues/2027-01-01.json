@@ -1,0 +1,229 @@
+{
+  "date": "2027-01-01",
+  "status": "partial",
+  "coverageNote": "12 月 31 日首次在线发表的研究已核实 13 篇，神经生物学 10 篇，衰老 3 篇。其它生物学栏目暂未核实到符合条件的主刊论文。已查询 PubMed、Crossref 和期刊目录；Science 与 Cell 官网目录访问受限，数据库也可能延迟收录。",
+  "articles": [
+    {
+      "doi": "10.1002/advs.79187",
+      "title": "Development of Machine Learning Models Using Passive Acoustic Mapping and B-Mode Imaging to Assess and Predict Focused Ultrasound-Mediated Blood-Brain Barrier Opening in Pediatric Patients With Diffuse Midline Glioma",
+      "zh": "利用超声成像和机器学习预测儿童弥漫性中线胶质瘤患者血脑屏障是否成功开放",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-31",
+      "groups": [
+        "neuro"
+      ],
+      "question": "超声检查能否在增强 MRI 确认前预测聚焦超声是否打开了目标区域的血脑屏障？",
+      "method": "研究者分析患儿的 27 次操作，将被动声学成像、B 型超声和定位参数输入分类模型，并在另外的胶质瘤及阿尔茨海默病患者数据中测试模型。",
+      "finding": "最佳模型的准确率为 96%，AUC 为 0.99。预测目标是屏障是否开放，研究未据此验证治疗效果。",
+      "source": "https://doi.org/10.1002/advs.79187",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/21983844"
+    },
+    {
+      "doi": "10.1002/advs.78327",
+      "title": "Epigenetic Reprogramming of Microglia Drives Synaptic Pruning and Cognitive Impairment in Fetal Growth Restriction Offspring via the DUSP7/ERK Pathway",
+      "zh": "胎儿生长受限后，小胶质细胞的表观遗传变化如何影响突触修剪和认知",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-31",
+      "groups": [
+        "neuro"
+      ],
+      "question": "胎儿生长受限后，小胶质细胞为何会过度吞噬突触？",
+      "method": "在小鼠模型中，研究者结合单细胞测序、染色质分析和 DUSP7–ERK 通路干预，测量小胶质细胞吞噬、突触变化及认知行为。",
+      "finding": "生长受限后，部分小胶质细胞的 ERK 信号过强。调节 DUSP7 或抑制 ERK 可减轻过度修剪，并改善子代小鼠的认知表现。",
+      "source": "https://doi.org/10.1002/advs.78327",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/21983844"
+    },
+    {
+      "doi": "10.1021/jacs.6c18434",
+      "title": "In Situ Single-Vesicle Electrochemistry Reveals That DJ-1 Deficiency Drives Compartment-Specific Remodeling of Dopaminergic Exocytosis across the Nigrostriatal Pathway",
+      "zh": "单囊泡测量揭示 DJ-1 缺失对黑质与纹状体多巴胺释放的不同影响",
+      "journal": "Journal of the American Chemical Society",
+      "jif": 16.6,
+      "year": 2025,
+      "date": "2026-12-31",
+      "groups": [
+        "neuro"
+      ],
+      "question": "帕金森病相关蛋白 DJ-1 缺失，是否同样影响多巴胺神经元的轴突末梢和胞体？",
+      "method": "研究者在 DJ-1 敲除小鼠的急性脑片中，用单囊泡电化学测量黑质和纹状体的囊泡多巴胺含量、释放量及融合过程。",
+      "finding": "纹状体轴突膨体的囊泡多巴胺含量和总输出下降；黑质胞体的囊泡含量保留，胞体及树突释放反而增强。",
+      "source": "https://doi.org/10.1021/jacs.6c18434",
+      "jifSource": "https://pubs.acs.org/journal/jacsat/"
+    },
+    {
+      "doi": "10.1002/advs.79184",
+      "title": "Transplantation of Human Induced Pluripotent Stem Cell (hiPSC)-Derived Motor Cortical Neurons Promotes Long-Term Neuroanatomical Reconstruction of Motor Cortical Pathways After Traumatic Brain Injury",
+      "zh": "移植人诱导多能干细胞来源的运动皮层神经元，促进脑外伤后运动通路重建",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-31",
+      "groups": [
+        "neuro"
+      ],
+      "question": "与受损脑区身份匹配的移植神经元能否长期存活并重建长程连接？",
+      "method": "研究者将人诱导多能干细胞分化为运动皮层神经元，移植至成年脑损伤模型，随后追踪轴突投射、电生理成熟和运动恢复。",
+      "finding": "移植物形成突触活动，并向包括脊髓在内的运动靶区伸出轴突。移植伴随运动改善，行为改善有多少由新连接介导仍待验证。",
+      "source": "https://doi.org/10.1002/advs.79184",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/21983844"
+    },
+    {
+      "doi": "10.1002/advs.79575",
+      "title": "Echinacoside Mitigates Radiation-Induced Brain Injury by Suppressing MAPK/Th17-Driven Neuroinflammation and Preserving Blood-Brain Barrier Integrity",
+      "zh": "松果菊苷减轻放射性脑损伤并保护血脑屏障",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-31",
+      "groups": [
+        "neuro"
+      ],
+      "question": "松果菊苷能否同时减轻颅脑照射后的神经炎症和屏障损伤？",
+      "method": "研究者结合细胞实验、全脑照射小鼠和人源血脑屏障芯片，检测行为、屏障蛋白和炎症通路。",
+      "finding": "处理后小鼠的认知和运动表现改善，海马神经发生及紧密连接蛋白得到恢复。组学结果提示 MAPK 和 Th17 相关信号减弱。",
+      "source": "https://doi.org/10.1002/advs.79575",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/21983844"
+    },
+    {
+      "doi": "10.1002/advs.79481",
+      "title": "Distinct Neural Ensembles in the Intermediodorsal/Central Medial Thalamic Nuclei Process Sensory and Affective Aspects of Pain",
+      "zh": "丘脑不同神经元群分别处理疼痛的感觉和情绪成分",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-31",
+      "groups": [
+        "neuro"
+      ],
+      "question": "伤害性刺激与疼痛引发的厌恶是否由同一丘脑神经元群处理？",
+      "method": "研究者在雄性小鼠中标记疼痛或厌恶相关神经元群，比较其活动、转录特征和投射，并分别调控这些细胞。",
+      "finding": "调控伤害感受相关细胞可改变反射和情绪行为；调控厌恶相关细胞主要改变负面情绪。两类细胞的下游投射也有差异。",
+      "source": "https://doi.org/10.1002/advs.79481",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/21983844"
+    },
+    {
+      "doi": "10.1002/advs.79126",
+      "title": "Hebbian Plasticity in the Human Third Visual Pathway is Task-Gated and Expressed as Optimized Neural Processing During Emotion Perception",
+      "zh": "人脑第三视觉通路的可塑性在情绪识别任务中选择性表达",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-31",
+      "groups": [
+        "neuro"
+      ],
+      "question": "增强颞上沟至早期视觉皮层的反馈连接后，哪些知觉任务会获益？",
+      "method": "研究者用配对经颅磁刺激改变通路活动，对比正向与反向刺激，并记录参与者识别面孔情绪或性别时的表现和事件相关电位。",
+      "finding": "增强反馈连接后，情绪辨别敏感性提高，P1 增强、N170 减弱，电位变化持续约 80 分钟。反向刺激和性别识别任务中均未观察到同样效果。",
+      "source": "https://doi.org/10.1002/advs.79126",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/21983844"
+    },
+    {
+      "doi": "10.1021/acsnano.6c16245",
+      "title": "Spatiotemporal Profiling of Epileptic Network Dynamics via Neural Electrophysiological Event Detection Biosensing",
+      "zh": "用电生理传感平台追踪癫痫样神经网络的时空变化",
+      "journal": "ACS Nano",
+      "jif": 17.3,
+      "year": 2025,
+      "date": "2026-12-31",
+      "groups": [
+        "neuro"
+      ],
+      "question": "体外神经网络从正常放电转为癫痫样活动时，放电模式如何改变？",
+      "method": "研究者建立神经元与胶质细胞共培养体系，长期记录网络电活动，并观察诱发癫痫样放电后对卡马西平的反应。",
+      "finding": "出现癫痫样活动后，高频尖峰聚集、爆发放电延长。平台还记录到卡马西平引起的电活动变化。",
+      "source": "https://doi.org/10.1021/acsnano.6c16245",
+      "jifSource": "https://www.bioxbio.com/journal/ACS-NANO"
+    },
+    {
+      "doi": "10.1002/smll.77443",
+      "title": "LIPUS-Responsive Bioactive Piezoelectric Hydrogel Reconstructs the Oxidative-Bioelectrical Microenvironment for Multimodal Facial Nerve Regeneration",
+      "zh": "低强度脉冲超声激活压电水凝胶，促进面神经损伤后修复",
+      "journal": "Small",
+      "jif": 11.9,
+      "year": 2025,
+      "date": "2026-12-31",
+      "groups": [
+        "neuro"
+      ],
+      "question": "在面神经受压部位，同时改善局部电信号和氧化应激能否促进再生？",
+      "method": "研究者在细胞实验和大鼠面神经压迫模型中联合使用水凝胶与脉冲超声，测量细胞迁移、神经组织结构、肌肉电反应及行为。",
+      "finding": "联合处理促进再髓鞘化、血管新生和轴突结构恢复，复合肌肉动作电位振幅及行为评分也有所改善。",
+      "source": "https://doi.org/10.1002/smll.77443",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/16136829"
+    },
+    {
+      "doi": "10.1002/anie.1650413",
+      "title": "Heterotypic Protein Interactions Modulate the Condensate Dynamics and Aggregation of α-Synuclein",
+      "zh": "不同蛋白间的相互作用改变 α-突触核蛋白凝聚体的动力学及聚集",
+      "journal": "Angewandte Chemie International Edition",
+      "jif": 17.6,
+      "year": 2025,
+      "date": "2026-12-31",
+      "groups": [
+        "neuro"
+      ],
+      "question": "另一种蛋白参与凝聚时，α-突触核蛋白形成淀粉样纤维的过程如何改变？",
+      "method": "研究者用荧光和单分子测量、分子模拟及原子力显微镜，比较体外蛋白凝聚体的分子运动与纤维形成。",
+      "finding": "共同凝聚限制了分子运动，改变了凝聚体的材料性质，并促进致密淀粉样纤维形成。该结果来自体外蛋白体系。",
+      "source": "https://doi.org/10.1002/anie.1650413",
+      "jifSource": "https://www.bioxbio.com/journal/ANGEW-CHEM-INT-EDIT"
+    },
+    {
+      "doi": "10.1002/advs.79386",
+      "title": "Simulated Microgravity (SMG) Triggers Regenerative and Reduces Senescence-Associated Markers in Tissue-Resident Stem Cells via a MYO7B-Regulated FAK/ERK1/2-PI3K/Akt Signaling Cascade",
+      "zh": "模拟微重力通过 MYO7B 相关信号降低人子宫内膜干细胞的衰老标志",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-31",
+      "groups": [
+        "aging"
+      ],
+      "question": "机械负荷改变如何影响组织干细胞的再生能力和衰老表型？",
+      "method": "研究者将人子宫内膜干细胞置于模拟微重力环境，检测自我更新、迁移、分化、衰老标志以及 MYO7B 下游信号。",
+      "finding": "模拟微重力增强干细胞的自我更新和迁移能力，降低衰老相关基因程序的活性。MYO7B 上调与 FAK/ERK 和 PI3K/Akt 信号激活有关。",
+      "source": "https://doi.org/10.1002/advs.79386",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/21983844"
+    },
+    {
+      "doi": "10.1002/advs.79531",
+      "title": "Association Between Heatwave Exposure and Disability in Older Adults: The Mediating Role of Intrinsic Capacity Across Heatwave Intensities and Durations in a Chinese Cohort",
+      "zh": "中国队列中热浪暴露与中老年失能的关联：内在能力的中介作用",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-31",
+      "groups": [
+        "aging"
+      ],
+      "question": "热浪暴露与失能之间的关联，有多少可以由身心功能变化解释？",
+      "method": "研究者分析 WHO-SAGE 中国队列中 4,648 名至少 50 岁的参与者，将气象记录与五个领域的内在能力和失能评估相结合，进行纵向及中介分析。",
+      "finding": "热浪暴露与较低的内在能力及较重的失能相关，基线功能较差者关联更强。内在能力解释了部分关联。",
+      "source": "https://doi.org/10.1002/advs.79531",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/21983844"
+    },
+    {
+      "doi": "10.1002/advs.202502059",
+      "title": "SIRT5 Deficiency Promotes Fibroblast NID1 Secretion to Induce EMT and Aggravate Pulmonary Fibrosis in Rats",
+      "zh": "SIRT5 缺失促使肺成纤维细胞分泌 NID1，加重大鼠肺纤维化",
+      "journal": "Advanced Science",
+      "jif": 14.1,
+      "year": 2025,
+      "date": "2026-12-31",
+      "groups": [
+        "aging"
+      ],
+      "question": "出现衰老表型的肺成纤维细胞如何影响邻近上皮细胞？",
+      "method": "研究者结合 SIRT5 缺失大鼠的肺纤维化模型和细胞共培养实验，测量线粒体功能、衰老表型、NID1 分泌及上皮间质转化。",
+      "finding": "在 TGF-β 刺激下，SIRT5 缺失的成纤维细胞出现线粒体功能障碍及衰老，并增加 NID1 分泌。同时降低 NID1 后，成纤维细胞诱导上皮间质转化的作用消失。",
+      "source": "https://doi.org/10.1002/advs.202502059",
+      "jifSource": "https://onlinelibrary.wiley.com/journal/21983844"
+    }
+  ],
+  "updatedAt": "2027-01-01T00:06:30Z"
+}
