@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "status": "partial",
-  "coverageNote": "12 月 31 日首次在线发表的研究已核实 13 篇，神经生物学 10 篇，衰老 3 篇。其它生物学栏目暂未核实到符合条件的主刊论文。已查询 PubMed、Crossref 和期刊目录；Science 与 Cell 官网目录访问受限，数据库也可能延迟收录。",
+  "coverageNote": "09:00 复核：本期 13 个 DOI 均已与 PubMed 的 2026 年 12 月 31 日电子发表记录核对，未发现需补录的合格论文。神经生物学 10 篇，衰老 3 篇。按三本主刊 ISSN 查询 Crossref 后，其它生物学栏目仍无已核实条目。Science 和 Cell 的在线目录访问受限，部分数据库记录也可能延迟收录。",
   "articles": [
     {
       "doi": "10.1002/advs.79187",
@@ -225,5 +225,5 @@
       "jifSource": "https://onlinelibrary.wiley.com/journal/21983844"
     }
   ],
-  "updatedAt": "2027-01-01T00:06:30Z"
+  "updatedAt": "2027-01-01T01:03:11Z"
 }
