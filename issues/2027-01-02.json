@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-02",
+  "status": "partial",
+  "coverageNote": "本期以 1 月 1 日首次在线发表为准。已核对 PubMed 的电子发表日期、Crossref 记录和期刊资料。部分跨年卷期论文虽标注元旦发表，但此前已出现公开记录，首发时间尚待厘清，暂缓收录。Nature、Science、Cell 主刊经 Crossref 按刊检索尚无已核实条目，三刊官网目录未能完整核对，仍可能补录。",
+  "articles": [
+    {
+      "doi": "10.1126/sciadv.aee6269",
+      "title": "A unifying mechanism for synaptic amyloid β toxicity: β Adrenergic potentiation of the Ca2+ channel CaV1.2 by amyloid β",
+      "zh": "Aβ 通过 β₂ 肾上腺素能受体增强 CaV1.2 通道活性，损害海马突触",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2027-01-01",
+      "groups": [
+        "neuro"
+      ],
+      "question": "Aβ 如何在几分钟内改变突触活动，并引起较长期的突触损伤？",
+      "method": "研究者在海马神经元培养物和脑片中检测钙通道活性、突触后受体分布和长时程增强，并选择性干预这条信号通路。",
+      "finding": "Aβ 经 β₂ 肾上腺素能受体增强 CaV1.2 活性，促使可通透钙的 AMPA 受体迅速聚集到突触后。脑片的长时程增强随之受损，长期暴露还导致突触后结构丢失。阻断这条通路可预防上述变化。",
+      "source": "https://doi.org/10.1126/sciadv.aee6269",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1126/sciadv.aej8632",
+      "title": "GluN2D-containing NMDA receptors support dentate granule cell excitability, synaptic plasticity, and memory",
+      "zh": "含 GluN2D 的 NMDA 受体参与齿状回颗粒细胞兴奋、突触可塑性和空间记忆",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2027-01-01",
+      "groups": [
+        "neuro"
+      ],
+      "question": "在成熟海马中，主要位于突触外的 GluN2D 受体如何影响学习相关活动？",
+      "method": "研究者结合选择性受体拮抗、条件性基因敲除、电生理记录及啮齿动物记忆测试，追踪齿状回颗粒细胞的反应。",
+      "finding": "这些受体持续促进颗粒细胞放电。配对刺激可增强内侧穿通路输入的 NMDA 受体介导传递。齿状回兴奋性细胞缺失 GluN2D 后，空间记忆受损，新物体识别仍保留。",
+      "source": "https://doi.org/10.1126/sciadv.aej8632",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1126/sciadv.aef8487",
+      "title": "A mechanical theory for the formation of short association fibers in the brain",
+      "zh": "皮层折叠产生的力可解释脑内 U 形短联络纤维的走向",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2027-01-01",
+      "groups": [
+        "neuro"
+      ],
+      "question": "相邻脑回之间为什么常见 U 形纤维连接？",
+      "method": "研究者模拟皮层折叠产生的局部应力，以及生长中的轴突随应力改变方向的过程，并与活体弥散张量成像和组织学观察对照。",
+      "finding": "模型再现了 U 形走向以及脑回间连接相对较多的分布，提示折叠产生的应力可能参与塑造局部脑连接。",
+      "source": "https://doi.org/10.1126/sciadv.aef8487",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1126/sciadv.aef0968",
+      "title": "Separable roles of enkephalinergic neurons and opioid-receptor signaling in respiratory control",
+      "zh": "脑啡肽能神经元及其阿片受体信号在呼吸调控中的作用可分离",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2027-01-01",
+      "groups": [
+        "neuro"
+      ],
+      "question": "表达脑啡肽前体 Penk 的脑干神经元如何控制呼吸？这一功能依赖脑啡肽吗？",
+      "method": "研究者记录不同呼吸状态下的细胞活动，区分谷氨酸能和 GABA 能亚群，并分别干预脑啡肽产生和阿片受体信号。",
+      "finding": "两类亚群对呼吸节律的调节方向相反。破坏脑啡肽产生或阻断阿片受体后，Penk 神经元调节呼吸的主要功能仍然保留。",
+      "source": "https://doi.org/10.1126/sciadv.aef0968",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh4491",
+      "title": "A BNST CRH circuit gates defensive state transitions via phasic serotonin signaling",
+      "zh": "终纹床核 CRH 神经元通过短暂的血清素释放帮助终止防御性僵直",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2027-01-01",
+      "groups": [
+        "neuro"
+      ],
+      "question": "动物面对威胁时，哪条神经回路帮助它从僵直状态转回活动？",
+      "method": "研究者比较不同威胁强度下的 CRH 神经元群，追踪终纹床核至中缝背核的投射，并测量导水管周围灰质的血清素信号。",
+      "finding": "终纹床核前背侧 CRH 神经元通过中缝背核招募血清素信号。导水管周围灰质前腹侧出现短暂的血清素释放，促进防御性僵直结束。",
+      "source": "https://doi.org/10.1126/sciadv.aeh4491",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1126/sciadv.aef2255",
+      "title": "Origin and gene regulatory landscape of developing zebrafish meninges",
+      "zh": "斑马鱼前脑脑膜的细胞来源与发育调控",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2027-01-01",
+      "groups": [
+        "neuro"
+      ],
+      "question": "前脑脑膜源自哪类胚胎细胞？哪些基因调控这一发育过程？",
+      "method": "研究者结合神经嵴谱系示踪、染色质可及性测序、增强子分析和转录组测序，并干预候选转录因子。",
+      "finding": "示踪显示前脑脑膜源自神经嵴。干预 twist1 和 foxc1 会破坏部分增强子的活性并影响脑膜形成。",
+      "source": "https://doi.org/10.1126/sciadv.aef2255",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1021/acsnano.6c18032",
+      "title": "Biomimetic Phenolic Acid Superstructure for Intranasal Brain Delivery",
+      "zh": "仿生酚酸颗粒结构延长鼻腔给药后的脑内递送",
+      "journal": "ACS Nano",
+      "jif": 17.3,
+      "year": 2025,
+      "date": "2027-01-01",
+      "groups": [
+        "neuro"
+      ],
+      "question": "药物颗粒的表面结构能否延长其在嗅上皮的停留并改善脑内递送？",
+      "method": "研究者用迷迭香酸构建自组装颗粒，与球形颗粒比较鼻腔给药后的黏附、滞留和脑组织药物释放。",
+      "finding": "仿生结构在嗅上皮停留更久，游离迷迭香酸沿嗅神经和三叉神经通路持续进入脑实质。研究评估了递送表现。",
+      "source": "https://doi.org/10.1021/acsnano.6c18032",
+      "jifSource": "https://pubs.acs.org/ancac3"
+    },
+    {
+      "doi": "10.1021/acs.est.6c08103",
+      "title": "Triclosan Induces Retinal Damage and Impairs Visual Function in the Goldfish Carassius auratus",
+      "zh": "三氯生损伤金鱼视网膜并影响视觉功能",
+      "journal": "Environmental Science & Technology",
+      "jif": 12.2,
+      "year": 2025,
+      "date": "2027-01-01",
+      "groups": [
+        "neuro"
+      ],
+      "question": "环境相关浓度的三氯生如何影响鱼类从感光到行为反应的过程？",
+      "method": "研究者结合颜色偏好、视动反应、视网膜电图、组织染色、转录组与视黄类代谢物分析，比较暴露后的变化。",
+      "finding": "三氯生在眼组织中累积，金鱼对红色的偏好消失，明暗条件下的视网膜电反应均减弱。感光细胞、视黄类代谢以及视网膜内神经递质平衡均出现变化。",
+      "source": "https://doi.org/10.1021/acs.est.6c08103",
+      "jifSource": "https://pubs.acs.org/journal/esthag"
+    },
+    {
+      "doi": "10.1126/sciadv.aek6211",
+      "title": "Codon-specific tRNA hydroxylation by ALKBH8 drives chronic inflammation and represents a senomorphic target for healthy aging",
+      "zh": "ALKBH8 对 tRNA 的羟化维持衰老相关炎症",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2027-01-01",
+      "groups": [
+        "aging"
+      ],
+      "question": "细胞进入衰老后，哪些翻译变化会持续推动炎性因子分泌？",
+      "method": "研究者区分 ALKBH8 不同酶活性的作用，追踪 tRNA 修饰、TIMM21 翻译和线粒体反应，并在多种衰老模型中测试选择性抑制剂。",
+      "finding": "在已衰老细胞中，ALKBH8 促进 TIMM21 翻译，增加线粒体活性氧并维持衰老相关分泌表型。选择性抑制其加氧酶活性可减轻模型中的炎症和部分衰老表型。",
+      "source": "https://doi.org/10.1126/sciadv.aek6211",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh7290",
+      "title": "Alpha cell inflammation during human pancreas aging and type 2 diabetes and its reversal by calorie restriction in mice",
+      "zh": "人胰岛 α 细胞随衰老出现炎症特征，限制热量摄入可减轻小鼠胰岛炎症",
+      "journal": "Science Advances",
+      "jif": 13.9,
+      "year": 2025,
+      "date": "2027-01-01",
+      "groups": [
+        "aging"
+      ],
+      "question": "胰岛 α 细胞如何随年龄改变，并与局部免疫细胞发生联系？",
+      "method": "研究者对人胰岛开展多组学及基因调控网络分析，比较衰老与 2 型糖尿病状态，并在小鼠中检验热量限制的影响。",
+      "finding": "老龄人胰岛 α 细胞呈现干扰素 γ 信号和 MHC-I 抗原呈递增强，并伴随 CD8⁺ T 细胞募集。小鼠接受热量限制后，α 细胞 MHC-I 表达、免疫细胞浸润及胰岛炎症下降。",
+      "source": "https://doi.org/10.1126/sciadv.aeh7290",
+      "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
+    }
+  ],
+  "updatedAt": "2027-01-02T00:02:54Z"
+}
