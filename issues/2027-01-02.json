@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "status": "partial",
-  "coverageNote": "本期以 1 月 1 日首次在线发表为准。已核对 PubMed 的电子发表日期、Crossref 记录和期刊资料。部分跨年卷期论文虽标注元旦发表，但此前已出现公开记录，首发时间尚待厘清，暂缓收录。Nature、Science、Cell 主刊经 Crossref 按刊检索尚无已核实条目，三刊官网目录未能完整核对，仍可能补录。",
+  "coverageNote": "北京时间 09:00 复核：PubMed 按 1 月 1 日电子发表日期返回 668 条记录。按刊检索 Crossref，Nature、Science、Cell 三本主刊均未返回当日在线发表记录；Europe PMC 的首发日期检索命中 3 条 Nature 记录，逐条核对后均未纳入原创研究。三刊官网目录尚未完整核对。部分跨年卷期论文已有更早的公开记录，首次在线日期仍待核实。本次未新增已核实论文。",
   "articles": [
     {
       "doi": "10.1126/sciadv.aee6269",
@@ -174,5 +174,5 @@
       "jifSource": "https://www.wolterskluwer.com/en/solutions/ovid/science-advances-15526"
     }
   ],
-  "updatedAt": "2027-01-02T00:02:54Z"
+  "updatedAt": "2027-01-02T01:01:16Z"
 }
